@@ -1,0 +1,442 @@
+#!/usr/bin/env python3
+"""
+Veille Art → Telegram (0 €).
+
+Deux modes :
+  collect : lit les flux RSS et Google News, note chaque article et le garde
+            dans state/items.json. N'envoie rien. Tourne tous les jours.
+  digest  : envoie le récap de la semaine sur Telegram (et l'œuvre de la
+            semaine), puis marque les articles comme envoyés. Tourne le dimanche.
+  check   : teste chaque source et affiche combien d'articles elle renvoie.
+
+Variables d'environnement :
+  TELEGRAM_BOT_TOKEN   token donné par @BotFather
+  TELEGRAM_CHAT_ID     un ou plusieurs chat IDs séparés par des virgules
+
+Options utiles :
+  --dry-run            affiche les messages au lieu de les envoyer
+  --no-state           n'écrit pas state/items.json
+  --from-file F.xml    lit un fichier RSS local au lieu d'Internet (tests)
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+import os
+import random
+import re
+import sys
+import time
+import tomllib
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import quote_plus
+
+import feedparser
+import requests
+
+ROOT = Path(__file__).resolve().parent
+CONFIG = ROOT / "config.toml"
+STATE = ROOT / "state" / "items.json"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; art-veille/1.0; +https://github.com)"}
+CITY_WORDS = {"london", "londres", "paris"}
+NOW = datetime.now(timezone.utc)
+
+SECTIONS = {
+    "londres": "🇬🇧 <b>Londres</b>",
+    "paris": "🇫🇷 <b>Paris</b>",
+    "marche": "🔨 <b>Ventes &amp; marché</b>",
+    "ailleurs": "🌍 <b>Ailleurs dans le monde de l'art</b>",
+}
+MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août",
+        "sept.", "oct.", "nov.", "déc."]
+
+
+def log(*a):
+    print(*a, file=sys.stderr, flush=True)
+
+
+# ── Texte ────────────────────────────────────────────────────
+def norm(s: str) -> str:
+    """minuscules, sans accents, ponctuation → espaces (garde & ' -)."""
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    s = s.replace("’", "'")
+    s = re.sub(r"[^a-z0-9&'\-]+", " ", s)
+    return f" {s.strip()} "
+
+
+def strip_html(s: str) -> str:
+    return html.unescape(re.sub(r"<[^>]+>", " ", s or "")).strip()
+
+
+def compile_patterns(words: list[str]) -> list[tuple[str, re.Pattern]]:
+    out = []
+    for w in words:
+        prefix = w.endswith("*")
+        core = norm(w.rstrip("*")).strip()
+        rx = r"(?<![a-z0-9])" + re.escape(core) + (r"" if prefix else r"(?![a-z0-9])")
+        out.append((w.rstrip("*"), re.compile(rx)))
+    return out
+
+
+def hits(text: str, pats) -> list[str]:
+    return [label for label, rx in pats if rx.search(text)]
+
+
+# ── Sources ──────────────────────────────────────────────────
+def gnews_url(q: str, langue: str) -> str:
+    q = f"{q} when:7d"
+    if langue == "fr":
+        return f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=fr&gl=FR&ceid=FR:fr"
+    return f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-GB&gl=GB&ceid=GB:en"
+
+
+def sources(cfg: dict) -> list[dict]:
+    out = [{"nom": f["nom"], "url": f["url"], "rubrique": f.get("rubrique")}
+           for f in cfg.get("flux", [])]
+    for g in cfg.get("google_news", []):
+        out.append({"nom": "Google News", "url": gnews_url(g["q"], g.get("langue", "en")),
+                    "rubrique": g.get("rubrique"), "gnews": True, "q": g["q"]})
+    return out
+
+
+def fetch(src: dict) -> list[dict]:
+    r = requests.get(src["url"], headers=UA, timeout=25)
+    r.raise_for_status()
+    return parse_feed(r.content, src)
+
+
+def parse_feed(raw: bytes, src: dict) -> list[dict]:
+    feed = feedparser.parse(raw)
+    items = []
+    for e in feed.entries:
+        title = strip_html(e.get("title", ""))
+        link = e.get("link", "")
+        if not title or not link:
+            continue
+        source = src["nom"]
+        if src.get("gnews"):
+            # Google News : « Titre - Média »
+            st = (e.get("source") or {}).get("title")
+            if st:
+                source = st
+                if title.endswith(f" - {st}"):
+                    title = title[: -len(st) - 3]
+        t = e.get("published_parsed") or e.get("updated_parsed")
+        pub = datetime(*t[:6], tzinfo=timezone.utc) if t else NOW
+        summary = "" if src.get("gnews") else strip_html(e.get("summary", ""))[:600]
+        items.append({"title": title.strip(), "link": link, "source": source,
+                      "summary": summary, "published": pub.isoformat(),
+                      "hint": src.get("rubrique")})
+    return items
+
+
+# ── Notation ─────────────────────────────────────────────────
+class Scorer:
+    def __init__(self, cfg: dict):
+        a, l, m = cfg["artistes"], cfg["lieux"], cfg["mots"]
+        self.fav = compile_patterns(a["favoris"])
+        self.oth = compile_patterns(a["autres"])
+        self.ldn = compile_patterns(l["londres"])
+        self.par = compile_patterns(l["paris"])
+        self.expo = compile_patterns(m["expo"])
+        self.mkt = compile_patterns(m["marche"])
+        self.noise = compile_patterns(m["bruit"])
+
+    @staticmethod
+    def place_score(found: list[str]) -> int:
+        if not found:
+            return 0
+        return 3 if any(norm(f).strip() not in CITY_WORDS for f in found) else 1
+
+    def score(self, it: dict) -> dict:
+        title = norm(it["title"])
+        text = norm(it["title"] + " " + it.get("summary", ""))
+        fav, oth = hits(text, self.fav), hits(text, self.oth)
+        ldn, par = hits(text, self.ldn), hits(text, self.par)
+        expo, mkt = hits(text, self.expo), hits(text, self.mkt)
+        s = 0
+        s += 6 if fav else 0
+        s += 2 if hits(title, self.fav) else 0          # artiste dans le titre
+        s += 3 if oth and not fav else (1 if oth else 0)
+        s += 3 if expo else 0
+        s += max(self.place_score(ldn), self.place_score(par))
+        s += 2 if mkt else 0
+        s -= 6 if hits(text, self.noise) else 0
+        s += 1 if it.get("hint") else 0                  # recherche ciblée
+
+        sl, sp = self.place_score(ldn), self.place_score(par)
+        if it.get("hint"):
+            rub = it["hint"]
+        elif mkt and not expo:
+            rub = "marche"
+        elif sl and sl >= sp:
+            rub = "londres"
+        elif sp:
+            rub = "paris"
+        else:
+            rub = "ailleurs"
+        tags = list(dict.fromkeys(f.replace("*", "").title() for f in fav + oth))
+        tags = [t for t in tags if not t.lower().startswith(("impressionnis", "post", "fauvis", "symbolis", "pre"))][:3]
+        return {"score": s, "rubrique": rub, "tags": tags}
+
+
+# ── Doublons ─────────────────────────────────────────────────
+def item_id(it: dict) -> str:
+    return hashlib.sha1(it["link"].encode()).hexdigest()[:16]
+
+
+STOP = {"exhibition", "exposition", "museum", "musee", "gallery", "with", "from",
+        "dans", "pour", "avec", "this", "that", "their", "about", "show", "new"}
+
+
+def tokens(title: str) -> set[str]:
+    words = (re.sub(r"'s$", "", w) for w in norm(title).split())
+    return {w for w in words if len(w) > 3 and w not in STOP}
+
+
+def same_story(a: str, b: str) -> bool:
+    ta, tb = tokens(a), tokens(b)
+    common = ta & tb
+    if len(common) < 3:
+        return False
+    return len(common) / min(len(ta), len(tb)) >= 0.5
+
+
+# ── État ─────────────────────────────────────────────────────
+def load_state() -> dict:
+    if STATE.exists():
+        d = json.loads(STATE.read_text() or "{}")
+        d.setdefault("items", {})
+        d.setdefault("oeuvres", [])
+        return d
+    return {"items": {}, "oeuvres": []}
+
+
+def save_state(st: dict) -> None:
+    cut = (NOW - timedelta(days=45)).isoformat()
+    st["items"] = {k: v for k, v in st["items"].items() if v["first_seen"] >= cut}
+    st["oeuvres"] = st["oeuvres"][-200:]
+    STATE.parent.mkdir(exist_ok=True)
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1, sort_keys=True))
+
+
+# ── Collecte ─────────────────────────────────────────────────
+def collect(cfg: dict, st: dict, from_file: str | None) -> None:
+    scorer = Scorer(cfg)
+    raw: list[dict] = []
+    if from_file:
+        raw = parse_feed(Path(from_file).read_bytes(), {"nom": "Fichier test"})
+    else:
+        for src in sources(cfg):
+            try:
+                got = fetch(src)
+                raw += got
+                log(f"  ok  {len(got):3d}  {src['nom']}  {src.get('q', '')}")
+            except Exception as ex:
+                log(f"  KO       {src['nom']}  {src.get('q', '')}  → {ex}")
+            time.sleep(0.5)
+    new = 0
+    for it in raw:
+        iid = item_id(it)
+        if iid in st["items"]:
+            continue
+        it.update(scorer.score(it))
+        it["first_seen"] = NOW.isoformat()
+        it["sent"] = False
+        st["items"][iid] = it
+        new += 1
+    log(f"{len(raw)} articles lus, {new} nouveaux.")
+
+
+# ── Récap ────────────────────────────────────────────────────
+def pick(cfg: dict, st: dict) -> tuple[list[dict], dict[str, list[dict]], int]:
+    s = cfg["settings"]
+    since = (NOW - timedelta(days=s["fenetre_jours"])).isoformat()
+    total = sum(1 for v in st["items"].values() if v["first_seen"] >= since)
+    pool = [dict(v, id=k) for k, v in st["items"].items()
+            if not v["sent"] and v["published"] >= since]
+    pool.sort(key=lambda v: (v["score"], v["published"]), reverse=True)
+
+    # regroupe les articles qui parlent de la même chose
+    stories: list[dict] = []
+    for it in pool:
+        for s_ in stories:
+            if same_story(s_["title"], it["title"]):
+                s_["also"].append(it)
+                break
+        else:
+            stories.append(dict(it, also=[]))
+    for s_ in stories:
+        n = len({a["source"] for a in s_["also"]} - {s_["source"]})
+        s_["n_sources"] = n
+        s_["score"] += min(n, 3)  # sujet couvert par plusieurs médias = important
+    stories = [x for x in stories if x["score"] >= s["min_score"]]
+    stories.sort(key=lambda v: (v["score"], v["published"]), reverse=True)
+
+    une = stories[: s["max_a_la_une"]]
+    rest = stories[s["max_a_la_une"]:]
+    by: dict[str, list[dict]] = {k: [] for k in SECTIONS}
+    for x in rest:
+        if len(by[x["rubrique"]]) < s["max_par_rubrique"]:
+            by[x["rubrique"]].append(x)
+    return une, by, total
+
+
+def line(x: dict) -> str:
+    t = html.escape(x["title"])
+    src = html.escape(x["source"])
+    extra = f" (+{x['n_sources']} médias)" if x.get("n_sources") else ""
+    tags = f" · 🖌 {html.escape(', '.join(x['tags']))}" if x.get("tags") else ""
+    return f"• <a href=\"{html.escape(x['link'])}\">{t}</a>\n   <i>{src}{extra}</i>{tags}"
+
+
+def build_digest(cfg: dict, st: dict) -> tuple[str, list[dict]]:
+    une, by, total = pick(cfg, st)
+    d = NOW.astimezone()
+    head = f"🎨 <b>Ta veille art, semaine du {d.day} {MOIS[d.month - 1]}</b>"
+    parts = [head]
+    shown = list(une)
+    if une:
+        parts.append("⭐ <b>À ne pas manquer</b>\n" + "\n".join(line(x) for x in une))
+    for k, label in SECTIONS.items():
+        if by[k]:
+            parts.append(label + "\n" + "\n".join(line(x) for x in by[k]))
+            shown += by[k]
+    if not shown:
+        parts.append("Semaine calme : rien de marquant sur tes artistes et tes musées. 🌿")
+    parts.append(f"<i>{total} articles lus cette semaine, {len(shown)} retenus pour toi.</i>")
+    return "\n\n".join(parts), shown
+
+
+# ── Œuvre de la semaine (The Met, API ouverte, sans clé) ─────
+MET = "https://collectionapi.metmuseum.org/public/collection/v1"
+OEUVRE_ARTISTES = ["Claude Monet", "Vincent van Gogh", "Edouard Manet", "Paul Gauguin",
+                   "Edgar Degas", "Paul Cézanne", "Auguste Renoir", "Camille Pissarro",
+                   "Berthe Morisot", "Mary Cassatt", "Alfred Sisley", "Georges Seurat"]
+
+
+def oeuvre(st: dict) -> dict | None:
+    artist = random.choice(OEUVRE_ARTISTES)
+    r = requests.get(f"{MET}/search", params={"artistOrCulture": "true", "hasImages": "true",
+                                              "q": artist}, headers=UA, timeout=25)
+    ids = [i for i in (r.json().get("objectIDs") or []) if i not in st["oeuvres"]]
+    random.shuffle(ids)
+    last = artist.split()[-1].lower()
+    for oid in ids[:15]:
+        o = requests.get(f"{MET}/objects/{oid}", headers=UA, timeout=25).json()
+        if (o.get("isPublicDomain") and o.get("primaryImageSmall")
+                and last in norm(o.get("artistDisplayName", ""))
+                and o.get("classification") in ("Paintings", "Drawings", "Pastels & Oil Sketches")):
+            st["oeuvres"].append(oid)
+            return o
+    return None
+
+
+def oeuvre_caption(o: dict) -> str:
+    t = html.escape(o.get("title", ""))
+    a = html.escape(o.get("artistDisplayName", ""))
+    d = html.escape(o.get("objectDate", ""))
+    m = html.escape(o.get("medium", ""))
+    return (f"🖼 <b>L'œuvre de la semaine</b>\n<b>{t}</b>\n{a}, {d}\n<i>{m}</i>\n"
+            f"The Met, New York · <a href=\"{html.escape(o.get('objectURL', ''))}\">voir en grand</a>")
+
+
+# ── Telegram ─────────────────────────────────────────────────
+class Telegram:
+    def __init__(self, dry: bool):
+        self.dry = dry
+        self.token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+        self.chats = [c.strip() for c in os.environ.get("TELEGRAM_CHAT_ID", "").split(",") if c.strip()]
+        if not dry and (not self.token or not self.chats):
+            sys.exit("TELEGRAM_BOT_TOKEN et TELEGRAM_CHAT_ID sont requis (ou --dry-run).")
+
+    def _call(self, method: str, **data):
+        for chat in self.chats:
+            r = requests.post(f"https://api.telegram.org/bot{self.token}/{method}",
+                              data=dict(data, chat_id=chat), timeout=30)
+            if not r.ok:
+                raise RuntimeError(f"Telegram {method}: {r.status_code} {r.text[:300]}")
+
+    def text(self, msg: str):
+        for part in chunk(msg):
+            if self.dry:
+                print(part + "\n" + "─" * 40)
+            else:
+                self._call("sendMessage", text=part, parse_mode="HTML",
+                           disable_web_page_preview="true")
+
+    def photo(self, url: str, caption: str):
+        if self.dry:
+            print(f"[photo] {url}\n{caption}\n" + "─" * 40)
+        else:
+            self._call("sendPhoto", photo=url, caption=caption[:1024], parse_mode="HTML")
+
+
+def chunk(msg: str, limit: int = 3800) -> list[str]:
+    out, cur = [], ""
+    for block in msg.split("\n\n"):
+        if cur and len(cur) + len(block) + 2 > limit:
+            out.append(cur)
+            cur = ""
+        cur = f"{cur}\n\n{block}" if cur else block
+    if cur:
+        out.append(cur)
+    return out
+
+
+# ── Main ─────────────────────────────────────────────────────
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("mode", choices=["collect", "digest", "check"])
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-state", action="store_true")
+    ap.add_argument("--from-file")
+    args = ap.parse_args()
+
+    cfg = tomllib.loads(CONFIG.read_text())
+    st = load_state()
+
+    if args.mode == "check":
+        ok = 0
+        for src in sources(cfg):
+            try:
+                n = len(fetch(src))
+                ok += n > 0
+                print(f"{'ok' if n else 'VIDE':4s} {n:3d}  {src['nom']}  {src.get('q', '')}")
+            except Exception as ex:
+                print(f"KO        {src['nom']}  {src.get('q', '')}  → {ex}")
+        print(f"\n{ok}/{len(sources(cfg))} sources fonctionnent.")
+        return 0
+
+    if args.mode == "collect":
+        collect(cfg, st, args.from_file)
+
+    if args.mode == "digest":
+        tg = Telegram(args.dry_run)
+        collect(cfg, st, args.from_file)  # dernière collecte juste avant l'envoi
+        msg, shown = build_digest(cfg, st)
+        tg.text(msg)
+        for x in shown:
+            st["items"][x["id"]]["sent"] = True
+            for a in x["also"]:
+                st["items"][a["id"]]["sent"] = True
+        if cfg["settings"].get("oeuvre_de_la_semaine") and not args.from_file:
+            try:
+                o = oeuvre(st)
+                if o:
+                    tg.photo(o["primaryImageSmall"], oeuvre_caption(o))
+            except Exception as ex:
+                log(f"Œuvre de la semaine indisponible : {ex}")
+
+    if not args.no_state:
+        save_state(st)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

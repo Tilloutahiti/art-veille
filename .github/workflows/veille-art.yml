@@ -1,0 +1,50 @@
+name: Veille Art
+
+on:
+  schedule:
+    # Heures en UTC. Londres = UTC en hiver, UTC+1 en été.
+    - cron: "23 6 * * 1-6"   # lundi→samedi ~6h : collecte silencieuse
+    - cron: "7 9 * * 0"      # dimanche ~9h (Londres) : envoi du récap
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "collect = collecter, digest = envoyer le récap, check = tester les sources"
+        type: choice
+        options: [check, digest, collect]
+        default: check
+
+permissions:
+  contents: write            # pour sauvegarder state/items.json
+
+concurrency:
+  group: veille-art
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Veille
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MODE: ${{ inputs.mode || (github.event.schedule == '7 9 * * 0' && 'digest' || 'collect') }}
+          TZ: Europe/London
+        run: python veille_art.py "$MODE"
+
+      - name: Sauvegarder la mémoire du bot
+        if: always()
+        run: |
+          git config user.name "veille-art-bot"
+          git config user.email "veille-art-bot@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "state: maj articles" && git pull --rebase -q && git push)

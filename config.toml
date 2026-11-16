@@ -1,0 +1,141 @@
+# ─────────────────────────────────────────────────────────────
+#  Veille Art → Telegram : configuration
+#  Tout se règle ici. Pas besoin de toucher au code.
+#  Les mots-clés sont insensibles aux majuscules et aux accents.
+#  Un « * » final veut dire « commence par » (impressionnis* → impressionnisme,
+#  impressionniste, impressionist…).
+# ─────────────────────────────────────────────────────────────
+
+[settings]
+# Score minimum pour qu'un article entre dans le récap du dimanche.
+min_score = 5
+# Nombre max d'articles par rubrique dans le récap.
+max_par_rubrique = 5
+# Nombre d'articles dans « À ne pas manquer » en haut du récap.
+max_a_la_une = 3
+# On ne garde que les articles publiés dans les N derniers jours.
+fenetre_jours = 8
+# Envoyer une « œuvre de la semaine » (image + lien, musée The Met, gratuit).
+oeuvre_de_la_semaine = true
+
+# ── Ses artistes ─────────────────────────────────────────────
+# Favoris : gros bonus. Autres : petit bonus.
+[artistes]
+favoris = [
+  "van gogh", "monet", "manet", "gauguin", "renoir", "degas", "cezanne",
+  "pissarro", "morisot", "sisley", "caillebotte", "toulouse-lautrec", "seurat",
+  "cassatt", "impressionnis*", "post-impressionnis*", "postimpressionnis*",
+]
+autres = [
+  "turner", "constable", "klimt", "matisse", "picasso", "bonnard", "vuillard",
+  "modigliani", "rodin", "camille claudel", "whistler", "sargent", "hockney",
+  "vermeer", "rembrandt", "caravag*", "botticelli", "da vinci", "leonard de vinci",
+  "frida kahlo", "hopper", "rothko", "kandinsky", "chagall", "munch", "hokusai",
+  "nabis", "fauvis*", "symbolis*", "art nouveau", "pre-raphaelite*", "preraphaelite*",
+]
+
+# ── Les lieux ────────────────────────────────────────────────
+[lieux]
+londres = [
+  "tate", "national gallery", "royal academy", "v&a", "victoria and albert",
+  "british museum", "courtauld", "dulwich", "barbican", "serpentine",
+  "hayward", "wallace collection", "national portrait gallery", "saatchi",
+  "whitechapel gallery", "design museum", "kenwood", "london", "londres",
+]
+paris = [
+  "orsay", "orangerie", "marmottan", "louvre", "fondation louis vuitton",
+  "jacquemart-andre", "petit palais", "grand palais", "musee d'art moderne",
+  "bourse de commerce", "pompidou", "musee rodin", "musee picasso",
+  "musee de montmartre", "atelier des lumieres", "musee du luxembourg",
+  "palais de tokyo", "musee maillol", "musee d'art et d'histoire du judaisme",
+  "paris",
+]
+
+# ── Mots-clés ────────────────────────────────────────────────
+[mots]
+expo = [
+  "exhibition*", "exposition*", "expo", "retrospective*", "on view", "opens",
+  "opening", "ouvre", "inaugur*", "billet*", "ticket*", "blockbuster",
+  "masterpiece*", "chef-d'oeuvre", "chefs-d'oeuvre", "loan", "pret",
+]
+marche = [
+  "auction*", "enchere*", "christie's", "christies", "sotheby's", "sothebys",
+  "phillips", "drouot", "artcurial", "sold for", "adjuge*", "record",
+]
+# Malus : sujets à écarter.
+bruit = ["nft*", "crypto*", "bitcoin", "fashion week", "football", "premier league"]
+
+# ── Sources ──────────────────────────────────────────────────
+# Médias art (RSS). Si un flux casse, le bot continue sans lui et le signale
+# dans les logs GitHub Actions.
+[[flux]]
+nom = "The Guardian – Art"
+url = "https://www.theguardian.com/artanddesign/rss"
+
+[[flux]]
+nom = "The Art Newspaper"
+url = "https://www.theartnewspaper.com/rss.xml"
+
+[[flux]]
+nom = "Artnet News"
+url = "https://news.artnet.com/feed"
+
+[[flux]]
+nom = "ARTnews"
+url = "https://www.artnews.com/feed/"
+
+[[flux]]
+nom = "Apollo"
+url = "https://www.apollo-magazine.com/feed/"
+
+[[flux]]
+nom = "Hyperallergic"
+url = "https://hyperallergic.com/feed/"
+
+[[flux]]
+nom = "Connaissance des Arts"
+url = "https://www.connaissancedesarts.com/feed/"
+
+[[flux]]
+nom = "Beaux Arts Magazine"
+url = "https://www.beauxarts.com/feed/"
+
+[[flux]]
+nom = "Le Monde – Culture"
+url = "https://www.lemonde.fr/culture/rss_full.xml"
+
+# Recherches Google News (gratuit, sans clé). « rubrique » force le classement.
+# langue = "fr" (France) ou "en" (Royaume-Uni).
+[[google_news]]
+q = "exhibition (Tate OR \"National Gallery\" OR \"Royal Academy\" OR Courtauld OR \"V&A\" OR Dulwich)"
+langue = "en"
+rubrique = "londres"
+
+[[google_news]]
+q = "London exhibition (Monet OR \"Van Gogh\" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)"
+langue = "en"
+rubrique = "londres"
+
+[[google_news]]
+q = "exposition (Orsay OR Orangerie OR Marmottan OR \"Fondation Louis Vuitton\" OR \"Jacquemart-André\")"
+langue = "fr"
+rubrique = "paris"
+
+[[google_news]]
+q = "exposition Paris (Monet OR \"Van Gogh\" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)"
+langue = "fr"
+rubrique = "paris"
+
+[[google_news]]
+q = "exposition (\"Grand Palais\" OR \"Petit Palais\" OR Louvre OR \"Musée d'Art Moderne\")"
+langue = "fr"
+rubrique = "paris"
+
+[[google_news]]
+q = "(Christie's OR Sotheby's) (Monet OR \"Van Gogh\" OR Gauguin OR Impressionist) auction"
+langue = "en"
+rubrique = "marche"
+
+[[google_news]]
+q = "exhibition (Monet OR \"Van Gogh\" OR Manet OR Gauguin OR Impressionism)"
+langue = "en"
