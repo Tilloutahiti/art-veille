@@ -1,4 +1,4 @@
-Test du 2026-11-17 22:02 UTC (commit 6b23933)
+Test du 2026-11-17 22:07 UTC (commit 214a682)
 === Aperçu du récap (rien n'est envoyé) ===
   ok   23  The Guardian – Art  
   ok   61  The Art Newspaper  
@@ -8,14 +8,14 @@ Test du 2026-11-17 22:02 UTC (commit 6b23933)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   51  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   52  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
   ok   14  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
   ok   31  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
   ok   29  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
   ok   38  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   60  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   61  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
   ok   25  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-409 articles lus, 381 nouveaux.
+411 articles lus, 383 nouveaux.
 🎨 <b>Ta veille art, semaine du 17 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
@@ -35,8 +35,8 @@ Test du 2026-11-17 22:02 UTC (commit 6b23933)
    <i>The Art Newspaper</i> · 🖌 Renoir
 • <a href="https://www.theguardian.com/artanddesign/2026/nov/09/vanessa-bell-duncan-grant-review-bloomsbury-mediocre-modernists">A flaccid roam through Bloomsbury’s desperately mediocre modernists: Vanessa Bell &amp; Duncan Grant review</a>
    <i>The Guardian – Art (+9 médias)</i> · 🖌 Cezanne, Picasso
-• <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGk5X1hMaENQQmNwWDEzSTBMcjNnWk9RaDlLN2JHRW1idmRwT1hXTjZVandtb296Z3B6YW1DSG5jbWstX1VmSEs5Zzg4bWJ3emVOX2FMcF81T2tPaEJGSktRQmR5OFBFSEl2a1l0aE8yRktHRkZZckR3eTlBQUJWczJUT0M0OUxUZ2w5RWswM25sSkRhcTJQWXZraXMxNzFlcTRnaW9GTQ?oc=5">A Major V&amp;A Exhibition Will Track The Journey From Underground To Mainstream</a>
-   <i>London On The Inside</i>
+• <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1B3cDBDTERtQWk2bTh0Y0tKV1BhZFdWeFg5dzYwNjdmRmlTWEIxc29kRm80b2FZZlN3SFR3U3duRDhkZ3VJeVMyUzV4cVJTS0VCSUEwdVRxeVNDcW1SYnBKamtPbERldWl5MW55bkI0Sm1uS2U0emFyVTR1UXhUU2JYYVZhVmFqamRrTG5BTG9KSDQ?oc=5">Punk is in our DNA: Virgin backs V&amp;A’s Punk to Pop exhibition</a>
+   <i>Virgin.com</i>
 ────────────────────────────────────────
 🇫🇷 <b>Paris</b>
 • <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYU1OWHlJX1B3LUNfUGtSZlhZczYwZTVQMGZ1Q3RqMURwS0pFUmlBSXZ0OVBicEJsd2Q5MlZEbWFsc29Ha21rbDBZVjF3aS1NdUJQZy1vN01rajhpV25Id09tcVBPQ1lseXh1ZUhnX3RCUlVZcUl4eTdNSGg0LWV6c2toVW5CckJRZllqUG9pbk44Smo2MG9IMHFocjItU0d2dGRldlJxVk5nMGtCTDB2WUpvNUJoRGRJdGE2MkVUNjM?oc=5">Expositions à Paris : un maître des ténèbres et une étoile de l’impressionnisme</a>
@@ -52,11 +52,11 @@ Test du 2026-11-17 22:02 UTC (commit 6b23933)
 ────────────────────────────────────────
 🔨 <b>Ventes &amp; marché</b>
 • <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxObjZtS29BV0pxNl9CUlZjSVpZSE1MTS01R1JsNllJM2VIQUhwMjNVOUNZVXpkcjZtaUNVanJaWm5qQjZPVS1sLTZ6UjQ3YmhQSnI3TkRoQVlKN2g3MlQ3M0NyRGRCbGxUX3l3OUM4azNjQVQzRGFnQ0ZGcVZ0Wk13TWM5N1YzLWVBdVVZV3Q3V19OVVprZktCVGVRRHdOZmlnNjJiYnBvOUtyS05BczZ2UmV2QnU?oc=5">Sotheby&#x27;s disputes demand for return of $180 million Van Gogh painting ahead of auction</a>
-   <i>ForumDaily New York (+39 médias)</i> · 🖌 Van Gogh
+   <i>ForumDaily New York (+41 médias)</i> · 🖌 Van Gogh
 • <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBUcHJfMmZNVDZ3VFp1bjF6eW5lTlVzTVltU2FsVVcwZXRBZ2FIOV9OdDdCWDZZX3dNaEk1b2N6eWQ3TUV1dDlCLXhyamx0N3Z2WXpXVERSU1FzMkE5NzM3YW1wclMyb3dDbFJKam5LR183di1i?oc=5">Claude Monet’s ‘Iris’ Sells for Record-Breaking $56.2M at Sotheby’s Paris Auction</a>
    <i>My Modern Met</i> · 🖌 Monet
-• <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXpkRXAwZ19EZG9RWlA4T0NnSWdBckFnb2ZtU1pHekxRdnlNdm9icF9MTWVtSFRCSXItLWFweG5KRlowSXBPR0t0U0I4TTVRNFMzd2wzejJFei1KTDd6c2JHZHh1RFBXdS1MWS1FWGhMYm1xRC1xbEJ2X2xzd0tIaWs1T2lyTXVPUExzRExSeUNOWnNHZUxTeU5XRnpSV2c?oc=5">Auction of $180m Van Gogh in dispute with Jewish heir: report</a>
-   <i>Arab News (+1 médias)</i> · 🖌 Van Gogh
+• <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEV3V6WDFYU0FOUW5VdE04U3ROOUhoZ3hkNldpNlRobVZEcE1odEFNa2drM2RZZXpmdGRWQkd2Y1VPQnF1bjRVQzJwc2ExZnJvaEE?oc=5">Could a 240 Billion-Won Van Gogh Masterpiece Be Hobbled by Nazi Controversy?</a>
+   <i>매일경제</i> · 🖌 Van Gogh
 • <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFpoRzVUNzRnWWFnY3ctMmREVFNzWHBLSENNQ25fX3M0T1pwbzZhc0tTTkpHcjNad0F1Nzg4dGVkRWk1c25tTUd5XzlpbWxZQ2tpVGhoejFKYi1lcEl0c05xNklhb0Y3MUF3NmR2X0JKWWlDdGtqdkM4Y1VmQXZVSmNja0FyWWdoOWZXTElRTnZPYVRDZkJUaUZPSTZESjZnQlpRckZHOGNuN29kSlh6RlBXeF9mVzFnbi1IclB6M2RFU2lFV1lqbmNKSWZlWWVDZG5nb1JoUEhmZGs?oc=5">Inside Sotheby’s Abu Dhabi sale: Monet, Picasso and a piece of UAE art history</a>
    <i>The National</i> · 🖌 Monet, Picasso
 • <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0dHb0QtZW43Q1YwMjNSMjlQNlVzeG9rSnZETXRMWC1UU3B6a3R3dWpZbEE0dTFELTMyOEtjT25ubjFlbWdqUm5sUkVSbjlQaVJqTlhJRTdfR3lDX3J2SHR5X0hWSDNzNzBGbXVQMFNlWjc5WEVDWHN6ZXFTdmRPNlpfMmw1RHFzbGpSbXhOUDRZR28xSzBvcEVrcVZqYnc?oc=5">Amid Legal Controversy, Christie’s Withdraws Frida Kahlo Painting Hours Before Auction</a>
@@ -74,12 +74,12 @@ Test du 2026-11-17 22:02 UTC (commit 6b23933)
 • <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWJVTGVLYndWMm1GWVhsbmw5eS16QTk3ZVhGcHFUQ3dMbUpfODBtZ2JqZXBvVGdhc0liMTJWaGlsV2kwRURCYmQzUmhTNlF6aUhEMG94ZzE2WS1iT2U4Nk12Q1pJdjBYT2ViR1ppV3hmNkpPcWdCeTVVREVpbGJqQklMal9xNEJxOWUtbGxtOWU0UHFJWnp0MnRIRExkUzNUTmZKTFZ6YnB0LXVudVJoT1hhcF90dXhGblFzU05wZ1NxV1RtYnhuLU1JM0l6VFZUTFdkeHJNbE9fV1FUb1A0aA?oc=5">From Renoir To Monet, The Rau Collection—An Exceptional Exhibition And A Troubled Legacy</a>
    <i>Forbes</i> · 🖌 Monet, Renoir
 
-<i>376 articles lus cette semaine, 23 retenus pour toi.</i>
+<i>378 articles lus cette semaine, 23 retenus pour toi.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/47c5bcb8-62ef-e5d7-55e7-f5121f409a30/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/b84a9755-ca8d-8bd5-5a59-e910b20e3ba5/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Self-Portrait</b>, 1887
-Vincent van Gogh (Dutch, 1853–1890)
-<i>Oil on artist&#x27;s board, mounted on cradled panel</i>
-Art Institute of Chicago · <a href="https://www.artic.edu/artworks/80607">voir en grand</a>
+<b>Haymaking at Éragny</b>, 1892
+Camille Pissarro (French, 1830–1903)
+<i>Oil on canvas</i>
+Art Institute of Chicago · <a href="https://www.artic.edu/artworks/87000">voir en grand</a>
 ────────────────────────────────────────
