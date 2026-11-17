@@ -207,6 +207,7 @@ STOP = {"exhibition", "exposition", "museum", "musee", "gallery", "with", "from"
 def tokens(title: str) -> set[str]:
     words = (re.sub(r"^(\d+)(m|bn|k|md|mds|millions?)$", r"\1", re.sub(r"'s$", "", w))
              for w in norm(title).split())
+    words = (w[:-1] if len(w) > 4 and w.endswith("s") else w for w in words)
     return {w for w in words if (len(w) > 3 or w.isdigit()) and w not in STOP}
 
 
