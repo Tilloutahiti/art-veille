@@ -1,4 +1,4 @@
-Test du 2026-11-17 22:07 UTC (commit 214a682)
+Test du 2026-11-17 22:14 UTC (commit 02325e5)
 === Aperçu du récap (rien n'est envoyé) ===
   ok   23  The Guardian – Art  
   ok   61  The Art Newspaper  
@@ -9,13 +9,13 @@ Test du 2026-11-17 22:07 UTC (commit 214a682)
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
   ok   52  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   14  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   15  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
   ok   31  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
   ok   29  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   38  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   39  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
   ok   61  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
   ok   25  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-411 articles lus, 383 nouveaux.
+413 articles lus, 225 nouveaux.
 🎨 <b>Ta veille art, semaine du 17 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
@@ -29,14 +29,14 @@ Test du 2026-11-17 22:07 UTC (commit 214a682)
 🇬🇧 <b>Londres</b>
 • <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0VwQWtrSG9sME1YUEhzRkhwQVp5Y25ZZFdUWnVKbnN2dVkxVGx5Zk5uM2JzeFB6b01NM2NUNVlfcmFhTk9SeDJBekdHZzdFdkQ4RGJMeFFmWlMxWVBYX3NaUk82MEFrOVIxRU9pTmY3NzBwYlVOWWRBektKZ3ZpYUJOcDNIbVlTNUtlczA3d1kwaEl0SU5PLU5tOWtwRWMzOTlVY21aWk5VNkNwaTJZNGZaYmcyRVBCYUdNaDA1SnYwRkdTZElfSmZIWmlwZXZHNUE?oc=5">Tate’s Bloomsbury group exhibition throws fresh light on early British enthusiasm for Van Gogh</a>
    <i>The Art Newspaper</i> · 🖌 Van Gogh
-• <a href="https://www.connaissancedesarts.com/arts-expositions/londres/van-eyck-renoir-tapisserie-de-bayeux-les-12-expositions-a-ne-pas-manquer-a-londres-cet-hiver-11218495/">Van Eyck, Renoir, Tapisserie de Bayeux : les 12 expositions à ne pas manquer à Londres cet hiver</a>
-   <i>Connaissance des Arts</i> · 🖌 Renoir
-• <a href="https://www.theartnewspaper.com/2026/11/10/comment-people-mock-renoir-but-painting-joy-no-easy-feat">Comment | People mock Renoir, but painting joy is no easy feat</a>
-   <i>The Art Newspaper</i> · 🖌 Renoir
-• <a href="https://www.theguardian.com/artanddesign/2026/nov/09/vanessa-bell-duncan-grant-review-bloomsbury-mediocre-modernists">A flaccid roam through Bloomsbury’s desperately mediocre modernists: Vanessa Bell &amp; Duncan Grant review</a>
-   <i>The Guardian – Art (+9 médias)</i> · 🖌 Cezanne, Picasso
 • <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1B3cDBDTERtQWk2bTh0Y0tKV1BhZFdWeFg5dzYwNjdmRmlTWEIxc29kRm80b2FZZlN3SFR3U3duRDhkZ3VJeVMyUzV4cVJTS0VCSUEwdVRxeVNDcW1SYnBKamtPbERldWl5MW55bkI0Sm1uS2U0emFyVTR1UXhUU2JYYVZhVmFqamRrTG5BTG9KSDQ?oc=5">Punk is in our DNA: Virgin backs V&amp;A’s Punk to Pop exhibition</a>
    <i>Virgin.com</i>
+• <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGk5X1hMaENQQmNwWDEzSTBMcjNnWk9RaDlLN2JHRW1idmRwT1hXTjZVandtb296Z3B6YW1DSG5jbWstX1VmSEs5Zzg4bWJ3emVOX2FMcF81T2tPaEJGSktRQmR5OFBFSEl2a1l0aE8yRktHRkZZckR3eTlBQUJWczJUT0M0OUxUZ2w5RWswM25sSkRhcTJQWXZraXMxNzFlcTRnaW9GTQ?oc=5">A Major V&amp;A Exhibition Will Track The Journey From Underground To Mainstream</a>
+   <i>London On The Inside</i>
+• <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWU1WFhxYWx4NjZQQ3QtNmNUMEp0ZTJ4bmN3UXZqaGVMQ1JSNjM1SkpHSTdZVzZ4MnNYbDRqbktjdncyWEhvd3BYc0xCRDZodndWX0IyWE5vZjhIZUdQR0hHOWhxUWxkM285LW1WY3ZKbUIxakVqZGxRZFVoM2ZCZEF0M2ppQWRURXQ4bTR5eE5pOEVZWjZn?oc=5">Constantinople to Istanbul: One City, Two Empires – exhibition large print guide</a>
+   <i>Victoria and Albert Museum</i>
+• <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQSi1GODRwU3lqcmpvMElEcEtPVlp1a2tJcjNjQVJwdjA4bG11MmN1WjJkQVRoRlhKbTNteUlqcFdqNkw4b2lVaUNWM19wVmhVUmRGZk0wY1gycVltc0FESHlQcE9XUEc4T2xxWFdFSW9MMFc3LTlmZXBPN0wwNVhZMkNBb0xveFlCLWFtRW1mZnZTbVBjUnAxVXJ5MWRNcVJCQ1p4UE0taHFHT1o3?oc=5">London Institution V&amp;A is Organizing a Special ‘Punk-to-Pop’ Exhibition</a>
+   <i>LIVING LIFE FEARLESS</i>
 ────────────────────────────────────────
 🇫🇷 <b>Paris</b>
 • <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYU1OWHlJX1B3LUNfUGtSZlhZczYwZTVQMGZ1Q3RqMURwS0pFUmlBSXZ0OVBicEJsd2Q5MlZEbWFsc29Ha21rbDBZVjF3aS1NdUJQZy1vN01rajhpV25Id09tcVBPQ1lseXh1ZUhnX3RCUlVZcUl4eTdNSGg0LWV6c2toVW5CckJRZllqUG9pbk44Smo2MG9IMHFocjItU0d2dGRldlJxVk5nMGtCTDB2WUpvNUJoRGRJdGE2MkVUNjM?oc=5">Expositions à Paris : un maître des ténèbres et une étoile de l’impressionnisme</a>
@@ -47,7 +47,7 @@ Test du 2026-11-17 22:07 UTC (commit 214a682)
    <i>Les Echos</i> · 🖌 Cassatt
 • <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTk1udkxoR1IyaEp0blJ1aDN5djVyV3VWenN1T3k4YV96dk9yYzBuOXNiS193SGk1Vk41YjR0UVYxanZoVWpyV1BTbWFadU02cjZyRlMybGFHTGZpN3VEMUNfd0pfV29PRnRGYl9lNUhNN1hNWi1VbUlEbnhnSmJMTkI0YW8tYTJ1YUd4TkE0QUlVSEVraTVQUE9VQS00SXE4NFJpbjBIc3dZMkdSaHo3emFSX0c1Q0Jl?oc=5">De Monet à Hockney, le paysage raconte plus d&#x27;un siècle d&#x27;histoire à Paris</a>
    <i>mesinfos</i> · 🖌 Monet, Hockney
-• <a href="https://www.connaissancedesarts.com/arts-expositions/paris/voila-quelquun-qui-sent-comme-moi-le-jour-ou-degas-a-repere-mary-cassatt-11218468/">« Voilà quelqu’un qui sent comme moi » : le jour où Degas a repéré Mary Cassatt</a>
+• <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ1lpeWpFUEkydWx2Z2FiWFBZUEN3Vks1Q2k1MENuak9aRlZFajY4dGlUZFpWRzBsZEpubFNmd0Q4bGx2cWVTQ0ltRGxTZE5rQlNZSnVuX0JSbTZNR2lIMC0wRUdONjJ0RGYyWkRpbHFRV3FTRnlHOHVFTFBzdkdhU21SWXJNelhBTnEzSVA3b3BJQ0Y2Qm9aUUw4TGZiQ1k5WExyVFJfSXI4WElrWTJnSWRnMXRMWHFwNFRJY0xhaHpJNUtfamdXb2tTNXNMOFhjal85WG05VHc?oc=5">« Voilà quelqu’un qui sent comme moi » : le jour où Degas a repéré Mary Cassatt</a>
    <i>Connaissance des Arts</i> · 🖌 Degas, Cassatt
 ────────────────────────────────────────
 🔨 <b>Ventes &amp; marché</b>
@@ -60,7 +60,7 @@ Test du 2026-11-17 22:07 UTC (commit 214a682)
 • <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFpoRzVUNzRnWWFnY3ctMmREVFNzWHBLSENNQ25fX3M0T1pwbzZhc0tTTkpHcjNad0F1Nzg4dGVkRWk1c25tTUd5XzlpbWxZQ2tpVGhoejFKYi1lcEl0c05xNklhb0Y3MUF3NmR2X0JKWWlDdGtqdkM4Y1VmQXZVSmNja0FyWWdoOWZXTElRTnZPYVRDZkJUaUZPSTZESjZnQlpRckZHOGNuN29kSlh6RlBXeF9mVzFnbi1IclB6M2RFU2lFV1lqbmNKSWZlWWVDZG5nb1JoUEhmZGs?oc=5">Inside Sotheby’s Abu Dhabi sale: Monet, Picasso and a piece of UAE art history</a>
    <i>The National</i> · 🖌 Monet, Picasso
 • <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0dHb0QtZW43Q1YwMjNSMjlQNlVzeG9rSnZETXRMWC1UU3B6a3R3dWpZbEE0dTFELTMyOEtjT25ubjFlbWdqUm5sUkVSbjlQaVJqTlhJRTdfR3lDX3J2SHR5X0hWSDNzNzBGbXVQMFNlWjc5WEVDWHN6ZXFTdmRPNlpfMmw1RHFzbGpSbXhOUDRZR28xSzBvcEVrcVZqYnc?oc=5">Amid Legal Controversy, Christie’s Withdraws Frida Kahlo Painting Hours Before Auction</a>
-   <i>ARTnews.com (+1 médias)</i> · 🖌 Frida Kahlo
+   <i>ARTnews.com</i> · 🖌 Frida Kahlo
 ────────────────────────────────────────
 🌍 <b>Ailleurs dans le monde de l'art</b>
 • <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdk1KX2NwUWRMRTdOd2RKSmpYSFdIYTdLLU8zblY4b1gwMDFnRDNPbWV3OEI5Ym5pRFpKcVNLMTBlQzBuSnBnMW1jcnl2XzlSclJxWENzOTdzNU9kRHA2eE5uQ1RfMS1wblVwdE1WQWZZSmx3N1VlRFVnemg2Yi0zMjNLZ0Nla3pUNVBXN2EtbkgyeWo1NDBVZ0dPNWt5bnUwVGhWdUkxTVlESTBpRjN2YWh3ZlF1SGFWTENDNFVrdHhhT245NERzWjgtc3FFUncwam1jUHd3?oc=5">À Elbeuf, une exposition invite à découvrir l’univers de Claude Monet à travers les arts numériques</a>
@@ -74,12 +74,12 @@ Test du 2026-11-17 22:07 UTC (commit 214a682)
 • <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWJVTGVLYndWMm1GWVhsbmw5eS16QTk3ZVhGcHFUQ3dMbUpfODBtZ2JqZXBvVGdhc0liMTJWaGlsV2kwRURCYmQzUmhTNlF6aUhEMG94ZzE2WS1iT2U4Nk12Q1pJdjBYT2ViR1ppV3hmNkpPcWdCeTVVREVpbGJqQklMal9xNEJxOWUtbGxtOWU0UHFJWnp0MnRIRExkUzNUTmZKTFZ6YnB0LXVudVJoT1hhcF90dXhGblFzU05wZ1NxV1RtYnhuLU1JM0l6VFZUTFdkeHJNbE9fV1FUb1A0aA?oc=5">From Renoir To Monet, The Rau Collection—An Exceptional Exhibition And A Troubled Legacy</a>
    <i>Forbes</i> · 🖌 Monet, Renoir
 
-<i>378 articles lus cette semaine, 23 retenus pour toi.</i>
+<i>381 articles lus cette semaine, 23 retenus pour toi.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/b84a9755-ca8d-8bd5-5a59-e910b20e3ba5/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/630b093e-f171-764c-6cc7-4bbfb009f789/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Haymaking at Éragny</b>, 1892
-Camille Pissarro (French, 1830–1903)
-<i>Oil on canvas</i>
-Art Institute of Chicago · <a href="https://www.artic.edu/artworks/87000">voir en grand</a>
+<b>Tree Trunks (study for La Grande Jatte)</b>, 1884
+Georges Seurat
+<i>Black Conté crayon on ivory laid paper</i>
+Art Institute of Chicago · <a href="https://www.artic.edu/artworks/69697">voir en grand</a>
 ────────────────────────────────────────
