@@ -105,10 +105,12 @@ def sources(cfg: dict) -> list[dict]:
 
 
 def fetch(src: dict) -> list[dict]:
-    r = requests.get(src["url"], headers=UA, timeout=25)
-    if r.status_code == 429:
-        time.sleep(20)
+    # Google News est parfois indisponible quelques minutes (429/503) : on patiente.
+    for wait in (15, 45, None):
         r = requests.get(src["url"], headers=UA, timeout=25)
+        if r.status_code not in (429, 500, 502, 503) or wait is None:
+            break
+        time.sleep(wait)
     r.raise_for_status()
     return parse_feed(r.content, src)
 
@@ -395,11 +397,14 @@ class Telegram:
     def photo(self, url: str, caption: str):
         if self.dry:
             print(f"[photo] {url}\n{caption}\n" + "─" * 40)
-        else:
-            img = requests.get(url, headers=UA, timeout=60)
-            img.raise_for_status()
-            self._call("sendPhoto", files={"photo": ("oeuvre.jpg", img.content, "image/jpeg")},
-                       caption=caption[:1024], parse_mode="HTML")
+            return
+        # L'image ne peut pas toujours être récupérée : dans ce cas on envoie
+        # le texte avec le lien vers l'œuvre.
+        try:
+            self._call("sendPhoto", photo=url, caption=caption[:1024], parse_mode="HTML")
+        except Exception as ex:
+            log(f"Image indisponible ({ex}), envoi du texte seul.")
+            self._call("sendMessage", text=caption, parse_mode="HTML")
 
 
 def chunk(msg: str, limit: int = 3800) -> list[str]:
