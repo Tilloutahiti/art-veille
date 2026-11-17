@@ -143,6 +143,7 @@ class Scorer:
         self.oth = compile_patterns(a["autres"])
         self.ldn = compile_patterns(l["londres"])
         self.par = compile_patterns(l["paris"])
+        self.etr = compile_patterns(l.get("etranger", []))
         self.expo = compile_patterns(m["expo"])
         self.mkt = compile_patterns(m["marche"])
         self.noise = compile_patterns(m["bruit"])
@@ -170,16 +171,17 @@ class Scorer:
         s += 1 if it.get("hint") else 0                  # recherche ciblée
 
         sl, sp = self.place_score(ldn), self.place_score(par)
-        if it.get("hint"):
-            rub = it["hint"]
-        elif mkt and not expo:
+        etr = hits(text, self.etr)
+        if it.get("hint") == "marche" or (mkt and not expo):
             rub = "marche"
-        elif sl and sl >= sp:
-            rub = "londres"
-        elif sp:
-            rub = "paris"
-        else:
+        elif sl == 3 or sp == 3:                      # un musée est cité
+            rub = "londres" if sl >= sp else "paris"
+        elif etr:
             rub = "ailleurs"
+        elif sl or sp:
+            rub = "londres" if sl >= sp else "paris"
+        else:
+            rub = it.get("hint") or "ailleurs"
         tags = list(dict.fromkeys(f.replace("*", "").title() for f in fav + oth))
         tags = [t for t in tags if not t.lower().startswith(("impressionnis", "post", "fauvis", "symbolis", "pre"))][:3]
         return {"score": s, "rubrique": rub, "tags": tags}
@@ -196,15 +198,15 @@ STOP = {"exhibition", "exposition", "museum", "musee", "gallery", "with", "from"
 
 def tokens(title: str) -> set[str]:
     words = (re.sub(r"'s$", "", w) for w in norm(title).split())
-    return {w for w in words if len(w) > 3 and w not in STOP}
+    return {w for w in words if (len(w) > 3 or w.isdigit()) and w not in STOP}
 
 
 def same_story(a: str, b: str) -> bool:
     ta, tb = tokens(a), tokens(b)
     common = ta & tb
-    if len(common) < 3:
-        return False
-    return len(common) / min(len(ta), len(tb)) >= 0.5
+    if len(common) >= 4:
+        return True
+    return len(common) >= 3 and len(common) / min(len(ta), len(tb)) >= 0.5
 
 
 # ── État ─────────────────────────────────────────────────────
@@ -257,6 +259,9 @@ def collect(cfg: dict, st: dict, from_file: str | None) -> None:
 def pick(cfg: dict, st: dict) -> tuple[list[dict], dict[str, list[dict]], int]:
     s = cfg["settings"]
     since = (NOW - timedelta(days=s["fenetre_jours"])).isoformat()
+    bad = [b.lower() for b in s.get("sources_bloquees", [])]
+    st["items"] = {k: v for k, v in st["items"].items()
+                   if not any(b in v["source"].lower() for b in bad)}
     total = sum(1 for v in st["items"].values() if v["first_seen"] >= since)
     pool = [dict(v, id=k) for k, v in st["items"].items()
             if not v["sent"] and v["published"] >= since]
@@ -266,7 +271,7 @@ def pick(cfg: dict, st: dict) -> tuple[list[dict], dict[str, list[dict]], int]:
     stories: list[dict] = []
     for it in pool:
         for s_ in stories:
-            if same_story(s_["title"], it["title"]):
+            if any(same_story(t, it["title"]) for t in [s_["title"]] + [a["title"] for a in s_["also"]]):
                 s_["also"].append(it)
                 break
         else:
@@ -282,7 +287,8 @@ def pick(cfg: dict, st: dict) -> tuple[list[dict], dict[str, list[dict]], int]:
     rest = stories[s["max_a_la_une"]:]
     by: dict[str, list[dict]] = {k: [] for k in SECTIONS}
     for x in rest:
-        if len(by[x["rubrique"]]) < s["max_par_rubrique"]:
+        same_tag = sum(1 for y in by[x["rubrique"]] if x["tags"] and y["tags"][:1] == x["tags"][:1])
+        if len(by[x["rubrique"]]) < s["max_par_rubrique"] and same_tag < 2:
             by[x["rubrique"]].append(x)
     return une, by, total
 
@@ -321,19 +327,21 @@ OEUVRE_ARTISTES = ["Claude Monet", "Vincent van Gogh", "Edouard Manet", "Paul Ga
 
 
 def oeuvre(st: dict) -> dict | None:
-    artist = random.choice(OEUVRE_ARTISTES)
-    r = requests.get(f"{MET}/search", params={"artistOrCulture": "true", "hasImages": "true",
-                                              "q": artist}, headers=UA, timeout=25)
-    ids = [i for i in (r.json().get("objectIDs") or []) if i not in st["oeuvres"]]
-    random.shuffle(ids)
-    last = artist.split()[-1].lower()
-    for oid in ids[:15]:
-        o = requests.get(f"{MET}/objects/{oid}", headers=UA, timeout=25).json()
-        if (o.get("isPublicDomain") and o.get("primaryImageSmall")
-                and last in norm(o.get("artistDisplayName", ""))
-                and o.get("classification") in ("Paintings", "Drawings", "Pastels & Oil Sketches")):
-            st["oeuvres"].append(oid)
-            return o
+    artists = random.sample(OEUVRE_ARTISTES, 4)
+    for artist in artists:
+        r = requests.get(f"{MET}/search", params={"artistOrCulture": "true", "hasImages": "true",
+                                                  "q": artist}, headers=UA, timeout=25)
+        r.raise_for_status()
+        ids = [i for i in (r.json().get("objectIDs") or []) if i not in st["oeuvres"]]
+        random.shuffle(ids)
+        last = norm(artist.split()[-1]).strip()
+        for oid in ids[:20]:
+            o = requests.get(f"{MET}/objects/{oid}", headers=UA, timeout=25).json()
+            if (o.get("isPublicDomain") and o.get("primaryImageSmall")
+                    and last in norm(o.get("artistDisplayName", ""))):
+                st["oeuvres"].append(oid)
+                return o
+        log(f"Œuvre : rien de convenable pour {artist} ({len(ids)} résultats)")
     return None
 
 

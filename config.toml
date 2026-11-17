@@ -17,6 +17,8 @@ max_a_la_une = 3
 fenetre_jours = 8
 # Envoyer une « œuvre de la semaine » (image + lien, musée The Met, gratuit).
 oeuvre_de_la_semaine = true
+# Sites à ignorer (morceau du nom ou de l'adresse du média).
+sources_bloquees = ["horticulture-abadie", "ad-hoc-news"]
 
 # ── Ses artistes ─────────────────────────────────────────────
 # Favoris : gros bonus. Autres : petit bonus.
@@ -50,6 +52,14 @@ paris = [
   "palais de tokyo", "musee maillol", "musee d'art et d'histoire du judaisme",
   "paris",
 ]
+# Villes hors Londres/Paris : l'article va dans « Ailleurs ».
+etranger = [
+  "amsterdam", "new york", "chicago", "washington", "boston", "los angeles",
+  "philadelphia", "madrid", "barcelona", "barcelone", "rome", "florence",
+  "venice", "venise", "milan", "berlin", "vienna", "vienne", "basel", "bale",
+  "zurich", "brussels", "bruxelles", "copenhagen", "oslo", "stockholm",
+  "tokyo", "hong kong", "sydney", "budapest", "edinburgh", "edimbourg",
+]
 
 # ── Mots-clés ────────────────────────────────────────────────
 [mots]
@@ -63,7 +73,7 @@ marche = [
   "phillips", "drouot", "artcurial", "sold for", "adjuge*", "record",
 ]
 # Malus : sujets à écarter.
-bruit = ["nft*", "crypto*", "bitcoin", "fashion week", "football", "premier league"]
+bruit = ["hun manet", "nft*", "crypto*", "bitcoin", "fashion week", "football", "premier league"]
 
 # ── Sources ──────────────────────────────────────────────────
 # Médias art (RSS). Si un flux casse, le bot continue sans lui et le signale
@@ -83,10 +93,6 @@ url = "https://news.artnet.com/feed"
 [[flux]]
 nom = "ARTnews"
 url = "https://www.artnews.com/feed/"
-
-[[flux]]
-nom = "Apollo"
-url = "https://www.apollo-magazine.com/feed/"
 
 [[flux]]
 nom = "Hyperallergic"
@@ -114,7 +120,6 @@ rubrique = "londres"
 [[google_news]]
 q = "London exhibition (Monet OR \"Van Gogh\" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)"
 langue = "en"
-rubrique = "londres"
 
 [[google_news]]
 q = "exposition (Orsay OR Orangerie OR Marmottan OR \"Fondation Louis Vuitton\" OR \"Jacquemart-André\")"
@@ -124,7 +129,6 @@ rubrique = "paris"
 [[google_news]]
 q = "exposition Paris (Monet OR \"Van Gogh\" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)"
 langue = "fr"
-rubrique = "paris"
 
 [[google_news]]
 q = "exposition (\"Grand Palais\" OR \"Petit Palais\" OR Louvre OR \"Musée d'Art Moderne\")"
