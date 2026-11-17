@@ -1,0 +1,98 @@
+Test du 2026-11-17 21:59 UTC (commit 3ede3f5)
+ok    23  The Guardian – Art  
+ok    61  The Art Newspaper  
+ok    10  Artnet News  
+ok    10  ARTnews  
+KO        Apollo    → 500 Server Error: Internal Server Error for url: https://apollo-magazine.com/feed/
+ok    15  Hyperallergic  
+ok    10  Connaissance des Arts  
+ok    12  Beaux Arts Magazine  
+ok    20  Le Monde – Culture  
+ok    51  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+ok    14  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+ok    31  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+ok    29  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+ok    38  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+ok    61  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+ok    25  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+
+15/16 sources fonctionnent.
+
+=== Aperçu du récap (rien n'est envoyé) ===
+  ok   23  The Guardian – Art  
+  ok   61  The Art Newspaper  
+  ok   10  Artnet News  
+  ok   10  ARTnews  
+  KO       Apollo    → 500 Server Error: Internal Server Error for url: https://apollo-magazine.com/feed/
+  ok   15  Hyperallergic  
+  ok   10  Connaissance des Arts  
+  ok   12  Beaux Arts Magazine  
+  ok   20  Le Monde – Culture  
+  ok   51  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   14  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   31  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   29  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+  ok   38  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   61  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   25  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+410 articles lus, 383 nouveaux.
+🎨 <b>Ta veille art, semaine du 17 nov.</b>
+
+⭐ <b>À ne pas manquer</b>
+• <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmlxMTV0RDQ2MnNmTk5VaFFublVtSUdRV0c5YzREeF83V1JUOWlhdW50SlI5SUhLd3NDY0M5MTY4N0JRQjA5eEh3U3pVQnM2bkxab0M0dDQwdml0UGlmd2dfTC1lN2V2UjhRU0Q5VUkwLU4ybm1jQ0Y4eWFnc1Nqemp5R3FUcjEwWWhkX3pGSkozcVJ1ZktKNld5bzM3TWsz?oc=5">Paris, au musée d&#x27;Orsay, l&#x27;exposition de l&#x27;artiste Mary Cassatt</a>
+   <i>Montenapo Daily (+2 médias)</i> · 🖌 Cassatt
+• <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVZwWXlDSS1YYW9vUTRFaGsxSTN1V3JYUzdtWmN0d1M3aUxtSlRvTkE0WG9xOWhpN1pJODRvRWdnNFhCcFR6ZUdleDBsR1RDUVRpNEpOOWdFQjR6TTNjWjRMWmFmSEowVWJaNUFGVGJqZkNEbEk0a3BxdU9OOWlFek93bkE1QnVWbHBLRFN6OXZ3R0o3?oc=5">Exposition Cezanne et nous au Grand Palais</a>
+   <i>Connaissance des Arts (+1 médias)</i> · 🖌 Cezanne
+• <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9mRXd5dmNNMW5OdzlUUWVrMTVoV2VhWVRqai1lS2hENEcwWHQ1OXBDbVM0ZnVFeUJGaWgycWRWeTYwcHdQbEpHNEs0TU9HdUZfODlyM0tlMWVMa3ZNdFhSZ3hyUTdDQ0ZkSWhmbkNn?oc=5">Nuit des Musées 2026 : le musée Marmottan Monet ouvre ses portes gratuitement pour une nocturne exceptionnelle</a>
+   <i>https://horticulture-abadie-pyrenees.com/</i> · 🖌 Monet
+
+🇬🇧 <b>Londres</b>
+• <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0VwQWtrSG9sME1YUEhzRkhwQVp5Y25ZZFdUWnVKbnN2dVkxVGx5Zk5uM2JzeFB6b01NM2NUNVlfcmFhTk9SeDJBekdHZzdFdkQ4RGJMeFFmWlMxWVBYX3NaUk82MEFrOVIxRU9pTmY3NzBwYlVOWWRBektKZ3ZpYUJOcDNIbVlTNUtlczA3d1kwaEl0SU5PLU5tOWtwRWMzOTlVY21aWk5VNkNwaTJZNGZaYmcyRVBCYUdNaDA1SnYwRkdTZElfSmZIWmlwZXZHNUE?oc=5">Tate’s Bloomsbury group exhibition throws fresh light on early British enthusiasm for Van Gogh</a>
+   <i>The Art Newspaper</i> · 🖌 Van Gogh
+• <a href="https://www.connaissancedesarts.com/arts-expositions/londres/van-eyck-renoir-tapisserie-de-bayeux-les-12-expositions-a-ne-pas-manquer-a-londres-cet-hiver-11218495/">Van Eyck, Renoir, Tapisserie de Bayeux : les 12 expositions à ne pas manquer à Londres cet hiver</a>
+   <i>Connaissance des Arts</i> · 🖌 Renoir
+• <a href="https://www.theartnewspaper.com/2026/11/10/comment-people-mock-renoir-but-painting-joy-no-easy-feat">Comment | People mock Renoir, but painting joy is no easy feat</a>
+   <i>The Art Newspaper</i> · 🖌 Renoir
+• <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOTl9RdU4wQ3MxcWc5T3NyV1ZvNmhCVXNkbUxJWGd3bENpdDlUZXowbG5NaHVwME41dWFUa3J0clJnNzFTb3FJOGsxM2w4X0FPZWwzVW9veWdmNFVCUUQ3eURCQkNzNVo3YXNoWFpSVk41MllPSHJ6dVpNQk1abGIxNGxraGdPdU1Fb0ZKM3pMall1bTBFYlE?oc=5">Mary Cassatt Exhibition Reclaims Her Place in Impressionism</a>
+   <i>JournalArta (+1 médias)</i> · 🖌 Cassatt
+• <a href="https://www.theguardian.com/artanddesign/2026/nov/09/vanessa-bell-duncan-grant-review-bloomsbury-mediocre-modernists">A flaccid roam through Bloomsbury’s desperately mediocre modernists: Vanessa Bell &amp; Duncan Grant review</a>
+   <i>The Guardian – Art (+5 médias)</i> · 🖌 Cezanne, Picasso
+────────────────────────────────────────
+🇫🇷 <b>Paris</b>
+• <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1wYVh5SEVCb2xNV2taTVJ5cDN3OFYyV1lpLVFOd0VvMV8yN3hadW1zdHYyQzlORjRyMTUtSWUteTh6bk5NMDZicm55UHlTYmg1TTN4cUtqZFRLYkdkSnlzQ1hSNTBqR21hYWVFTGN0SQ?oc=5">Giovanni Segantini enfin à l’honneur au Musée Marmottan Monet : une plongée dans les montagnes symbolistes</a>
+   <i>https://horticulture-abadie-pyrenees.com/</i> · 🖌 Monet
+• <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYU1OWHlJX1B3LUNfUGtSZlhZczYwZTVQMGZ1Q3RqMURwS0pFUmlBSXZ0OVBicEJsd2Q5MlZEbWFsc29Ha21rbDBZVjF3aS1NdUJQZy1vN01rajhpV25Id09tcVBPQ1lseXh1ZUhnX3RCUlVZcUl4eTdNSGg0LWV6c2toVW5CckJRZllqUG9pbk44Smo2MG9IMHFocjItU0d2dGRldlJxVk5nMGtCTDB2WUpvNUJoRGRJdGE2MkVUNjM?oc=5">Expositions à Paris : un maître des ténèbres et une étoile de l’impressionnisme</a>
+   <i>Sud Ouest</i>
+• <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMlJpMU95dVJHaXFYWTBwZDhtUTlHV1JyQ2V0aHlyWjFFZF84dGxnazRKT2VDQ2ZPaDFza0tsaVB6QWI5d2t6VFNfRVVzMTZHQkxQM2ZlbFVfd1hGREpsdEF2NkdtMFNqdEF4TmtsUTRZZlVIU0ppNnNhUF84MnA4MkdVRUFWYWxDd2pVNlZvbU5jSUxkXzh1cHB0X3FxdlRpWG1UX3VpQmM3cWg3V3VQX24wVHZoVXVhaENRUVVLUkMyNzZNVm1WdHJRNGVoUTJSTDd2MDROU0lIdw?oc=5">Au Van Gogh Museum d’Amsterdam, une magnifique rétrospective de James McNeill Whistler</a>
+   <i>Télérama</i> · 🖌 Van Gogh, Whistler
+• <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX3pBeUl5Q3dZUmRKc0tTVW9fSnBPdWRWcFdYS2tpSmZDOXpvS2kxSDdKSmlfbi11cTBIMnR6eWVyTU9WRHY0eGV5eVdNdDlvQjhiV3NnTC1LRVlyRzZwSWV0MmN1bVc2ZGRNUVdxMDM0V0tUZUh2V0g5LU0tU2dzUmtWLVdBUkxpSjhxZmZKMDlwaGdJRHlRZGpjMG9YVkhRTm5KMnp0aUkyLVZqTTZpeGx1QUwya2RqVFczWkdBNlNQWlBISnlpUUp6a18ySkZLcU5QTmV6TQ?oc=5">Atelier d’écriture en lien avec l’exposition « Monet, peindre le temps » Montparnasse Paris – 6 décembre 2026</a>
+   <i>Unidivers</i> · 🖌 Monet
+• <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdk1KX2NwUWRMRTdOd2RKSmpYSFdIYTdLLU8zblY4b1gwMDFnRDNPbWV3OEI5Ym5pRFpKcVNLMTBlQzBuSnBnMW1jcnl2XzlSclJxWENzOTdzNU9kRHA2eE5uQ1RfMS1wblVwdE1WQWZZSmx3N1VlRFVnemg2Yi0zMjNLZ0Nla3pUNVBXN2EtbkgyeWo1NDBVZ0dPNWt5bnUwVGhWdUkxTVlESTBpRjN2YWh3ZlF1SGFWTENDNFVrdHhhT245NERzWjgtc3FFUncwam1jUHd3?oc=5">À Elbeuf, une exposition invite à découvrir l’univers de Claude Monet à travers les arts numériques</a>
+   <i>Paris Normandie</i> · 🖌 Monet
+────────────────────────────────────────
+🔨 <b>Ventes &amp; marché</b>
+• <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxObjZtS29BV0pxNl9CUlZjSVpZSE1MTS01R1JsNllJM2VIQUhwMjNVOUNZVXpkcjZtaUNVanJaWm5qQjZPVS1sLTZ6UjQ3YmhQSnI3TkRoQVlKN2g3MlQ3M0NyRGRCbGxUX3l3OUM4azNjQVQzRGFnQ0ZGcVZ0Wk13TWM5N1YzLWVBdVVZV3Q3V19OVVprZktCVGVRRHdOZmlnNjJiYnBvOUtyS05BczZ2UmV2QnU?oc=5">Sotheby&#x27;s disputes demand for return of $180 million Van Gogh painting ahead of auction</a>
+   <i>ForumDaily New York (+6 médias)</i> · 🖌 Van Gogh
+• <a href="https://news.google.com/rss/articles/CBMilwNBVV95cUxObDlhVExCLThIV1NOQ09LRXlEbVY1Uy1MZnpTY25tRlR3TnpabjJjSGlvRHdFNnFBbFhudk52MGNINVlpRG10Rm9UU21HanFFbzlERTBMRjI1RmYtZG4wNXlxNzNjVkhuaFNQQnNJZ0RsYnVIYWVBblhlaGtZNGR6VUQxVXRfM21fMmh6R29WY1dNV1FpNFpnNzY1YU4tTl82SGFNQ1hHYVdnaEdqVnItNnkzZHlQZFg4Q3Z2MGpiWUZfTXJVWmVKckZSMnA5dWNwSXgxbWtHN0xLUlI3VTl3VFR5NjFSekg4aXBRZkhvbzdlaTRzYmptejhZNkdxdXdoLUR4M1hPb2xxbmYyTzh4OFYyb1VMclRXMmxFRWxfTGh4TFMtWUNaYTR5Q1gtaVRmWk9nQ1U5OVZFaTUxcFA2Qk1DaktkLTJJei1PMk53SlhiTUNPTHY3cUlZd25rZFdiZ1VoSFJtR0pqTTR1clA2RXVqZzdLN3BSdUdxYTdFUjR2elFPSlozaUpXWV90OGFEdGRkT3hCVdIBnANBVV95cUxQNk9WUnRYQVd3bjBvN0plZzc1aGpFNkpyTHRkM0R5YjdSVWhtbHdCWmY5RmtDdFFiQTVVeVl4UVQ0OWMxbUZJZ1ByYXBvV0J2cUU3TUJybG51NXdLUGFHV0pkUHZUdVNYbkFhYk93c0xyeU1HcHpSNUJjY2ZQelBRQWhNUVZybE5uOUdwSGlWeGU3X1JRZ0ZlM0xIZ0k0X0tzcXhzUGJhcWtKRTF4UkxOUUgzd09uejBXNWZib05SU0lwZkNVUnZEN19zSHNGcWFvRXdjdjRmZmd2R29HcmJWV19USTdXc19QQ0oyUzZ0ZkJVWERnNGQxNGxCeGh3bHlUcThtVjhueUVVdHZud2NYOGdHNXR2Nml4UGYxV1VtbzJKM3Z5MEVDY3dFcGhxS1owR1NscHBad3NOVXlmVGdFcVJrRFJTR0tlNktKZE9DalN1SElYWnZOOVROLWdGWUprLXB5U29OVnJkWFU2ZUJwbUVzTk1MZktGU1Y1NTJsUmJ5MnJNWnd5UGNWcDN5OXZZc3VuZGdCUURyRU5y?oc=5">A Van Gogh painting expected to fetch $180 million at Sotheby’s in New York faces a last-minute challenge</a>
+   <i>The Times of India (+3 médias)</i> · 🖌 Van Gogh
+• <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdTYxTHVoZUpfUjFNZmluU1Y1MHBOWDNnLV9JbzYybHNxZEJrR0x4NnB6TlpqMk5ZUWNXWVlRUVhicVAzdWd6TlBWdHVSSllfMlAxWmRrZlJVMFZEdG1FcmRRRVBkMFRsMlF4V2NYUkJ4cUxHQjB0blR6QkROLVFJZklNXzRiamJYTG15VzBDamJVQjc3ZEs0MHpsODNSalJmbFpSTVhORGtlTWtmb0F1OUQ1RzBLTFA4UWpDZWxybDZ4OGdKSW9yT2p3QXp5b1BNTm5rNlNNRTA5enJXWHNIcmJkZS0zZ0U?oc=5">Van Gogh auction to go ahead, despite last-minute claim the US$180M painting was sold ‘under duress’ in Nazi era</a>
+   <i>CP24 (+4 médias)</i> · 🖌 Van Gogh
+• <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPendiYy00RFh2dXRhaHZlU0d1SHN4bHdnS0Rad0lMM0VYQzNYZ3k3MVBPa1hBNTBzOWVUWHcxQlpaTXppSFU5OFhTczNKVmlOVG5QRDJQbWtOSkZBVks5UEpSVHNGTkZKVnNZTldHdmQwZk5rRFFselVmS3dJZm1fRnVaY2ppcDJuRjljTXpIem1zRklTLTFPTlN2Wlp6V3Y4WlFzZlRUWTNmUQ?oc=5">Sotheby’s, Blaquier-Arrieta Family Reach Deal With Fischer Heirs, Clearing Way for $180 M. Van Gogh Sale</a>
+   <i>ARTnews.com (+4 médias)</i> · 🖌 Van Gogh
+• <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tTFh4dVBvUlBRVWktOEN0SFhsQlpsWFNWRUxGVEEtczhHSVY5YzZOOW11SmN6YVhRM1RrN190N3V2YlVtLVdmVHhrUmVhcGNmNVJZbHNIQkxvSVAtMzVjaw?oc=5">Jewish heirs seek to block $180 million Van Gogh auction over Nazi-era sale</a>
+   <i>Ynetnews (+8 médias)</i> · 🖌 Van Gogh
+────────────────────────────────────────
+🌍 <b>Ailleurs dans le monde de l'art</b>
+• <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxORkpJbkxjSGEzaXAwcDg3bEp2c25iUXZhekJPdmZqM1M3RlJUNW83SUowem56SW82R1JUbVJrU0hwLXNJd0F4Rl96TU5vRGRhT1hYUkEycGF6eFdENU1lTHBzZGZOeVpSRU43cDY1NFZ3a3drYWFuTVpkU2w0MDN2UElPNW9hTEgwV1ZsOUd4S1Ryd01oRGZaNjlxZkFaRzg?oc=5">“Bonjour Monsieur Gauguin”: Rare Exhibition Reveals the French Master’s World</a>
+   <i>Hungary Today</i> · 🖌 Gauguin
+• <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWJVTGVLYndWMm1GWVhsbmw5eS16QTk3ZVhGcHFUQ3dMbUpfODBtZ2JqZXBvVGdhc0liMTJWaGlsV2kwRURCYmQzUmhTNlF6aUhEMG94ZzE2WS1iT2U4Nk12Q1pJdjBYT2ViR1ppV3hmNkpPcWdCeTVVREVpbGJqQklMal9xNEJxOWUtbGxtOWU0UHFJWnp0MnRIRExkUzNUTmZKTFZ6YnB0LXVudVJoT1hhcF90dXhGblFzU05wZ1NxV1RtYnhuLU1JM0l6VFZUTFdkeHJNbE9fV1FUb1A0aA?oc=5">From Renoir To Monet, The Rau Collection—An Exceptional Exhibition And A Troubled Legacy</a>
+   <i>Forbes</i> · 🖌 Monet, Renoir
+• <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPM3VfaDdxbGZfemFSVVY5dU85b2NqVmxNRFA2Y2dBNzlmTDE1QmRiWWJTUy00ZlVsM3Jkbm9pTE11OUV5UjZrRkhRaGJZWmJRcW4wYVJKVThsVndEdGJSX2owOGJyVEpPZnBVVm85QkRQN2tCRzNBV3g2aDRQaE5kS2pn?oc=5">What Van Gogh Saw: A Photographer’s Journey</a>
+   <i>Art Institute of Chicago</i> · 🖌 Van Gogh
+• <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQmdGYi16dUdmWlpISUJZSm1TTWdLeF9wVzBINWpmS1FSZV96UW5WTFFWZWhmVFQwWVhLRWRWNURwOHNBTHluV1d4d19xbERRXzVPdy1UR29fWVl2cVladUpLUC1HTWRNaVFQR2VaUGNJM1dwWXdJalZaR1lhLV9NaXUxcnNrM0hYOUloOS1ZbzAybnFBak9jMFBZcTA1clpLcjgwdkVrTGxNbDhEZHh5bGJqa0V0M01OTmRGUDNlb0RhampZVHVVcjZlc282MFFqd2RaQ1dnUXdnUWM?oc=5">Prime Minister Hun Manet, French President, and Senior Vietnamese Leaders Visit Metfone Booth at FrancoTech 2026</a>
+   <i>Cambodianess</i> · 🖌 Manet
+• <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPYV93Z2dpSkgydHVnVXR1SjB6aDNVNi1heTJQeWdHcHhDbWxGaVlReGpTV1p6UE9JMWYxVm1IaW9aNFZvZWQ5SFlkNU9wMGRSem55dFh5R3BMMXdubEZOV210LTNsUG5HVW5UZFRvdnhIWjF0UmNDbWtvZVQ1dGc1NC04czM3QmplQUhKOEtDejdiNVU0Y0xHSm50aUZCX1NyRjRzeFdTV0xtN2pkWWF3?oc=5">Van Gogh Museum hosts Vincent on Friday on 27 November</a>
+   <i>ad-hoc-news.de</i> · 🖌 Van Gogh
+
+<i>383 articles lus cette semaine, 23 retenus pour toi.</i>
+────────────────────────────────────────
