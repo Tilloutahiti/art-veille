@@ -1,0 +1,43 @@
+name: Test des sources
+
+# Se lance tout seul quand la config ou le code change, et enregistre
+# le résultat dans state/check.txt (lisible directement dans le repo).
+on:
+  push:
+    branches: [main]
+    paths: ["config.toml", "veille_art.py", ".github/workflows/check-sources.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille-art
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tester chaque source
+        run: |
+          {
+            echo "Test du $(date -u '+%Y-%m-%d %H:%M UTC') (commit ${GITHUB_SHA::7})"
+            python veille_art.py check 2>&1
+            echo
+            echo "=== Aperçu du récap (rien n'est envoyé) ==="
+            python veille_art.py digest --dry-run --no-state 2>&1
+          } > state/check.txt || true
+          cat state/check.txt
+      - name: Enregistrer le résultat
+        run: |
+          git config user.name "veille-art-bot"
+          git config user.email "veille-art-bot@users.noreply.github.com"
+          git add state/check.txt
+          git diff --cached --quiet || (git commit -m "check: résultat du test des sources" && git pull --rebase -q && git push)
