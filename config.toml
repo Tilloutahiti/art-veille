@@ -59,6 +59,8 @@ etranger = [
   "venice", "venise", "milan", "berlin", "vienna", "vienne", "basel", "bale",
   "zurich", "brussels", "bruxelles", "copenhagen", "oslo", "stockholm",
   "tokyo", "hong kong", "sydney", "budapest", "edinburgh", "edimbourg",
+  "dundee", "glasgow", "scotland", "ecosse", "abu dhabi", "dubai", "elbeuf",
+  "rouen", "giverny", "normandie", "normandy", "lyon", "marseille", "bordeaux",
 ]
 
 # ── Mots-clés ────────────────────────────────────────────────
@@ -71,6 +73,11 @@ expo = [
 marche = [
   "auction*", "enchere*", "christie's", "christies", "sotheby's", "sothebys",
   "phillips", "drouot", "artcurial", "sold for", "adjuge*", "record",
+]
+# Gros bonus : l'info qui compte vraiment pour réserver à temps.
+billets = [
+  "billetterie", "tickets on sale", "tickets now on sale", "book now",
+  "booking opens", "tickets go on sale", "reservations ouvertes", "ouverture des reservations",
 ]
 # Malus : sujets à écarter.
 bruit = ["hun manet", "nft*", "crypto*", "bitcoin", "fashion week", "football", "premier league"]

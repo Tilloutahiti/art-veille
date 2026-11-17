@@ -29,8 +29,6 @@ jobs:
         run: |
           {
             echo "Test du $(date -u '+%Y-%m-%d %H:%M UTC') (commit ${GITHUB_SHA::7})"
-            python veille_art.py check 2>&1
-            echo
             echo "=== Aperçu du récap (rien n'est envoyé) ==="
             python veille_art.py digest --dry-run --no-state 2>&1
           } > state/check.txt || true

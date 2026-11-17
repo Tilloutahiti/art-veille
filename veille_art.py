@@ -106,6 +106,9 @@ def sources(cfg: dict) -> list[dict]:
 
 def fetch(src: dict) -> list[dict]:
     r = requests.get(src["url"], headers=UA, timeout=25)
+    if r.status_code == 429:
+        time.sleep(20)
+        r = requests.get(src["url"], headers=UA, timeout=25)
     r.raise_for_status()
     return parse_feed(r.content, src)
 
@@ -147,6 +150,7 @@ class Scorer:
         self.expo = compile_patterns(m["expo"])
         self.mkt = compile_patterns(m["marche"])
         self.noise = compile_patterns(m["bruit"])
+        self.tix = compile_patterns(m.get("billets", []))
 
     @staticmethod
     def place_score(found: list[str]) -> int:
@@ -156,7 +160,7 @@ class Scorer:
 
     def score(self, it: dict) -> dict:
         title = norm(it["title"])
-        text = norm(it["title"] + " " + it.get("summary", ""))
+        text = norm(it["title"] + " " + it.get("summary", "") + " " + it.get("source", ""))
         fav, oth = hits(text, self.fav), hits(text, self.oth)
         ldn, par = hits(text, self.ldn), hits(text, self.par)
         expo, mkt = hits(text, self.expo), hits(text, self.mkt)
@@ -167,13 +171,17 @@ class Scorer:
         s += 3 if expo else 0
         s += max(self.place_score(ldn), self.place_score(par))
         s += 2 if mkt else 0
+        s += 4 if hits(text, self.tix) else 0          # billetterie ouverte !
         s -= 6 if hits(text, self.noise) else 0
         s += 1 if it.get("hint") else 0                  # recherche ciblée
 
         sl, sp = self.place_score(ldn), self.place_score(par)
         etr = hits(text, self.etr)
+        city = any(norm(f).strip() in CITY_WORDS for f in ldn + par)
         if it.get("hint") == "marche" or (mkt and not expo):
             rub = "marche"
+        elif etr and not city:
+            rub = "ailleurs"
         elif sl == 3 or sp == 3:                      # un musée est cité
             rub = "londres" if sl >= sp else "paris"
         elif etr:
@@ -197,7 +205,8 @@ STOP = {"exhibition", "exposition", "museum", "musee", "gallery", "with", "from"
 
 
 def tokens(title: str) -> set[str]:
-    words = (re.sub(r"'s$", "", w) for w in norm(title).split())
+    words = (re.sub(r"^(\d+)(m|bn|k|md|mds|millions?)$", r"\1", re.sub(r"'s$", "", w))
+             for w in norm(title).split())
     return {w for w in words if (len(w) > 3 or w.isdigit()) and w not in STOP}
 
 
@@ -241,7 +250,7 @@ def collect(cfg: dict, st: dict, from_file: str | None) -> None:
                 log(f"  ok  {len(got):3d}  {src['nom']}  {src.get('q', '')}")
             except Exception as ex:
                 log(f"  KO       {src['nom']}  {src.get('q', '')}  → {ex}")
-            time.sleep(0.5)
+            time.sleep(2)
     new = 0
     for it in raw:
         iid = item_id(it)
@@ -319,39 +328,43 @@ def build_digest(cfg: dict, st: dict) -> tuple[str, list[dict]]:
     return "\n\n".join(parts), shown
 
 
-# ── Œuvre de la semaine (The Met, API ouverte, sans clé) ─────
-MET = "https://collectionapi.metmuseum.org/public/collection/v1"
+# ── Œuvre de la semaine (Art Institute of Chicago, API ouverte, sans clé) ──
+AIC = "https://api.artic.edu/api/v1"
 OEUVRE_ARTISTES = ["Claude Monet", "Vincent van Gogh", "Edouard Manet", "Paul Gauguin",
-                   "Edgar Degas", "Paul Cézanne", "Auguste Renoir", "Camille Pissarro",
-                   "Berthe Morisot", "Mary Cassatt", "Alfred Sisley", "Georges Seurat"]
+                   "Edgar Degas", "Paul Cezanne", "Pierre-Auguste Renoir", "Camille Pissarro",
+                   "Berthe Morisot", "Mary Cassatt", "Gustave Caillebotte", "Georges Seurat",
+                   "Henri de Toulouse-Lautrec", "Alfred Sisley"]
 
 
 def oeuvre(st: dict) -> dict | None:
-    artists = random.sample(OEUVRE_ARTISTES, 4)
-    for artist in artists:
-        r = requests.get(f"{MET}/search", params={"artistOrCulture": "true", "hasImages": "true",
-                                                  "q": artist}, headers=UA, timeout=25)
+    for artist in random.sample(OEUVRE_ARTISTES, 4):
+        r = requests.get(f"{AIC}/artworks/search", headers=UA, timeout=25, params={
+            "q": artist, "limit": 60,
+            "query[term][is_public_domain]": "true",
+            "fields": "id,title,artist_title,artist_display,date_display,medium_display,image_id,artwork_type_title"})
         r.raise_for_status()
-        ids = [i for i in (r.json().get("objectIDs") or []) if i not in st["oeuvres"]]
-        random.shuffle(ids)
         last = norm(artist.split()[-1]).strip()
-        for oid in ids[:20]:
-            o = requests.get(f"{MET}/objects/{oid}", headers=UA, timeout=25).json()
-            if (o.get("isPublicDomain") and o.get("primaryImageSmall")
-                    and last in norm(o.get("artistDisplayName", ""))):
-                st["oeuvres"].append(oid)
-                return o
-        log(f"Œuvre : rien de convenable pour {artist} ({len(ids)} résultats)")
+        ok = [o for o in r.json().get("data", [])
+              if o.get("image_id") and o["id"] not in st["oeuvres"]
+              and last in norm(o.get("artist_title") or "")
+              and o.get("artwork_type_title") in ("Painting", "Drawing and Watercolor")]
+        if ok:
+            o = random.choice(ok)
+            st["oeuvres"].append(o["id"])
+            o["image"] = f"https://www.artic.edu/iiif/2/{o['image_id']}/full/843,/0/default.jpg"
+            o["url"] = f"https://www.artic.edu/artworks/{o['id']}"
+            return o
+        log(f"Œuvre : rien de convenable pour {artist}")
     return None
 
 
 def oeuvre_caption(o: dict) -> str:
     t = html.escape(o.get("title", ""))
-    a = html.escape(o.get("artistDisplayName", ""))
-    d = html.escape(o.get("objectDate", ""))
-    m = html.escape(o.get("medium", ""))
-    return (f"🖼 <b>L'œuvre de la semaine</b>\n<b>{t}</b>\n{a}, {d}\n<i>{m}</i>\n"
-            f"The Met, New York · <a href=\"{html.escape(o.get('objectURL', ''))}\">voir en grand</a>")
+    a = html.escape((o.get("artist_display") or "").split("\n")[0])
+    d = html.escape(o.get("date_display", ""))
+    m = html.escape(o.get("medium_display", ""))
+    return (f"🖼 <b>L'œuvre de la semaine</b>\n<b>{t}</b>, {d}\n{a}\n<i>{m}</i>\n"
+            f"Art Institute of Chicago · <a href=\"{html.escape(o['url'])}\">voir en grand</a>")
 
 
 # ── Telegram ─────────────────────────────────────────────────
@@ -363,10 +376,10 @@ class Telegram:
         if not dry and (not self.token or not self.chats):
             sys.exit("TELEGRAM_BOT_TOKEN et TELEGRAM_CHAT_ID sont requis (ou --dry-run).")
 
-    def _call(self, method: str, **data):
+    def _call(self, method: str, files=None, **data):
         for chat in self.chats:
             r = requests.post(f"https://api.telegram.org/bot{self.token}/{method}",
-                              data=dict(data, chat_id=chat), timeout=30)
+                              data=dict(data, chat_id=chat), files=files, timeout=60)
             if not r.ok:
                 raise RuntimeError(f"Telegram {method}: {r.status_code} {r.text[:300]}")
 
@@ -382,7 +395,10 @@ class Telegram:
         if self.dry:
             print(f"[photo] {url}\n{caption}\n" + "─" * 40)
         else:
-            self._call("sendPhoto", photo=url, caption=caption[:1024], parse_mode="HTML")
+            img = requests.get(url, headers=UA, timeout=60)
+            img.raise_for_status()
+            self._call("sendPhoto", files={"photo": ("oeuvre.jpg", img.content, "image/jpeg")},
+                       caption=caption[:1024], parse_mode="HTML")
 
 
 def chunk(msg: str, limit: int = 3800) -> list[str]:
@@ -437,7 +453,7 @@ def main() -> int:
             try:
                 o = oeuvre(st)
                 if o:
-                    tg.photo(o["primaryImageSmall"], oeuvre_caption(o))
+                    tg.photo(o["image"], oeuvre_caption(o))
             except Exception as ex:
                 log(f"Œuvre de la semaine indisponible : {ex}")
 
