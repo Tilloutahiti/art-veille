@@ -25,9 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -47,4 +47,14 @@ jobs:
           git config user.name "veille-art-bot"
           git config user.email "veille-art-bot@users.noreply.github.com"
           git add state/
-          git diff --cached --quiet || (git commit -m "state: maj articles" && git pull --rebase -q && git push)
+          git diff --cached --quiet && exit 0
+          git commit -q -m "state: maj articles"
+          # Si une autre exécution a poussé entre-temps : on se recale et on réessaie.
+          for i in 1 2 3 4; do
+            git push -q && exit 0
+            git fetch -q origin main
+            git reset -q --soft origin/main
+            git commit -q -m "state: maj articles"
+            sleep $((i * 3))
+          done
+          exit 1
