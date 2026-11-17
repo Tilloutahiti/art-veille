@@ -43,8 +43,12 @@ jobs:
           # Si une autre exécution a poussé entre-temps : on se recale et on réessaie.
           for i in 1 2 3 4; do
             git push -q && exit 0
+            rm -rf /tmp/save && mkdir -p /tmp/save && cp -r state /tmp/save/
             git fetch -q origin main
-            git reset -q --soft origin/main
+            git reset -q --hard origin/main
+            cp -r /tmp/save/state/. state/
+            git add state/check.txt
+            git diff --cached --quiet && exit 0
             git commit -q -m "check: résultat du test des sources"
             sleep $((i * 3))
           done
