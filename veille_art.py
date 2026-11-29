@@ -362,11 +362,12 @@ def fit(msg: str, limit: int = 4000) -> str:
 
 
 # ── Gemini (gratuit, optionnel) : résumés + vérification par recherche Google ──
-GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-2.5-flash",
-                             "gemini-flash-latest") if m]
+# Google retire régulièrement d'anciens modèles : on essaie dans l'ordre.
+GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-3.8-flash",
+                             "gemini-flash-latest", "gemini-flash-lite-latest") if m]
 
 
-def gemini(prompt: str, search: bool = True, budget: int = 300) -> str | None:
+def gemini(prompt: str, search: bool = True, budget: int = 420) -> str | None:
     """Appelle Gemini en s'arrêtant au bout de `budget` secondes au total."""
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
@@ -388,7 +389,7 @@ def gemini(prompt: str, search: bool = True, budget: int = 300) -> str | None:
                 try:
                     r = requests.post(
                         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                        params={"key": key}, json=body, timeout=min(150, left))
+                        params={"key": key}, json=body, timeout=min(200, left))
                 except requests.RequestException as ex:
                     log(f"Gemini {model} : {ex}")
                     break
@@ -399,6 +400,9 @@ def gemini(prompt: str, search: bool = True, budget: int = 300) -> str | None:
                 break
             if r is None:
                 continue
+            if r.status_code == 404:
+                log(f"Gemini : modèle {model} indisponible, on essaie le suivant.")
+                break
             if r.status_code in (401, 402, 403):
                 log(f"Gemini : clé refusée ({r.status_code}) {r.text[:200]}")
                 return None
