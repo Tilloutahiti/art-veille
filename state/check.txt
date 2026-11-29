@@ -1,4 +1,4 @@
-Test du 2026-11-29 22:48 UTC (commit c579038)
+Test du 2026-11-29 22:49 UTC (commit f0d17fc)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,58 +8,48 @@ Test du 2026-11-29 22:48 UTC (commit c579038)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   59  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   19  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   58  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
-  ok   54  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+  ok   78  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   33  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
   ok   62  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   25  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   31  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-431 articles lus, 12 nouveaux.
+  ok   24  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   53  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+440 articles lus, 28 nouveaux.
 Gemini gemini-flash-lite-latest (recherche=True) : 429 en 0 s
 Gemini gemini-flash-lite-latest (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 Gemini gemini-flash-lite-latest (recherche=False) : 200 en 2 s
-Aucun article reconnu dans la réponse Gemini : {"une": [{"titre": "Van Gogh et ses sources secrètes à Arles", "points": ["Le musée d'Arles dévoile l'arsenal iconographique de Van Gogh avec plus de 5000 images et reproductions qu'il collectionnait.", "Ces gravures et coupures de presse lui servaient de sources d'inspiration directes pour composer ses propres tableaux."]}], "londres": [], "paris": [{"titre": "Mary Cassatt et son refuge dans l'Oise", "resume": "Le musée d'Orsay met en lumière le lien intime entre la peintre impressionniste Mary Cassatt et sa villégiature dans l'Oise."}, {"titre": "Mode et impressionnisme pour les 40 ans d'Ors
-Gemini indisponible : récap simple.
 Gemini gemini-flash-lite-latest (recherche=False) : 200 en 1 s
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
-• Exposition à Aix-en-Provence : en 2027, l’hôtel de Caumont racontera la folle histoire de la couleur en peinture, de Monet à Matisse <i>(Connaissance des Arts · 🖌 Monet, Matisse)</i>
-• Documentaire · Monet et les « Nymphéas », l’éternité retrouvée <i>(Musée d&#x27;Orsay · 🖌 Monet)</i>
-• Mary Cassatt au musée d’Orsay : l’impressionniste avait son refuge dans l’Oise <i>(Courrier picard · 🖌 Cassatt)</i>
-
-🇬🇧 <b>Londres</b>
-• List of exhibitions as Tate Liverpool edges closer to opening <i>(Liverpool Echo)</i>
-• Explore the Dulwich College Archive at the ‘Alleyn 1626’ exhibition <i>(Southwark News)</i>
-• V&amp;A 2027 exhibitions: South Asia Now, Sculpture in Clay and Chintz <i>(London x London)</i>
+<b>Orsay célèbre ses 40 ans avec agnès b.</b>
+• La styliste agnès b. signe une collection inspirée du Fifre de Manet.
+• Le célèbre tableau du musée d&#x27;Orsay avait déjà inspiré un blouson iconique de la marque.
+• Cette collaboration célèbre les quarante ans du musée d&#x27;Orsay.
 
 🇫🇷 <b>Paris</b>
-• Un Van Gogh en gâteau de Noël ? Le chef-d’œuvre impressionniste du musée d’Orsay s’invite à table à la Grande Épicerie <i>(Connaissance des Arts · 🖌 Van Gogh)</i>
-• L’art du paysage et son évolution au musée Marmottan Monet <i>(Le Café pédagogique · 🖌 Monet)</i>
-• Van Gogh, the influencer: the exhibition exploring the painter’s legacy at Château d’Auvers-sur-Oise <i>(Sortir à Paris · 🖌 Van Gogh)</i>
-
-🔨 <b>Ventes &amp; marché</b>
-• Van Gogh Becomes Top Lot of the Year After a Last-Minute Settlement <i>(MutualArt · 🖌 Van Gogh)</i>
-• When a $190M Van Gogh Becomes a Remnant <i>(The Times of Israel · 🖌 Van Gogh)</i>
-• Painter Pierre Bonnard’s Calder and Surrealist André Breton’s Picabia lead Bonhams in Paris <i>(Martin Cid Magazine · 🖌 Bonnard)</i>
+• <b>Mary Cassatt et son refuge dans l&#x27;Oise</b> — Une exposition au musée d&#x27;Orsay met en lumière le lien intime entre la peintre impressionniste Mary Cassatt et son refuge dans le département de l&#x27;Oise.
+• <b>L&#x27;évolution du paysage au musée Marmottan Monet</b> — Le musée Marmottan Monet propose de redécouvrir l&#x27;art du paysage et sa fascinante évolution à travers les collections.
 
 🌍 <b>Ailleurs dans le monde de l'art</b>
-• Une exposition consacrée à Vincent Van Gogh aux Bassins des lumières à Bordeaux : voici ce qu&#x27;il faut savoir <i>(Actu.fr · 🖌 Van Gogh)</i>
-• GUSTAVE CAILLEBOTTE: A RETROSPECTIVE EXHIBITION OPENS FEBRUARY 12 AT THE BROOKLYN MUSEUM <i>(Brooklyn Museum · 🖌 Caillebotte)</i>
-• How did critics and the public react to Camille Pissarro’s paintings at the first Impressionist exhibition? <i>(Britannica · 🖌 Pissarro)</i>
+• <b>Rétrospective Gustave Caillebotte à Brooklyn</b> — Le Brooklyn Museum accueille à partir du 12 février une grande rétrospective consacrée au peintre impressionniste Gustave Caillebotte.
+• <b>L&#x27;hôtel de Caumont explorera la couleur en 2027</b> — L&#x27;hôtel de Caumont à Aix-en-Provence préparera pour 2027 une grande exposition retraçant la folle histoire de la couleur de Monet à Matisse.
+
+📅 <b>À noter</b>
+• 12 février 2025 : ouverture de la grande rétrospective Gustave Caillebotte au Brooklyn Museum.
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/a65aa820-9e86-22d7-0498-33cee489f36b/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/65db9e21-83c3-1cc6-7240-1e1996d87f52/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Self-Portrait with a Hat</b> (c. 1879)
-Gustave Caillebotte
+<b>Equestrienne (At the Cirque Fernando)</b> (1887–88)
+Henri de Toulouse-Lautrec (French, 1864–1901)
 
-Autoportrait au chapeau de Gustave Caillebotte, réalisé vers 1879, le représente de face, le regard direct et intense, coiffé d&#x27;un chapeau sombre et vêtu d&#x27;un manteau élégant. Il faut y observer la précision du trait de graphite sur ce papier vergé et texturé, qui trahit la rigueur technique de l&#x27;artiste. Issu de la haute bourgeoisie parisienne et grand mécène des impressionnistes, Caillebotte venait de s&#x27;imposer comme un pilier du mouvement en organisant leur troisième exposition majeure deux ans plus tôt.
+Cette toile, peinte au cirque Fernando à Montmartre, fige l&#x27;instant suspendu où une écuyère fardée s&#x27;apprête à bondir à travers un cerceau de papier sous le regard du célèbre écuyer Monsieur Loyal. Il faut observer la tension palpable entre les deux personnages, ainsi que les éclats de couleurs audacieux qui traduisent l&#x27;effervescence du spectacle. À cette époque, Toulouse-Lautrec entretenait une liaison tumultueuse avec Suzanne Valadon, ancienne artiste de cirque et modèle qui aurait inspiré cette cavalière au visage farouche.
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/140080">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/16146">voir en grand</a>
 ────────────────────────────────────────
