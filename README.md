@@ -11,9 +11,15 @@ Chaque dimanche vers 9h (heure de Londres), un récap des actus art arrive sur T
 
 En semaine, le bot collecte en silence chaque matin. Il ne fait jamais de spam.
 
-**Coût : 0 €.** Il n'y a aucune clé API ni aucun compte à créer, à part le bot Telegram.
-Le bot tourne sur GitHub Actions (gratuit) et lit des flux RSS publics, Google News
-et l'API ouverte du Met.
+**Coût : 0 €.** Le bot tourne sur GitHub Actions (gratuit) et lit des flux RSS publics,
+Google News et l'API ouverte de l'Art Institute of Chicago.
+
+Le récap tient en **un seul message**, sans liens : les articles sont **résumés** par
+Gemini (gratuit), qui vérifie les faits avec la recherche Google. Sans clé Gemini, le bot
+envoie une version simple avec les titres.
+
+Pour laisser un avis, il suffit de **répondre au bot** : les messages sont enregistrés
+dans `state/feedback.json` à la collecte suivante.
 
 ## Comment il choisit les articles
 
@@ -53,6 +59,7 @@ parlent de la même chose sont regroupés en une seule ligne.
    et ajoute :
    - `TELEGRAM_BOT_TOKEN` : le token du bot
    - `TELEGRAM_CHAT_ID` : les chat IDs séparés par une virgule, ex. `12345678,87654321`
+   - `GEMINI_API_KEY` : clé gratuite créée sur aistudio.google.com/apikey (pour les résumés)
 3. Dans l'onglet **Actions**, choisis **Veille Art → Run workflow** :
    - `check` : teste toutes les sources, n'envoie rien (à faire en premier)
    - `digest` : envoie un récap tout de suite (pour voir le résultat)

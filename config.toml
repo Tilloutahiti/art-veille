@@ -9,7 +9,9 @@
 [settings]
 # Score minimum pour qu'un article entre dans le récap du dimanche.
 min_score = 5
-# Nombre max d'articles par rubrique dans le récap.
+# Nombre d'articles proposés à Gemini, qui choisit et résume les meilleurs.
+max_candidats = 35
+# Sans Gemini : nombre max d'articles par rubrique dans le récap.
 max_par_rubrique = 5
 # Nombre d'articles dans « À ne pas manquer » en haut du récap.
 max_a_la_une = 3
@@ -60,6 +62,7 @@ etranger = [
   "zurich", "brussels", "bruxelles", "copenhagen", "oslo", "stockholm",
   "tokyo", "hong kong", "sydney", "budapest", "edinburgh", "edimbourg",
   "dundee", "glasgow", "scotland", "ecosse", "abu dhabi", "dubai", "elbeuf",
+  "cayman", "cape town", "le cap", "waterfront", "aix-en-provence", "brooklyn",
   "rouen", "giverny", "normandie", "normandy", "lyon", "marseille", "bordeaux",
 ]
 
@@ -80,7 +83,7 @@ billets = [
   "booking opens", "tickets go on sale", "reservations ouvertes", "ouverture des reservations",
 ]
 # Malus : sujets à écarter.
-bruit = ["hun manet", "nft*", "crypto*", "bitcoin", "fashion week", "football", "premier league"]
+bruit = ["atelier enfant*", "ateliers enfant*", "origami", "chocolat", "coffret", "hun manet", "nft*", "crypto*", "bitcoin", "fashion week", "football", "premier league"]
 
 # ── Sources ──────────────────────────────────────────────────
 # Médias art (RSS). Si un flux casse, le bot continue sans lui et le signale

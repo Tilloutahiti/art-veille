@@ -115,6 +115,20 @@ def fetch(src: dict) -> list[dict]:
     return parse_feed(r.content, src)
 
 
+def entry_image(e) -> str | None:
+    for k in ("media_content", "media_thumbnail"):
+        for m in e.get(k) or []:
+            u = m.get("url", "")
+            if u.startswith("http") and not u.lower().endswith((".mp4", ".mp3")):
+                return u
+    for l in e.get("links", []):
+        if l.get("rel") == "enclosure" and l.get("type", "").startswith("image"):
+            return l.get("href")
+    body = e.get("summary", "") + "".join(c.get("value", "") for c in e.get("content", []))
+    m = re.search(r'<img[^>]+src="(https?://[^"]+)"', body)
+    return m.group(1) if m else None
+
+
 def parse_feed(raw: bytes, src: dict) -> list[dict]:
     feed = feedparser.parse(raw)
     items = []
@@ -136,7 +150,8 @@ def parse_feed(raw: bytes, src: dict) -> list[dict]:
         summary = "" if src.get("gnews") else strip_html(e.get("summary", ""))[:600]
         items.append({"title": title.strip(), "link": link, "source": source,
                       "summary": summary, "published": pub.isoformat(),
-                      "hint": src.get("rubrique")})
+                      "hint": src.get("rubrique"),
+                      "image": None if src.get("gnews") else entry_image(e)})
     return items
 
 
@@ -268,13 +283,12 @@ def collect(cfg: dict, st: dict, from_file: str | None) -> None:
 
 
 # ── Récap ────────────────────────────────────────────────────
-def pick(cfg: dict, st: dict) -> tuple[list[dict], dict[str, list[dict]], int]:
+def pick(cfg: dict, st: dict) -> tuple[list[dict], dict[str, list[dict]], list[dict]]:
     s = cfg["settings"]
     since = (NOW - timedelta(days=s["fenetre_jours"])).isoformat()
     bad = [b.lower() for b in s.get("sources_bloquees", [])]
     st["items"] = {k: v for k, v in st["items"].items()
                    if not any(b in v["source"].lower() for b in bad)}
-    total = sum(1 for v in st["items"].values() if v["first_seen"] >= since)
     pool = [dict(v, id=k) for k, v in st["items"].items()
             if not v["sent"] and v["published"] >= since]
     pool.sort(key=lambda v: (v["score"], v["published"]), reverse=True)
@@ -302,33 +316,218 @@ def pick(cfg: dict, st: dict) -> tuple[list[dict], dict[str, list[dict]], int]:
         same_tag = sum(1 for y in by[x["rubrique"]] if x["tags"] and y["tags"][:1] == x["tags"][:1])
         if len(by[x["rubrique"]]) < s["max_par_rubrique"] and same_tag < 2:
             by[x["rubrique"]].append(x)
-    return une, by, total
+    return une, by, stories
 
 
 def line(x: dict) -> str:
-    t = html.escape(x["title"])
-    src = html.escape(x["source"])
-    extra = f" (+{x['n_sources']} médias)" if x.get("n_sources") else ""
+    """Version sans IA : un titre, sa source, pas de lien."""
     tags = f" · 🖌 {html.escape(', '.join(x['tags']))}" if x.get("tags") else ""
-    return f"• <a href=\"{html.escape(x['link'])}\">{t}</a>\n   <i>{src}{extra}</i>{tags}"
+    return f"• {html.escape(x['title'])} <i>({html.escape(x['source'])}{tags})</i>"
 
 
-def build_digest(cfg: dict, st: dict) -> tuple[str, list[dict]]:
-    une, by, total = pick(cfg, st)
+def header() -> str:
     d = NOW.astimezone()
-    head = f"🎨 <b>Ta veille art, semaine du {d.day} {MOIS[d.month - 1]}</b>"
-    parts = [head]
-    shown = list(une)
+    return f"🎨 <b>Ta veille art · {d.day} {MOIS[d.month - 1]}</b>"
+
+
+FEEDBACK_LINE = "<i>💬 Une remarque ? Réponds simplement à ce message.</i>"
+
+
+def build_simple(une: list[dict], by: dict[str, list[dict]]) -> tuple[str, list[dict]]:
+    """Récap sans IA (si Gemini n'est pas configuré ou ne répond pas)."""
+    parts, shown = [header()], list(une)
     if une:
         parts.append("⭐ <b>À ne pas manquer</b>\n" + "\n".join(line(x) for x in une))
     for k, label in SECTIONS.items():
         if by[k]:
-            parts.append(label + "\n" + "\n".join(line(x) for x in by[k]))
-            shown += by[k]
+            parts.append(label + "\n" + "\n".join(line(x) for x in by[k][:3]))
+            shown += by[k][:3]
     if not shown:
         parts.append("Semaine calme : rien de marquant sur tes artistes et tes musées. 🌿")
-    parts.append(f"<i>{total} articles lus cette semaine, {len(shown)} retenus pour toi.</i>")
-    return "\n\n".join(parts), shown
+    parts.append(FEEDBACK_LINE)
+    return fit("\n\n".join(parts)), shown
+
+
+def fit(msg: str, limit: int = 4000) -> str:
+    """Garantit un seul message Telegram : on retire des lignes par la fin des rubriques."""
+    while len(msg) > limit:
+        blocks = msg.split("\n\n")
+        # bloc le plus long hors en-tête et pied de page
+        i = max(range(1, len(blocks) - 1), key=lambda j: len(blocks[j]))
+        lines = blocks[i].split("\n")
+        blocks[i] = "\n".join(lines[:-1]) if len(lines) > 2 else ""
+        msg = "\n\n".join(b for b in blocks if b)
+    return msg
+
+
+# ── Gemini (gratuit, optionnel) : résumés + vérification par recherche Google ──
+GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-2.5-flash",
+                             "gemini-flash-latest") if m]
+
+
+def gemini(prompt: str, search: bool = True) -> str | None:
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return None
+    for model in dict.fromkeys(GEMINI_MODELS):
+        for use_search in ([True, False] if search else [False]):
+            body = {"contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {"temperature": 0.3}}
+            if use_search:
+                body["tools"] = [{"google_search": {}}]
+            for attempt in range(3):
+                try:
+                    r = requests.post(
+                        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                        params={"key": key}, json=body, timeout=240)
+                except requests.RequestException as ex:
+                    log(f"Gemini {model} : {ex}")
+                    break
+                if r.status_code in (429, 500, 503) and attempt < 2:
+                    time.sleep(30 * (attempt + 1))
+                    continue
+                break
+            if r.ok:
+                try:
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    return "".join(p.get("text", "") for p in parts).strip()
+                except (KeyError, IndexError) as ex:
+                    log(f"Gemini {model} : réponse vide ({ex})")
+            else:
+                log(f"Gemini {model} (recherche={use_search}) : {r.status_code} {r.text[:200]}")
+    return None
+
+
+def parse_json(txt: str | None) -> dict | None:
+    if not txt:
+        return None
+    a, b = txt.find("{"), txt.rfind("}")
+    if a < 0 or b < a:
+        return None
+    try:
+        return json.loads(txt[a:b + 1])
+    except json.JSONDecodeError as ex:
+        log(f"JSON Gemini illisible : {ex}")
+        return None
+
+
+DIGEST_PROMPT = """Tu écris une lettre hebdomadaire d'actualité artistique pour une lectrice
+passionnée d'impressionnisme et de post-impressionnisme (Monet, Van Gogh,
+Manet, Gauguin, Degas, Cézanne…), vit à Londres et sa famille vit à Paris.
+Elle lit ça sur son téléphone le dimanche matin : ça doit être fluide, concret, agréable.
+Elle ne cliquera sur aucun lien : c'est ton résumé qui doit lui apprendre l'essentiel.
+
+Voici les articles de la semaine (numéro, rubrique, titre, média, extrait,
+et titres d'autres médias sur le même sujet) :
+
+{articles}
+
+Ta mission :
+1. Choisis les sujets les plus intéressants pour elle. Un sujet n'apparaît qu'une fois.
+   Écarte les critiques d'opinion sans information, le hors-sujet, la promo.
+2. Utilise la recherche Google pour comprendre et vérifier chaque sujet retenu :
+   de quelle exposition il s'agit, où, jusqu'à quand, quelle œuvre, quel collectionneur
+   ou propriétaire, quel prix. N'écris QUE des faits que tu as vérifiés. Si un détail
+   est incertain, ne le mentionne pas.
+3. Rédige en français, phrases courtes et vivantes, sans jargon, sans liens, sans markdown.
+
+Réponds UNIQUEMENT avec ce JSON :
+{{
+  "une": [{{"id": 0, "titre": "6 à 9 mots", "points": ["fait concret (≤ 22 mots)", "…"]}}],
+  "londres": [{{"id": 0, "titre": "…", "resume": "une phrase (≤ 30 mots)"}}],
+  "paris": [{{"id": 0, "titre": "…", "resume": "…"}}],
+  "ailleurs": [{{"id": 0, "titre": "…", "resume": "…"}}],
+  "ventes": [{{"id": 0, "prix": "ex. 180 M$", "artiste": "…", "oeuvre": "titre (année)",
+              "maison": "ex. Sotheby's New York", "provenance": "à qui elle appartenait (collection, musée, famille…)",
+              "contexte": "ce qui rend la vente notable (≤ 25 mots)"}}],
+  "agenda": ["date ou échéance utile : billetterie qui ouvre, vernissage, dernière semaine d'une expo (≤ 18 mots)"]
+}}
+Quantités : "une" 1 à 2 sujets avec 2 à 3 points chacun ; "londres" et "paris" 0 à 3 ;
+"ailleurs" 0 à 2 ; "ventes" 0 à 3 (uniquement des adjudications ou estimations chiffrées,
+du plus gros au plus petit) ; "agenda" 0 à 3. Une liste peut être vide.
+"""
+
+
+def candidates_text(stories: list[dict]) -> str:
+    out = []
+    for i, x in enumerate(stories):
+        others = " | ".join(dict.fromkeys(a["title"] for a in x["also"]))[:300]
+        out.append(f"[{i}] ({x['rubrique']}) {x['title']} — {x['source']}"
+                   + (f"\n    extrait : {x['summary'][:280]}" if x.get("summary") else "")
+                   + (f"\n    autres titres : {others}" if others else ""))
+    return "\n".join(out)
+
+
+def esc(s) -> str:
+    return html.escape(str(s or "").strip())
+
+
+def render_ai(d: dict, stories: list[dict]) -> tuple[str, list[dict], str | None]:
+    """Transforme la réponse de Gemini en un message Telegram. Renvoie aussi l'image
+    de la plus grosse vente, si un média en fournit une."""
+    used: list[dict] = []
+
+    def take(e):
+        try:
+            x = stories[int(e.get("id"))]
+            if x not in used:
+                used.append(x)
+        except (TypeError, ValueError, IndexError):
+            pass
+
+    parts = [header()]
+    une = d.get("une") or []
+    if une:
+        blk = ["⭐ <b>À ne pas manquer</b>"]
+        for e in une[:2]:
+            take(e)
+            blk.append(f"\n<b>{esc(e.get('titre'))}</b>")
+            blk += [f"• {esc(p)}" for p in (e.get("points") or [])[:3]]
+        parts.append("\n".join(blk).replace("</b>\n\n<b>", "</b>\n<b>"))
+    for k in ("londres", "paris", "ailleurs"):
+        items = (d.get(k) or [])[: 2 if k == "ailleurs" else 3]
+        if items:
+            for e in items:
+                take(e)
+            parts.append(SECTIONS[k] + "\n" + "\n".join(
+                f"• <b>{esc(e.get('titre'))}</b> — {esc(e.get('resume'))}" for e in items))
+    agenda = [a for a in (d.get("agenda") or [])[:3] if str(a).strip()]
+    if agenda:
+        parts.append("📅 <b>À noter</b>\n" + "\n".join(f"• {esc(a)}" for a in agenda))
+    ventes = (d.get("ventes") or [])[:3]
+    image = None
+    if ventes:
+        blk = ["🔨 <b>Les ventes de la semaine</b>"]
+        for e in ventes:
+            take(e)
+            l1 = f"<b>{esc(e.get('prix'))}</b> · {esc(e.get('artiste'))}, <i>{esc(e.get('oeuvre'))}</i>"
+            l2 = " · ".join(x for x in (esc(e.get("maison")),
+                                        f"provenance : {esc(e.get('provenance'))}" if e.get("provenance") else "") if x)
+            blk.append("\n".join(x for x in (l1, l2, esc(e.get("contexte"))) if x))
+        parts.append("\n\n".join(blk).replace("</b>\n\n<b>", "</b>\n<b>", 1))
+        try:
+            top = stories[int(ventes[0].get("id"))]
+            image = next((y.get("image") for y in [top] + top["also"] if y.get("image")), None)
+        except (TypeError, ValueError, IndexError):
+            pass
+    if len(parts) == 1:
+        parts.append("Semaine calme : rien de marquant sur tes artistes et tes musées. 🌿")
+    parts.append(FEEDBACK_LINE)
+    return fit("\n\n".join(parts)), used, image
+
+
+def build_digest(cfg: dict, st: dict) -> tuple[str, list[dict], str | None]:
+    une, by, stories = pick(cfg, st)
+    pool = stories[: cfg["settings"].get("max_candidats", 35)]
+    if pool and os.environ.get("GEMINI_API_KEY"):
+        d = parse_json(gemini(DIGEST_PROMPT.format(articles=candidates_text(pool))))
+        if d:
+            msg, used, image = render_ai(d, pool)
+            if used:
+                return msg, used, image
+        log("Gemini indisponible : récap simple.")
+    msg, shown = build_simple(une, by)
+    return msg, shown, None
 
 
 # ── Œuvre de la semaine (Art Institute of Chicago, API ouverte, sans clé) ──
@@ -344,7 +543,8 @@ def oeuvre(st: dict) -> dict | None:
         r = requests.get(f"{AIC}/artworks/search", headers=UA, timeout=25, params={
             "q": artist, "limit": 60,
             "query[term][is_public_domain]": "true",
-            "fields": "id,title,artist_title,artist_display,date_display,medium_display,image_id,artwork_type_title"})
+            "fields": "id,title,artist_title,artist_display,date_display,medium_display,image_id,"
+                      "artwork_type_title,description,short_description,place_of_origin"})
         r.raise_for_status()
         last = norm(artist.split()[-1]).strip()
         ok = [o for o in r.json().get("data", [])
@@ -361,13 +561,30 @@ def oeuvre(st: dict) -> dict | None:
     return None
 
 
+OEUVRE_PROMPT = """Présente en français cette œuvre à une passionnée d'impressionnisme,
+comme un guide de musée chaleureux, en 3 ou 4 phrases (85 mots maximum) :
+ce qu'elle représente, ce qu'il faut y regarder, et une anecdote ou un élément de contexte
+sur l'artiste à ce moment-là. Base-toi sur la notice du musée et vérifie avec la recherche
+Google ; n'invente rien. Texte brut, sans titre, sans markdown, sans lien.
+
+Œuvre : {title} ({date}), {artist}. Technique : {medium}.
+Notice du musée : {notice}
+"""
+
+
 def oeuvre_caption(o: dict) -> str:
-    t = html.escape(o.get("title", ""))
-    a = html.escape((o.get("artist_display") or "").split("\n")[0])
-    d = html.escape(o.get("date_display", ""))
-    m = html.escape(o.get("medium_display", ""))
-    return (f"🖼 <b>L'œuvre de la semaine</b>\n<b>{t}</b>, {d}\n{a}\n<i>{m}</i>\n"
-            f"Art Institute of Chicago · <a href=\"{html.escape(o['url'])}\">voir en grand</a>")
+    notice = strip_html(o.get("description") or o.get("short_description") or "")
+    comment = gemini(OEUVRE_PROMPT.format(
+        title=o.get("title"), date=o.get("date_display"), medium=o.get("medium_display"),
+        artist=(o.get("artist_display") or "").split("\n")[0], notice=notice[:2500] or "(aucune)"))
+    if not comment:  # sans IA : la notice du musée, en anglais, raccourcie
+        comment = notice[:420].rsplit(" ", 1)[0] + "…" if len(notice) > 420 else notice
+    head = (f"🖼 <b>L'œuvre de la semaine</b>\n<b>{esc(o.get('title'))}</b> ({esc(o.get('date_display'))})\n"
+            f"{esc((o.get('artist_display') or '').splitlines()[0] if o.get('artist_display') else '')}")
+    foot = f"<i>Art Institute of Chicago</i> · <a href=\"{esc(o['url'])}\">voir en grand</a>"
+    room = 1024 - len(head) - len(foot) - 8
+    comment = comment if len(comment) <= room else comment[:room].rsplit(" ", 1)[0] + "…"
+    return f"{head}\n\n{esc(comment)}\n\n{foot}"
 
 
 # ── Telegram ─────────────────────────────────────────────────
@@ -386,13 +603,47 @@ class Telegram:
             if not r.ok:
                 raise RuntimeError(f"Telegram {method}: {r.status_code} {r.text[:300]}")
 
-    def text(self, msg: str):
-        for part in chunk(msg):
-            if self.dry:
-                print(part + "\n" + "─" * 40)
-            else:
-                self._call("sendMessage", text=part, parse_mode="HTML",
-                           disable_web_page_preview="true")
+    def text(self, msg: str, image: str | None = None):
+        if self.dry:
+            print((f"[aperçu image] {image}\n" if image else "") + msg + "\n" + "─" * 40)
+            return
+        if image:
+            try:
+                self._call("sendMessage", text=msg, parse_mode="HTML", link_preview_options=json.dumps(
+                    {"url": image, "prefer_large_media": True, "show_above_text": False}))
+                return
+            except Exception as ex:
+                log(f"Aperçu image refusé ({ex}), envoi sans image.")
+        self._call("sendMessage", text=msg, parse_mode="HTML",
+                   link_preview_options=json.dumps({"is_disabled": True}))
+
+    def feedback(self, st: dict) -> None:
+        """Récupère les messages envoyés au bot (vos retours) dans state/feedback.json."""
+        if self.dry or not self.token:
+            return
+        try:
+            r = requests.get(f"https://api.telegram.org/bot{self.token}/getUpdates",
+                             params={"offset": st.get("update_offset", 0), "timeout": 0}, timeout=30)
+            r.raise_for_status()
+        except Exception as ex:
+            log(f"Retours indisponibles : {ex}")
+            return
+        path = ROOT / "state" / "feedback.json"
+        fb = json.loads(path.read_text()) if path.exists() else []
+        thanks = set()
+        for u in r.json().get("result", []):
+            st["update_offset"] = u["update_id"] + 1
+            m = u.get("message") or {}
+            chat = str((m.get("chat") or {}).get("id", ""))
+            txt = (m.get("text") or "").strip()
+            if chat in self.chats and txt and not txt.startswith("/start"):
+                fb.append({"date": datetime.fromtimestamp(m["date"], timezone.utc).isoformat(),
+                           "de": (m.get("from") or {}).get("first_name", ""), "texte": txt})
+                thanks.add(chat)
+        path.write_text(json.dumps(fb, ensure_ascii=False, indent=1))
+        for chat in thanks:
+            requests.post(f"https://api.telegram.org/bot{self.token}/sendMessage", timeout=30,
+                          data={"chat_id": chat, "text": "Merci, c'est noté ! 🙏 J'en tiens compte pour les prochaines lettres."})
 
     def photo(self, url: str, caption: str):
         if self.dry:
@@ -405,18 +656,6 @@ class Telegram:
         except Exception as ex:
             log(f"Image indisponible ({ex}), envoi du texte seul.")
             self._call("sendMessage", text=caption, parse_mode="HTML")
-
-
-def chunk(msg: str, limit: int = 3800) -> list[str]:
-    out, cur = [], ""
-    for block in msg.split("\n\n"):
-        if cur and len(cur) + len(block) + 2 > limit:
-            out.append(cur)
-            cur = ""
-        cur = f"{cur}\n\n{block}" if cur else block
-    if cur:
-        out.append(cur)
-    return out
 
 
 # ── Main ─────────────────────────────────────────────────────
@@ -445,12 +684,14 @@ def main() -> int:
 
     if args.mode == "collect":
         collect(cfg, st, args.from_file)
+        Telegram(dry=not os.environ.get("TELEGRAM_BOT_TOKEN")).feedback(st)
 
     if args.mode == "digest":
         tg = Telegram(args.dry_run)
+        tg.feedback(st)
         collect(cfg, st, args.from_file)  # dernière collecte juste avant l'envoi
-        msg, shown = build_digest(cfg, st)
-        tg.text(msg)
+        msg, shown, image = build_digest(cfg, st)
+        tg.text(msg, image)
         for x in shown:
             st["items"][x["id"]]["sent"] = True
             for a in x["also"]:
