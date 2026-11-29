@@ -1,4 +1,4 @@
-Test du 2026-11-29 22:18 UTC (commit 2ec4800)
+Test du 2026-11-29 22:29 UTC (commit 88f17d1)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,73 +8,80 @@ Test du 2026-11-29 22:18 UTC (commit 2ec4800)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   59  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   19  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   57  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
-  ok   54  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+  ok   78  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   33  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
   ok   62  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   25  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   31  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-430 articles lus, 11 nouveaux.
-Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
-Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
-Gemini gemini-3.8-flash (recherche=True) : 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)
-Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
-Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
-Gemini gemini-flash-latest (recherche=True) : 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-flash-latest : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=179.186032168)
-Gemini : temps écoulé, on passe à la version simple.
-Gemini indisponible : récap simple.
-Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
+  ok   14  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   53  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+430 articles lus, 28 nouveaux.
 Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=99.68960229300001)
-Gemini : temps écoulé, on passe à la version simple.
+Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
+Gemini gemini-flash-latest (recherche=False) : 503 en 7 s
+Gemini gemini-flash-latest (recherche=False) : 503 en 12 s
+Gemini gemini-flash-latest (recherche=False) : 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-flash-lite-latest (recherche=False) : 200 en 2 s
+Gemini gemini-3.8-flash (recherche=False) : 503 en 1 s
+Gemini gemini-3.8-flash (recherche=False) : 503 en 2 s
+Gemini gemini-3.8-flash (recherche=False) : 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-flash-latest (recherche=False) : 503 en 3 s
+Gemini gemini-flash-latest (recherche=False) : 503 en 1 s
+Gemini gemini-flash-latest (recherche=False) : 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-flash-lite-latest (recherche=False) : 200 en 1 s
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
-• Exposition à Aix-en-Provence : en 2027, l’hôtel de Caumont racontera la folle histoire de la couleur en peinture, de Monet à Matisse <i>(Connaissance des Arts · 🖌 Monet, Matisse)</i>
-• Documentaire · Monet et les « Nymphéas », l’éternité retrouvée <i>(Musée d&#x27;Orsay · 🖌 Monet)</i>
-• Mary Cassatt au musée d’Orsay : l’impressionniste avait son refuge dans l’Oise <i>(Courrier picard · 🖌 Cassatt)</i>
+<b>L&#x27;arsenal secret de Vincent Van Gogh</b>
+• Le musée d&#x27;Arles dévoile la collection personnelle de plus de 5000 images et livres du peintre.
+• Ces reproductions et coupures de presse constituaient la source d&#x27;inspiration quotidienne de l&#x27;artiste.
 
-🇬🇧 <b>Londres</b>
-• List of exhibitions as Tate Liverpool edges closer to opening <i>(Liverpool Echo)</i>
-• Explore the Dulwich College Archive at the ‘Alleyn 1626’ exhibition <i>(Southwark News)</i>
-• V&amp;A 2027 exhibitions: South Asia Now, Sculpture in Clay and Chintz <i>(London x London)</i>
+<b>Agnès b. célèbre le musée d&#x27;Orsay</b>
+• La créatrice signe une collection capsule pour les 40 ans du musée d&#x27;Orsay.
+• Les vêtements s&#x27;inspirent directement du célèbre Fifre de Manet.
 
 🇫🇷 <b>Paris</b>
-• Un Van Gogh en gâteau de Noël ? Le chef-d’œuvre impressionniste du musée d’Orsay s’invite à table à la Grande Épicerie <i>(Connaissance des Arts · 🖌 Van Gogh)</i>
-• L’art du paysage et son évolution au musée Marmottan Monet <i>(Le Café pédagogique · 🖌 Monet)</i>
-• Van Gogh, the influencer: the exhibition exploring the painter’s legacy at Château d’Auvers-sur-Oise <i>(Sortir à Paris · 🖌 Van Gogh)</i>
-
-🔨 <b>Ventes &amp; marché</b>
-• Van Gogh Becomes Top Lot of the Year After a Last-Minute Settlement <i>(MutualArt · 🖌 Van Gogh)</i>
-• When a $190M Van Gogh Becomes a Remnant <i>(The Times of Israel · 🖌 Van Gogh)</i>
-• Painter Pierre Bonnard’s Calder and Surrealist André Breton’s Picabia lead Bonhams in Paris <i>(Martin Cid Magazine · 🖌 Bonnard)</i>
+• <b>Mary Cassatt et l&#x27;Oise</b> — Le musée d&#x27;Orsay met en lumière le refuge de la peintre impressionniste dans l&#x27;Oise.
+• <b>Van Gogh en version sucrée</b> — La Grande Épicerie propose un gâteau de Noël inspiré d&#x27;un chef-d&#x27;œuvre du musée d&#x27;Orsay.
+• <b>L&#x27;héritage de Van Gogh à Auvers</b> — Le château d&#x27;Auvers-sur-Oise explore l&#x27;influence durable du peintre sur les artistes contemporains.
 
 🌍 <b>Ailleurs dans le monde de l'art</b>
-• Une exposition consacrée à Vincent Van Gogh aux Bassins des lumières à Bordeaux : voici ce qu&#x27;il faut savoir <i>(Actu.fr · 🖌 Van Gogh)</i>
-• GUSTAVE CAILLEBOTTE: A RETROSPECTIVE EXHIBITION OPENS FEBRUARY 12 AT THE BROOKLYN MUSEUM <i>(Brooklyn Museum · 🖌 Caillebotte)</i>
-• How did critics and the public react to Camille Pissarro’s paintings at the first Impressionist exhibition? <i>(Britannica · 🖌 Pissarro)</i>
+• <b>La couleur à l&#x27;honneur en 2027</b> — L&#x27;hôtel de Caumont à Aix-en-Provence préparera une grande exposition sur l&#x27;histoire de la couleur de Monet à Matisse.
+• <b>Rétrospective Caillebotte à Brooklyn</b> — Le Brooklyn Museum ouvrira une importante rétrospective consacrée à Gustave Caillebotte le 12 février.
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/defb4004-b500-218d-3d9b-9a02423f097d/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/156aaed6-fe3c-a13c-f39e-55f381205929/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>At the Moulin Rouge</b> (1892–95)
+<b>Moulin de la Galette</b> (1889)
 Henri de Toulouse-Lautrec (French, 1864–1901)
 
-Café-concerts were popular venues for drinking and entertainment in late nineteenth-century Paris and attracted the interest of artists such as Henri de Toulouse-Lautrec. The Moulin Rouge, which opened in 1889, was the most famous of the café-concerts, and Toulouse-Lautrec was a habitué of the establishment—he even had a permanently reserved table. His painting   Equestrienne   (1887–88), now also in the Art…
+Chère amie des arts, venez admirer ce Moulin de la Galette peint en 1889 par Henri de Toulouse-Lautrec, une œuvre vibrante qui a cimenté sa réputation de grand chroniqueur des nuits de Montmartre. Observez bien la barrière en bois qui sépare habilement l&#x27;agitation frénétique de la piste de danse à l&#x27;arrière et le calme mélancolique des femmes assises au premier plan. Pour capturer cette atmosphère interlope avec autant d&#x27;immédiateté, l&#x27;artiste a dilué sa peinture à l&#x27;essence, appliquant des lavis légers qui confèrent à la toile cette touche si caractéristique.
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/61128">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/14664">voir en grand</a>
 ────────────────────────────────────────
