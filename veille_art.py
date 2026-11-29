@@ -289,7 +289,8 @@ def pick(cfg: dict, st: dict) -> tuple[list[dict], dict[str, list[dict]], list[d
     bad = [b.lower() for b in s.get("sources_bloquees", [])]
     st["items"] = {k: v for k, v in st["items"].items()
                    if not any(b in v["source"].lower() for b in bad)}
-    pool = [dict(v, id=k) for k, v in st["items"].items()
+    scorer = Scorer(cfg)  # on re-note avec les règles actuelles de config.toml
+    pool = [dict(v, **scorer.score(v), id=k) for k, v in st["items"].items()
             if not v["sent"] and v["published"] >= since]
     pool.sort(key=lambda v: (v["score"], v["published"]), reverse=True)
 
@@ -551,8 +552,9 @@ def oeuvre(st: dict) -> dict | None:
               if o.get("image_id") and o["id"] not in st["oeuvres"]
               and last in norm(o.get("artist_title") or "")
               and o.get("artwork_type_title") in ("Painting", "Drawing and Watercolor")]
-        if ok:
-            o = random.choice(ok)
+        documented = [o for o in ok if o.get("description") or o.get("short_description")]
+        if documented or ok:
+            o = random.choice(documented or ok)
             st["oeuvres"].append(o["id"])
             o["image"] = f"https://www.artic.edu/iiif/2/{o['image_id']}/full/843,/0/default.jpg"
             o["url"] = f"https://www.artic.edu/artworks/{o['id']}"
@@ -584,7 +586,8 @@ def oeuvre_caption(o: dict) -> str:
     foot = f"<i>Art Institute of Chicago</i> · <a href=\"{esc(o['url'])}\">voir en grand</a>"
     room = 1024 - len(head) - len(foot) - 8
     comment = comment if len(comment) <= room else comment[:room].rsplit(" ", 1)[0] + "…"
-    return f"{head}\n\n{esc(comment)}\n\n{foot}"
+    body = f"\n\n{esc(comment)}" if comment else ""
+    return f"{head}{body}\n\n{foot}"
 
 
 # ── Telegram ─────────────────────────────────────────────────
