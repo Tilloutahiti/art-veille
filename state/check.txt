@@ -1,4 +1,4 @@
-Test du 2026-11-29 21:05 UTC (commit dfab06c)
+Test du 2026-11-29 22:10 UTC (commit 35c5b09)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,47 +8,67 @@ Test du 2026-11-29 21:05 UTC (commit dfab06c)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   53  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   20  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   50  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   77  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
   ok   54  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   36  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   15  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   30  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-381 articles lus, 7 nouveaux.
-Gemini gemini-2.5-flash (recherche=True) : 402 {
+  ok   62  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   24  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   31  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+438 articles lus, 10 nouveaux.
+Gemini gemini-2.5-flash (recherche=True) : 404 en 0 s
+Gemini gemini-2.5-flash (recherche=True) : 404 {
   "error": {
-    "code": 402,
-    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
-Gemini gemini-2.5-flash (recherche=False) : 402 {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
+Gemini gemini-2.5-flash (recherche=False) : 404 en 0 s
+Gemini gemini-2.5-flash (recherche=False) : 404 {
   "error": {
-    "code": 402,
-    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
-Gemini gemini-flash-latest (recherche=True) : 402 {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
+Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
+Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
+Gemini gemini-flash-latest (recherche=True) : 429 {
   "error": {
-    "code": 402,
-    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
-Gemini gemini-flash-latest (recherche=False) : 402 {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+Gemini gemini-flash-latest (recherche=False) : 503 en 145 s
+Gemini gemini-flash-latest (recherche=False) : 503 en 76 s
+Gemini gemini-flash-latest (recherche=False) : 503 {
   "error": {
-    "code": 402,
-    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 Gemini indisponible : récap simple.
-Gemini gemini-2.5-flash (recherche=True) : 402 {
+Gemini gemini-2.5-flash (recherche=True) : 404 en 0 s
+Gemini gemini-2.5-flash (recherche=True) : 404 {
   "error": {
-    "code": 402,
-    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
-Gemini gemini-2.5-flash (recherche=False) : 402 {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
+Gemini gemini-2.5-flash (recherche=False) : 404 en 0 s
+Gemini gemini-2.5-flash (recherche=False) : 404 {
   "error": {
-    "code": 402,
-    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
-Gemini gemini-flash-latest (recherche=True) : 402 {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
+Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
+Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
+Gemini gemini-flash-latest (recherche=True) : 429 {
   "error": {
-    "code": 402,
-    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
-Gemini gemini-flash-latest (recherche=False) : 402 {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+Gemini gemini-flash-latest (recherche=False) : 503 en 4 s
+Gemini gemini-flash-latest : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=75.297329773)
+Gemini gemini-flash-latest (recherche=False) : 503 {
   "error": {
-    "code": 402,
-    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
@@ -57,9 +77,9 @@ Gemini gemini-flash-latest (recherche=False) : 402 {
 • Mary Cassatt au musée d’Orsay : l’impressionniste avait son refuge dans l’Oise <i>(Courrier picard · 🖌 Cassatt)</i>
 
 🇬🇧 <b>Londres</b>
+• List of exhibitions as Tate Liverpool edges closer to opening <i>(Liverpool Echo)</i>
 • Explore the Dulwich College Archive at the ‘Alleyn 1626’ exhibition <i>(Southwark News)</i>
 • V&amp;A 2027 exhibitions: South Asia Now, Sculpture in Clay and Chintz <i>(London x London)</i>
-• V&amp;A Punk to Pop exhibition 2027: dates, tickets and what&#x27;s in it <i>(London x London)</i>
 
 🇫🇷 <b>Paris</b>
 • Un Van Gogh en gâteau de Noël ? Le chef-d’œuvre impressionniste du musée d’Orsay s’invite à table à la Grande Épicerie <i>(Connaissance des Arts · 🖌 Van Gogh)</i>
@@ -78,12 +98,12 @@ Gemini gemini-flash-latest (recherche=False) : 402 {
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/defb4004-b500-218d-3d9b-9a02423f097d/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Te raau rahi (The Big Tree)</b> (1891)
-Paul Gauguin (French, 1848–1903)
+<b>At the Moulin Rouge</b> (1892–95)
+Henri de Toulouse-Lautrec (French, 1864–1901)
 
-“Everything in the landscape blinded and dazzled me,” wrote Paul Gauguin of his first months in Tahiti. Here, he showcased the island’s variety of bountiful fruit trees, including a thick-trunked, violet  hotu  at left; spindly mango and coconut trees; and three short banana plants with lush, splayed leaves. In the foreground, a man uses a stick to crack a coconut and a family rests in the grass with a sleeping dog…
+Café-concerts were popular venues for drinking and entertainment in late nineteenth-century Paris and attracted the interest of artists such as Henri de Toulouse-Lautrec. The Moulin Rouge, which opened in 1889, was the most famous of the café-concerts, and Toulouse-Lautrec was a habitué of the establishment—he even had a permanently reserved table. His painting   Equestrienne   (1887–88), now also in the Art…
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/111062">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/61128">voir en grand</a>
 ────────────────────────────────────────
