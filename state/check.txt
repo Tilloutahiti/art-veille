@@ -1,4 +1,4 @@
-Test du 2026-11-29 22:10 UTC (commit 35c5b09)
+Test du 2026-11-29 22:18 UTC (commit 2ec4800)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,67 +8,38 @@ Test du 2026-11-29 22:10 UTC (commit 35c5b09)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   77  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   59  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   19  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   57  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
   ok   54  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
   ok   62  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   24  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   25  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
   ok   31  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-438 articles lus, 10 nouveaux.
-Gemini gemini-2.5-flash (recherche=True) : 404 en 0 s
-Gemini gemini-2.5-flash (recherche=True) : 404 {
+430 articles lus, 11 nouveaux.
+Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
+Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
+Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
-Gemini gemini-2.5-flash (recherche=False) : 404 en 0 s
-Gemini gemini-2.5-flash (recherche=False) : 404 {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=200)
 Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
 Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
 Gemini gemini-flash-latest (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-flash-latest (recherche=False) : 503 en 145 s
-Gemini gemini-flash-latest (recherche=False) : 503 en 76 s
-Gemini gemini-flash-latest (recherche=False) : 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+Gemini gemini-flash-latest : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=179.186032168)
+Gemini : temps écoulé, on passe à la version simple.
 Gemini indisponible : récap simple.
-Gemini gemini-2.5-flash (recherche=True) : 404 en 0 s
-Gemini gemini-2.5-flash (recherche=True) : 404 {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
-Gemini gemini-2.5-flash (recherche=False) : 404 en 0 s
-Gemini gemini-2.5-flash (recherche=False) : 404 {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
-Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
-Gemini gemini-flash-latest (recherche=True) : 429 en 0 s
-Gemini gemini-flash-latest (recherche=True) : 429 {
+Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
+Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
+Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-flash-latest (recherche=False) : 503 en 4 s
-Gemini gemini-flash-latest : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=75.297329773)
-Gemini gemini-flash-latest (recherche=False) : 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=99.68960229300001)
+Gemini : temps écoulé, on passe à la version simple.
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
