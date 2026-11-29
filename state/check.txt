@@ -1,4 +1,4 @@
-Test du 2026-11-29 22:51 UTC (commit 2baf6c5)
+Test du 2026-11-29 22:53 UTC (commit 0896fb1)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,57 +8,66 @@ Test du 2026-11-29 22:51 UTC (commit 2baf6c5)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   77  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   78  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
   ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   58  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
-  ok   54  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   62  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   24  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   52  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-466 articles lus, 24 nouveaux.
-Gemini gemini-flash-lite-latest (recherche=True) : 429 en 0 s
-Gemini gemini-flash-lite-latest (recherche=True) : 429 {
+  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   33  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+  ok   36  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   14  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   31  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+382 articles lus, 13 nouveaux.
+Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
+Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-flash-lite-latest (recherche=False) : 200 en 23 s
+Gemini gemini-3.8-flash (recherche=False) : 200 en 155 s
+Gemini gemini-3.8-flash (recherche=False) : 503 en 1 s
+Gemini gemini-3.8-flash (recherche=False) : 429 en 0 s
+Gemini gemini-3.8-flash (recherche=False) : 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 Gemini gemini-flash-lite-latest (recherche=False) : 200 en 1 s
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
-<b>Quand Van Gogh s&#x27;invite à votre table de fête</b>
-• La Grande Épicerie propose un gâteau de Noël inspiré d&#x27;un chef-d&#x27;œuvre de Van Gogh du musée d&#x27;Orsay.
-• Cette création pâtissière originale célèbre les fêtes en mariant haute cuisine et grande peinture impressionniste à Paris.
+<b>Paris célèbre le centenaire de Claude Monet</b>
+• La capitale commémore la disparition du maître impressionniste autour de sa quête obsessionnelle de lumière et de couleur.
+• Le musée Marmottan Monet et plusieurs institutions parisiennes revisitent l&#x27;évolution de ses paysages jusqu&#x27;aux Nymphéas.
 
-<b>Agnès b. célèbre les 40 ans du musée d&#x27;Orsay</b>
-• La styliste signe une collection exclusive inspirée de deux emblèmes du musée d&#x27;Orsay.
-• Quarante ans après s&#x27;être inspirée du Fifre de Manet, elle renouvelle son hommage artistique.
+<b>Le musée secret de Vincent Van Gogh</b>
+• À Arles, une exposition révèle l&#x27;arsenal visuel du maître : plus de 5 000 gravures, illustrations et coupures de presse.
+• Cette collection documentaire méconnue montre comment l&#x27;artiste nourrissait ses compositions de scènes populaires et d&#x27;estampes.
+
+🇬🇧 <b>Londres</b>
+• <b>Six trésors italiens restaurés à la National Gallery</b> — La National Gallery s&#x27;associe à des spécialistes italiens pour restaurer six chefs-d&#x27;œuvre majeurs de sa collection permanente à Trafalgar Square.
 
 🇫🇷 <b>Paris</b>
-• <b></b> — Le musée d&#x27;Orsay diffuse un documentaire captivant consacré à Monet et ses Nymphéas, explorant l&#x27;éternité retrouvée de ces chefs-d&#x27;œuvre.
-• <b></b> — Le Courrier picard rappelle le refuge intime que possédait l&#x27;impressionniste Mary Cassatt dans l&#x27;Oise, loin de Paris.
-• <b></b> — Le Château d&#x27;Auvers-sur-Oise accueille une exposition explorant la formidable influence durable de Van Gogh sur les artistes.
+• <b>Mary Cassatt et sa retraite dans l&#x27;Oise</b> — Le musée d&#x27;Orsay met en lumière le refuge picard de l&#x27;impressionniste américaine, lieu central de création pour ses scènes intimistes.
+• <b>Le Fifre de Manet inspire agnès b.</b> — Pour célébrer les 40 ans du musée d&#x27;Orsay, la créatrice signe une collection capsule rendant hommage au chef-d&#x27;œuvre d&#x27;Édouard Manet.
+• <b>Van Gogh sous l&#x27;angle de l&#x27;influence</b> — Au Château d&#x27;Auvers-sur-Oise, une exposition originale analyse comment Vincent Van Gogh a façonné les générations d&#x27;artistes après son passage.
 
 🌍 <b>Ailleurs dans le monde de l'art</b>
-• <b></b> — L&#x27;hôtel de Caumont à Aix-en-Provence annonce une grande exposition en 2027 sur la folle histoire de la couleur, de Monet à Matisse.
-• <b></b> — Le Brooklyn Museum annonce l&#x27;ouverture d&#x27;une grande rétrospective consacrée à Gustave Caillebotte le 12 février.
+• <b>Rétrospective Gustave Caillebotte à New York</b> — Le Brooklyn Museum annonce une rétrospective d&#x27;envergure consacrée à Gustave Caillebotte, réunissant ses chefs-d&#x27;œuvre urbains et scènes de canotage.
+• <b>De Monet à Matisse à l&#x27;Hôtel de Caumont</b> — Aix-en-Provence prépare une ambitieuse traversée de l&#x27;histoire de la couleur moderne, explorant les ruptures chromatiques de l&#x27;impressionnisme au fauvisme.
 
 📅 <b>À noter</b>
-• 12 février : ouverture de la rétrospective Gustave Caillebotte au Brooklyn Museum.
+• Ouverture de la rétrospective Gustave Caillebotte au Brooklyn Museum le 12 février.
 
 🔨 <b>Les ventes de la semaine</b>
-<b>montant record</b> · Vincent Van Gogh, <i>Toile majeure</i>
-Marché de l&#x27;art international · provenance : Collection privée
-Après un règlement de dernière minute, cette toile devient le lot le plus cher de l&#x27;année sur le marché.
+<b>190 M$</b> · Vincent Van Gogh, <i>Toile majeure</i>
+Vente aux enchères · provenance : Collection privée historique
+L&#x27;œuvre devient le record de l&#x27;année après un accord de restitution in extremis avec les ayants droit.
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/b5c9ca9b-6717-beb5-d1c5-fc22d101e505/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>The Beach at Sainte-Adresse</b> (1867)
-Claude Monet (French, 1840–1926)
+<b>Portrait of Berthe Morisot with a Fan</b> (1874)
+Édouard Manet
 
-La Plage de Sainte Adresse de Claude Monet représente des pêcheurs locaux sur le rivage animant des bateaux à voiles sombres, tandis qu&#x27;au premier plan, un couple de vacanciers élégamment vêtus contemple la mer. Il faut observer la touche lumineuse et l&#x27;intégration subtile de ces estivants chic, qui transforment cette vue côtière en une scène de modernité. Peinte durant l&#x27;été 1867 lors d&#x27;un séjour chez sa tante dans cette station balnéaire en plein essor, cette œuvre témoigne de la mutation du village de pêcheurs et préfigure les recherches picturales du futur mouvement impressionniste.
+Ce portrait de Berthe Morisot réalisé en 1874 montre l artiste posant avec un éventail sur un fond bleu vert. Il faut particulièrement observer l audacieuse technique mixte de Manet qui utilise la méthode mouillé sur mouillé pour la robe avant d appliquer des touches au pinceau sec pour texturer le tissu et le ruban. Cette œuvre marque la fin d une série de douze représentations de son amie et belle sœur, exécutées entre 1868 et 1874 dans diverses techniques.
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/14598">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/18667">voir en grand</a>
 ────────────────────────────────────────
