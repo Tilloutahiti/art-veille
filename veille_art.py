@@ -363,8 +363,9 @@ def fit(msg: str, limit: int = 4000) -> str:
 
 # ── Gemini (gratuit, optionnel) : résumés + vérification par recherche Google ──
 # Google retire régulièrement d'anciens modèles : on essaie dans l'ordre.
-GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-3.8-flash",
-                             "gemini-flash-latest", "gemini-flash-lite-latest") if m]
+# La version « lite » répond en quelques secondes ; les autres sont souvent surchargées.
+GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-flash-lite-latest",
+                             "gemini-3.8-flash", "gemini-flash-latest") if m]
 
 
 SEARCH_OK = True  # passe à False si le quota gratuit refuse la recherche Google
@@ -501,9 +502,15 @@ def render_ai(d: dict, stories: list[dict]) -> tuple[str, list[dict], str | None
     de la plus grosse vente, si un média en fournit une."""
     used: list[dict] = []
 
+    def idx(e) -> int:
+        m = re.search(r"\d+", str((e or {}).get("id", "")) if isinstance(e, dict) else "")
+        return int(m.group()) if m else -1
+
     def take(e):
         try:
-            x = stories[int(e.get("id"))]
+            x = stories[idx(e)] if idx(e) >= 0 else None
+            if x is None:
+                return
             if x not in used:
                 used.append(x)
         except (TypeError, ValueError, IndexError):
@@ -540,7 +547,7 @@ def render_ai(d: dict, stories: list[dict]) -> tuple[str, list[dict], str | None
             blk.append("\n".join(x for x in (l1, l2, esc(e.get("contexte"))) if x))
         parts.append("\n\n".join(blk).replace("</b>\n\n<b>", "</b>\n<b>", 1))
         try:
-            top = stories[int(ventes[0].get("id"))]
+            top = stories[idx(ventes[0])]
             image = next((y.get("image") for y in [top] + top["also"] if y.get("image")), None)
         except (TypeError, ValueError, IndexError):
             pass
@@ -559,11 +566,15 @@ def build_digest(cfg: dict, st: dict) -> tuple[str, list[dict], str | None]:
         if x not in pool and len(pool) < n:
             pool.append(x)
     if pool and os.environ.get("GEMINI_API_KEY"):
-        d = parse_json(gemini(DIGEST_PROMPT.format(articles=candidates_text(pool))))
+        raw = gemini(DIGEST_PROMPT.format(articles=candidates_text(pool)))
+        d = parse_json(raw)
+        if not d:
+            log(f"Réponse Gemini inexploitable : {(raw or '')[:600]!r}")
         if d:
             msg, used, image = render_ai(d, pool)
             if used:
                 return msg, used, image
+            log(f"Aucun article reconnu dans la réponse Gemini : {json.dumps(d, ensure_ascii=False)[:600]}")
         log("Gemini indisponible : récap simple.")
     msg, shown = build_simple(une, by)
     return msg, shown, None
