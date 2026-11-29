@@ -443,7 +443,7 @@ def parse_json(txt: str | None) -> dict | None:
         return None
 
 
-DIGEST_PROMPT = """Tu écris une lettre hebdomadaire d'actualité artistique pour une lectrice
+DIGEST_PROMPT = """Nous sommes le {today}. Tu écris une lettre hebdomadaire d'actualité artistique pour une lectrice
 passionnée d'impressionnisme et de post-impressionnisme (Monet, Van Gogh,
 Manet, Gauguin, Degas, Cézanne…), vit à Londres et sa famille vit à Paris.
 Elle lit ça sur son téléphone le dimanche matin : ça doit être fluide, concret, agréable.
@@ -462,6 +462,8 @@ Ta mission :
    ou propriétaire, quel prix. N'écris QUE des faits que tu as vérifiés. Si un détail
    est incertain, ne le mentionne pas.
 3. Rédige en français, phrases courtes et vivantes, sans jargon, sans liens, sans markdown.
+
+N'indique une année que si elle figure dans l'article ; sinon, donne seulement le jour et le mois.
 
 Réponds UNIQUEMENT avec ce JSON :
 {{
@@ -482,6 +484,26 @@ Quantités : "une" 1 à 2 sujets avec 2 à 3 points chacun ; "londres" et "paris
 "ailleurs" 0 à 2 ; "ventes" 0 à 3 (uniquement des adjudications ou estimations chiffrées,
 du plus gros au plus petit) ; "agenda" 0 à 3. Une liste peut être vide.
 """
+
+
+VENTES_PROMPT = """Nous sommes le {today}. Voici des articles sur le marché de l'art
+(numéro, titre, média, extrait, autres titres sur le même sujet) :
+
+{articles}
+
+Liste les ventes aux enchères (adjudications, ou estimations si la vente n'a pas encore eu lieu)
+dont un prix est cité, de la plus chère à la moins chère, 3 au maximum, une seule fois chacune.
+Écris en français, sans liens ni markdown. N'invente aucun fait : laisse vide ce qui n'est pas connu.
+Réponds UNIQUEMENT avec ce JSON :
+{{"ventes": [{{"id": 0, "prix": "ex. 190 M$", "artiste": "…", "oeuvre": "titre (année)",
+  "maison": "ex. Sotheby's New York", "provenance": "à qui elle appartenait, si connu",
+  "contexte": "ce qui rend la vente notable (≤ 25 mots)"}}]}}
+"""
+
+
+def today_fr() -> str:
+    d = NOW.astimezone()
+    return f"{d.day} {MOIS[d.month - 1]} {d.year}"
 
 
 def candidates_text(stories: list[dict]) -> str:
@@ -581,8 +603,21 @@ def build_digest(cfg: dict, st: dict) -> tuple[str, list[dict], str | None]:
         if x not in pool and len(pool) < n:
             pool.append(x)
     if pool and os.environ.get("GEMINI_API_KEY"):
-        raw = gemini(DIGEST_PROMPT.format(articles=candidates_text(pool)))
+        raw = gemini(DIGEST_PROMPT.format(today=today_fr(), articles=candidates_text(pool)))
         d = parse_json(raw)
+        marche = [x for x in pool if x["rubrique"] == "marche"]
+        if d is not None and not d.get("ventes") and marche:
+            # 2e appel, court, dédié aux ventes (la rubrique préférée)
+            v = parse_json(gemini(VENTES_PROMPT.format(today=today_fr(),
+                                                       articles=candidates_text(marche)), budget=180))
+            if v and v.get("ventes"):
+                for e in v["ventes"]:  # renuméroter vers la liste complète
+                    m = re.search(r"\d+", str(e.get("id", "")))
+                    if m and int(m.group()) < len(marche):
+                        e["id"] = pool.index(marche[int(m.group())])
+                    else:
+                        e.pop("id", None)
+                d["ventes"] = v["ventes"]
         if not d:
             log(f"Réponse Gemini inexploitable : {(raw or '')[:600]!r}")
         if d:
