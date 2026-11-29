@@ -5,7 +5,7 @@ name: Test des sources
 on:
   push:
     branches: [main]
-    paths: ["config.toml", "veille_art.py", ".github/workflows/check-sources.yml"]
+    paths: ["config.toml", "veille_art.py", ".preview", ".github/workflows/check-sources.yml"]
   workflow_dispatch:
 
 permissions:
