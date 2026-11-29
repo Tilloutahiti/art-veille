@@ -552,7 +552,12 @@ def render_ai(d: dict, stories: list[dict]) -> tuple[str, list[dict], str | None
 
 def build_digest(cfg: dict, st: dict) -> tuple[str, list[dict], str | None]:
     une, by, stories = pick(cfg, st)
-    pool = stories[: cfg["settings"].get("max_candidats", 35)]
+    # Chaque rubrique a ses candidats (sinon les ventes, moins bien notées, n'arrivent jamais)
+    n = cfg["settings"].get("max_candidats", 25)
+    pool: list[dict] = []
+    for x in une + [y for k in SECTIONS for y in by[k]] + stories:
+        if x not in pool and len(pool) < n:
+            pool.append(x)
     if pool and os.environ.get("GEMINI_API_KEY"):
         d = parse_json(gemini(DIGEST_PROMPT.format(articles=candidates_text(pool))))
         if d:
