@@ -1,4 +1,4 @@
-Test du 2026-11-29 22:53 UTC (commit 0896fb1)
+Test du 2026-11-29 22:57 UTC (commit 55e630c)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,21 +8,31 @@ Test du 2026-11-29 22:53 UTC (commit 0896fb1)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   78  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   59  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   19  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
   ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
   ok   33  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   36  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   14  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   31  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-382 articles lus, 13 nouveaux.
+  ok   35  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   24  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   53  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+397 articles lus, 26 nouveaux.
 Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-3.8-flash (recherche=False) : 200 en 155 s
+Gemini gemini-3.8-flash (recherche=False) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=False) : 503 en 1 s
+Gemini gemini-3.8-flash (recherche=False) : 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-flash-lite-latest (recherche=False) : 200 en 2 s
+Gemini gemini-3.8-flash (recherche=False) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=False) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=False) : 429 {
   "error": {
@@ -32,42 +42,31 @@ Gemini gemini-flash-lite-latest (recherche=False) : 200 en 1 s
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
-<b>Paris célèbre le centenaire de Claude Monet</b>
-• La capitale commémore la disparition du maître impressionniste autour de sa quête obsessionnelle de lumière et de couleur.
-• Le musée Marmottan Monet et plusieurs institutions parisiennes revisitent l&#x27;évolution de ses paysages jusqu&#x27;aux Nymphéas.
-
-<b>Le musée secret de Vincent Van Gogh</b>
-• À Arles, une exposition révèle l&#x27;arsenal visuel du maître : plus de 5 000 gravures, illustrations et coupures de presse.
-• Cette collection documentaire méconnue montre comment l&#x27;artiste nourrissait ses compositions de scènes populaires et d&#x27;estampes.
-
-🇬🇧 <b>Londres</b>
-• <b>Six trésors italiens restaurés à la National Gallery</b> — La National Gallery s&#x27;associe à des spécialistes italiens pour restaurer six chefs-d&#x27;œuvre majeurs de sa collection permanente à Trafalgar Square.
+<b>Orsay fête ses quarante ans</b>
+• Le musée d&#x27;Orsay célèbre ses 40 ans en collaboration avec la styliste agnès b.
+• Une nouvelle collection textile s&#x27;inspire directement du célèbre Fifre de Manet.
 
 🇫🇷 <b>Paris</b>
-• <b>Mary Cassatt et sa retraite dans l&#x27;Oise</b> — Le musée d&#x27;Orsay met en lumière le refuge picard de l&#x27;impressionniste américaine, lieu central de création pour ses scènes intimistes.
-• <b>Le Fifre de Manet inspire agnès b.</b> — Pour célébrer les 40 ans du musée d&#x27;Orsay, la créatrice signe une collection capsule rendant hommage au chef-d&#x27;œuvre d&#x27;Édouard Manet.
-• <b>Van Gogh sous l&#x27;angle de l&#x27;influence</b> — Au Château d&#x27;Auvers-sur-Oise, une exposition originale analyse comment Vincent Van Gogh a façonné les générations d&#x27;artistes après son passage.
+• <b>Le refuge picard de Mary Cassatt</b> — Le musée d&#x27;Orsay met en lumière les liens intimes entre l&#x27;impressionniste Mary Cassatt et son havre de paix dans l&#x27;Oise.
+• <b>L&#x27;évolution du paysage au Marmottan</b> — Le musée Marmottan Monet propose une plongée passionnante dans l&#x27;histoire et les mutations de la peinture de paysage.
+• <b>L&#x27;influence de Van Gogh à Auvers</b> — Le château d&#x27;Auvers-sur-Oise consacre une exposition inédite à la formidable postérité artistique du peintre.
 
 🌍 <b>Ailleurs dans le monde de l'art</b>
-• <b>Rétrospective Gustave Caillebotte à New York</b> — Le Brooklyn Museum annonce une rétrospective d&#x27;envergure consacrée à Gustave Caillebotte, réunissant ses chefs-d&#x27;œuvre urbains et scènes de canotage.
-• <b>De Monet à Matisse à l&#x27;Hôtel de Caumont</b> — Aix-en-Provence prépare une ambitieuse traversée de l&#x27;histoire de la couleur moderne, explorant les ruptures chromatiques de l&#x27;impressionnisme au fauvisme.
-
-📅 <b>À noter</b>
-• Ouverture de la rétrospective Gustave Caillebotte au Brooklyn Museum le 12 février.
+• <b>L&#x27;arsenal iconographique de Van Gogh à Arles</b> — L&#x27;exposition dévoile la collection personnelle de plus de 5000 images, estampes et reproductions réunies par Van Gogh pour nourrir son inspiration.
 
 🔨 <b>Les ventes de la semaine</b>
-<b>190 M$</b> · Vincent Van Gogh, <i>Toile majeure</i>
-Vente aux enchères · provenance : Collection privée historique
-L&#x27;œuvre devient le record de l&#x27;année après un accord de restitution in extremis avec les ayants droit.
+<b>190 M$</b> · Vincent Van Gogh
+Marché secondaire · provenance : Collection privée internationale
+Une transaction d&#x27;envergure autour d&#x27;une toile de Van Gogh estimée à 190 millions de dollars trouve enfin son dénouement après un accord de dernière minute.
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/b5c9ca9b-6717-beb5-d1c5-fc22d101e505/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Portrait of Berthe Morisot with a Fan</b> (1874)
-Édouard Manet
+<b>Woman and Child at the Well</b> (1882)
+Camille Pissarro (French, 1830–1903)
 
-Ce portrait de Berthe Morisot réalisé en 1874 montre l artiste posant avec un éventail sur un fond bleu vert. Il faut particulièrement observer l audacieuse technique mixte de Manet qui utilise la méthode mouillé sur mouillé pour la robe avant d appliquer des touches au pinceau sec pour texturer le tissu et le ruban. Cette œuvre marque la fin d une série de douze représentations de son amie et belle sœur, exécutées entre 1868 et 1874 dans diverses techniques.
+Femme et enfant au puits, peint par Camille Pissarro en 1882, représente une jeune paysanne et un petit garçon prenant une pause près d un point d eau. Il faut y observer l ambiguité narrative qui se dégage de leurs poses, reflet du tournant artistique pris par le peintre dans les années 1880, lorsqu il délaissa les paysages pour se concentrer sur les figures humaines. Pour composer cette scène exposée lors de la septième exposition impressionniste, l artiste a fait poser son propre fils, Ludovic-Rodolphe, alors âgé de quatre ans.
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/18667">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/81552">voir en grand</a>
 ────────────────────────────────────────
