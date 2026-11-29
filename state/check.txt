@@ -1,4 +1,4 @@
-Test du 2026-11-29 20:31 UTC (commit d7996a2)
+Test du 2026-11-29 21:05 UTC (commit dfab06c)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -9,13 +9,46 @@ Test du 2026-11-29 20:31 UTC (commit d7996a2)
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
   ok   53  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   20  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   50  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
   ok   54  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   61  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   36  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
   ok   15  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
   ok   30  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-403 articles lus, 8 nouveaux.
+381 articles lus, 7 nouveaux.
+Gemini gemini-2.5-flash (recherche=True) : 402 {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+Gemini gemini-2.5-flash (recherche=False) : 402 {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+Gemini gemini-flash-latest (recherche=True) : 402 {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+Gemini gemini-flash-latest (recherche=False) : 402 {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+Gemini indisponible : récap simple.
+Gemini gemini-2.5-flash (recherche=True) : 402 {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+Gemini gemini-2.5-flash (recherche=False) : 402 {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+Gemini gemini-flash-latest (recherche=True) : 402 {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
+Gemini gemini-flash-latest (recherche=False) : 402 {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
@@ -45,12 +78,12 @@ Test du 2026-11-29 20:31 UTC (commit d7996a2)
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Woman at Her Toilette</b> (1875–80)
-Berthe Morisot (French, 1841–1895)
+<b>Te raau rahi (The Big Tree)</b> (1891)
+Paul Gauguin (French, 1848–1903)
 
-In Woman at Her Toilette , Berthe Morisot provided a glimpse into the private life of a Parisienne—one of the fashionable, urban women who epitomized modernity in late nineteenth-century France. The ﬁgure is shown at her vanity table after a ball, still wearing her earrings and a velvet ribbon around her neck as she reaches up to take down her chignon hairstyle. In the background, Morisot’s soft, feathery…
+“Everything in the landscape blinded and dazzled me,” wrote Paul Gauguin of his first months in Tahiti. Here, he showcased the island’s variety of bountiful fruit trees, including a thick-trunked, violet  hotu  at left; spindly mango and coconut trees; and three short banana plants with lush, splayed leaves. In the foreground, a man uses a stick to crack a coconut and a family rests in the grass with a sleeping dog…
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/11723">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/111062">voir en grand</a>
 ────────────────────────────────────────
