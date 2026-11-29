@@ -366,28 +366,42 @@ GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-2.5-flash",
                              "gemini-flash-latest") if m]
 
 
-def gemini(prompt: str, search: bool = True) -> str | None:
+def gemini(prompt: str, search: bool = True, budget: int = 300) -> str | None:
+    """Appelle Gemini en s'arrêtant au bout de `budget` secondes au total."""
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         return None
+    deadline = time.monotonic() + budget
     for model in dict.fromkeys(GEMINI_MODELS):
         for use_search in ([True, False] if search else [False]):
             body = {"contents": [{"parts": [{"text": prompt}]}],
                     "generationConfig": {"temperature": 0.3}}
             if use_search:
                 body["tools"] = [{"google_search": {}}]
-            for attempt in range(3):
+            r = None
+            for attempt in range(2):
+                left = deadline - time.monotonic()
+                if left < 20:
+                    log("Gemini : temps écoulé, on passe à la version simple.")
+                    return None
+                t0 = time.monotonic()
                 try:
                     r = requests.post(
                         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                        params={"key": key}, json=body, timeout=240)
+                        params={"key": key}, json=body, timeout=min(150, left))
                 except requests.RequestException as ex:
                     log(f"Gemini {model} : {ex}")
                     break
-                if r.status_code in (429, 500, 503) and attempt < 2:
-                    time.sleep(30 * (attempt + 1))
+                log(f"Gemini {model} (recherche={use_search}) : {r.status_code} en {time.monotonic() - t0:.0f} s")
+                if r.status_code in (429, 500, 503) and attempt == 0:
+                    time.sleep(20)
                     continue
                 break
+            if r is None:
+                continue
+            if r.status_code in (401, 402, 403):
+                log(f"Gemini : clé refusée ({r.status_code}) {r.text[:200]}")
+                return None
             if r.ok:
                 try:
                     parts = r.json()["candidates"][0]["content"]["parts"]
@@ -578,7 +592,8 @@ def oeuvre_caption(o: dict) -> str:
     notice = strip_html(o.get("description") or o.get("short_description") or "")
     comment = gemini(OEUVRE_PROMPT.format(
         title=o.get("title"), date=o.get("date_display"), medium=o.get("medium_display"),
-        artist=(o.get("artist_display") or "").split("\n")[0], notice=notice[:2500] or "(aucune)"))
+        artist=(o.get("artist_display") or "").split("\n")[0], notice=notice[:2500] or "(aucune)"),
+        budget=120)
     if not comment:  # sans IA : la notice du musée, en anglais, raccourcie
         comment = notice[:420].rsplit(" ", 1)[0] + "…" if len(notice) > 420 else notice
     head = (f"🖼 <b>L'œuvre de la semaine</b>\n<b>{esc(o.get('title'))}</b> ({esc(o.get('date_display'))})\n"

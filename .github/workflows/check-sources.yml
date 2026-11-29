@@ -18,7 +18,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -32,7 +32,7 @@ jobs:
           {
             echo "Test du $(date -u '+%Y-%m-%d %H:%M UTC') (commit ${GITHUB_SHA::7})"
             echo "=== Aperçu du récap (rien n'est envoyé) ==="
-            python veille_art.py digest --dry-run --no-state 2>&1
+            timeout 1200 python veille_art.py digest --dry-run --no-state 2>&1
           } > state/check.txt || true
           cat state/check.txt
       - name: Enregistrer le résultat
