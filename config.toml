@@ -84,7 +84,7 @@ billets = [
   "booking opens", "tickets go on sale", "reservations ouvertes", "ouverture des reservations",
 ]
 # Malus : sujets à écarter.
-bruit = ["for sale", "poster*", "affiche*", "atelier enfant*", "ateliers enfant*", "origami", "chocolat", "coffret", "hun manet", "nft*", "crypto*", "bitcoin", "fashion week", "football", "premier league"]
+bruit = ["gateau*", "patisser*", "buche*", "for sale", "poster*", "affiche*", "atelier enfant*", "ateliers enfant*", "origami", "chocolat", "coffret", "hun manet", "nft*", "crypto*", "bitcoin", "fashion week", "football", "premier league"]
 
 # ── Sources ──────────────────────────────────────────────────
 # Médias art (RSS). Si un flux casse, le bot continue sans lui et le signale

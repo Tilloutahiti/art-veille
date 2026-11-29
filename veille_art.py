@@ -363,9 +363,9 @@ def fit(msg: str, limit: int = 4000) -> str:
 
 # ── Gemini (gratuit, optionnel) : résumés + vérification par recherche Google ──
 # Google retire régulièrement d'anciens modèles : on essaie dans l'ordre.
-# La version « lite » répond en quelques secondes ; les autres sont souvent surchargées.
-GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-flash-lite-latest",
-                             "gemini-3.8-flash", "gemini-flash-latest") if m]
+# Le modèle complet écrit mieux mais est parfois lent ou surchargé : « lite » en secours.
+GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-3.8-flash",
+                             "gemini-flash-lite-latest", "gemini-flash-latest") if m]
 
 
 SEARCH_OK = True  # passe à False si le quota gratuit refuse la recherche Google
@@ -396,7 +396,7 @@ def gemini(prompt: str, search: bool = True, budget: int = 600) -> str | None:
                 try:
                     r = requests.post(
                         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                        params={"key": key}, json=body, timeout=min(110, left))
+                        params={"key": key}, json=body, timeout=min(170, left))
                 except requests.RequestException as ex:
                     log(f"Gemini {model} : {ex}")
                     break
@@ -493,7 +493,8 @@ VENTES_PROMPT = """Nous sommes le {today}. Voici des articles sur le marché de 
 
 Liste les ventes aux enchères (adjudications, ou estimations si la vente n'a pas encore eu lieu)
 dont un prix est cité, de la plus chère à la moins chère, 3 au maximum, une seule fois chacune.
-Écris en français, sans liens ni markdown. N'invente aucun fait : laisse vide ce qui n'est pas connu.
+Écris en français, sans liens ni markdown. N'invente aucun fait : laisse vide ("") tout champ
+inconnu, n'écris jamais de formule vague comme « montant record » ou « toile majeure ».
 Réponds UNIQUEMENT avec ce JSON :
 {{"ventes": [{{"id": 0, "prix": "ex. 190 M$", "artiste": "…", "oeuvre": "titre (année)",
   "maison": "ex. Sotheby's New York", "provenance": "à qui elle appartenait, si connu",
@@ -565,11 +566,13 @@ def render_ai(d: dict, stories: list[dict]) -> tuple[str, list[dict], str | None
             for e in items:
                 take(e)
             parts.append(SECTIONS[k] + "\n" + "\n".join(
-                f"• <b>{esc(e.get('titre'))}</b> — {esc(e.get('resume'))}" for e in items))
+                (f"• <b>{esc(e.get('titre'))}</b> — {esc(e.get('resume'))}" if e.get("titre")
+                 else f"• {esc(e.get('resume'))}") for e in items if e.get("titre") or e.get("resume")))
     agenda = [a for a in (d.get("agenda") or [])[:3] if str(a).strip()]
     if agenda:
         parts.append("📅 <b>À noter</b>\n" + "\n".join(f"• {esc(a)}" for a in agenda))
-    ventes = (d.get("ventes") or [])[:3]
+    ventes = [e for e in (d.get("ventes") or []) if isinstance(e, dict)
+              and re.search(r"\d", str(e.get("prix", "")))][:3]  # pas de prix chiffré : on écarte
     image = None
     if ventes:
         blk = ["🔨 <b>Les ventes de la semaine</b>"]
