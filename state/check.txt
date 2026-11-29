@@ -1,85 +1,56 @@
-Test du 2026-11-17 22:14 UTC (commit 02325e5)
+Test du 2026-11-29 20:29 UTC (commit 4b9c5fe)
 === Aperçu du récap (rien n'est envoyé) ===
-  ok   23  The Guardian – Art  
+  KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
   ok   10  Artnet News  
   ok   10  ARTnews  
-  ok   15  Hyperallergic  
+  KO       Hyperallergic    → 404 Client Error: Not Found for url: https://hyperallergic.com/feed/
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   52  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   15  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   31  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
-  ok   29  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   39  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   61  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   25  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-413 articles lus, 225 nouveaux.
-🎨 <b>Ta veille art, semaine du 17 nov.</b>
+  ok   75  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   33  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+  ok   61  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   25  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   30  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+414 articles lus, 8 nouveaux.
+🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
-• <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUG9pVFdXWVYxUE50b2pjZkFDdFh3dXdJUXdnZjZ1X09IRWlBNFBpbkFYd1lxRkQ0cFJlUFFjOE1zRWZMMGk2b09JT3I1VXN2VHpOSWxuRV9DbVlVS3FEeWpUS3FKNmFlRlNOVlA5bHNXRnZPdDRDUUVGNUhaYlJOSzJQeVVpdE1O?oc=5">Cezanne et nous : la billetterie est ouverte</a>
-   <i>Grand Palais</i> · 🖌 Cezanne
-• <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmlxMTV0RDQ2MnNmTk5VaFFublVtSUdRV0c5YzREeF83V1JUOWlhdW50SlI5SUhLd3NDY0M5MTY4N0JRQjA5eEh3U3pVQnM2bkxab0M0dDQwdml0UGlmd2dfTC1lN2V2UjhRU0Q5VUkwLU4ybm1jQ0Y4eWFnc1Nqemp5R3FUcjEwWWhkX3pGSkozcVJ1ZktKNld5bzM3TWsz?oc=5">Paris, au musée d&#x27;Orsay, l&#x27;exposition de l&#x27;artiste Mary Cassatt</a>
-   <i>Montenapo Daily (+2 médias)</i> · 🖌 Cassatt
-• <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVZwWXlDSS1YYW9vUTRFaGsxSTN1V3JYUzdtWmN0d1M3aUxtSlRvTkE0WG9xOWhpN1pJODRvRWdnNFhCcFR6ZUdleDBsR1RDUVRpNEpOOWdFQjR6TTNjWjRMWmFmSEowVWJaNUFGVGJqZkNEbEk0a3BxdU9OOWlFek93bkE1QnVWbHBLRFN6OXZ3R0o3?oc=5">Exposition Cezanne et nous au Grand Palais</a>
-   <i>Connaissance des Arts (+1 médias)</i> · 🖌 Cezanne
+• Exposition à Aix-en-Provence : en 2027, l’hôtel de Caumont racontera la folle histoire de la couleur en peinture, de Monet à Matisse <i>(Connaissance des Arts · 🖌 Monet, Matisse)</i>
+• Documentaire · Monet et les « Nymphéas », l’éternité retrouvée <i>(Musée d&#x27;Orsay · 🖌 Monet)</i>
+• Atelier enfants Croquer l&#x27;instant avec Mary Cassatt au musée d&#x27;Orsay <i>(Arts in the City · 🖌 Cassatt)</i>
 
 🇬🇧 <b>Londres</b>
-• <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0VwQWtrSG9sME1YUEhzRkhwQVp5Y25ZZFdUWnVKbnN2dVkxVGx5Zk5uM2JzeFB6b01NM2NUNVlfcmFhTk9SeDJBekdHZzdFdkQ4RGJMeFFmWlMxWVBYX3NaUk82MEFrOVIxRU9pTmY3NzBwYlVOWWRBektKZ3ZpYUJOcDNIbVlTNUtlczA3d1kwaEl0SU5PLU5tOWtwRWMzOTlVY21aWk5VNkNwaTJZNGZaYmcyRVBCYUdNaDA1SnYwRkdTZElfSmZIWmlwZXZHNUE?oc=5">Tate’s Bloomsbury group exhibition throws fresh light on early British enthusiasm for Van Gogh</a>
-   <i>The Art Newspaper</i> · 🖌 Van Gogh
-• <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1B3cDBDTERtQWk2bTh0Y0tKV1BhZFdWeFg5dzYwNjdmRmlTWEIxc29kRm80b2FZZlN3SFR3U3duRDhkZ3VJeVMyUzV4cVJTS0VCSUEwdVRxeVNDcW1SYnBKamtPbERldWl5MW55bkI0Sm1uS2U0emFyVTR1UXhUU2JYYVZhVmFqamRrTG5BTG9KSDQ?oc=5">Punk is in our DNA: Virgin backs V&amp;A’s Punk to Pop exhibition</a>
-   <i>Virgin.com</i>
-• <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGk5X1hMaENQQmNwWDEzSTBMcjNnWk9RaDlLN2JHRW1idmRwT1hXTjZVandtb296Z3B6YW1DSG5jbWstX1VmSEs5Zzg4bWJ3emVOX2FMcF81T2tPaEJGSktRQmR5OFBFSEl2a1l0aE8yRktHRkZZckR3eTlBQUJWczJUT0M0OUxUZ2w5RWswM25sSkRhcTJQWXZraXMxNzFlcTRnaW9GTQ?oc=5">A Major V&amp;A Exhibition Will Track The Journey From Underground To Mainstream</a>
-   <i>London On The Inside</i>
-• <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWU1WFhxYWx4NjZQQ3QtNmNUMEp0ZTJ4bmN3UXZqaGVMQ1JSNjM1SkpHSTdZVzZ4MnNYbDRqbktjdncyWEhvd3BYc0xCRDZodndWX0IyWE5vZjhIZUdQR0hHOWhxUWxkM285LW1WY3ZKbUIxakVqZGxRZFVoM2ZCZEF0M2ppQWRURXQ4bTR5eE5pOEVZWjZn?oc=5">Constantinople to Istanbul: One City, Two Empires – exhibition large print guide</a>
-   <i>Victoria and Albert Museum</i>
-• <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQSi1GODRwU3lqcmpvMElEcEtPVlp1a2tJcjNjQVJwdjA4bG11MmN1WjJkQVRoRlhKbTNteUlqcFdqNkw4b2lVaUNWM19wVmhVUmRGZk0wY1gycVltc0FESHlQcE9XUEc4T2xxWFdFSW9MMFc3LTlmZXBPN0wwNVhZMkNBb0xveFlCLWFtRW1mZnZTbVBjUnAxVXJ5MWRNcVJCQ1p4UE0taHFHT1o3?oc=5">London Institution V&amp;A is Organizing a Special ‘Punk-to-Pop’ Exhibition</a>
-   <i>LIVING LIFE FEARLESS</i>
-────────────────────────────────────────
-🇫🇷 <b>Paris</b>
-• <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYU1OWHlJX1B3LUNfUGtSZlhZczYwZTVQMGZ1Q3RqMURwS0pFUmlBSXZ0OVBicEJsd2Q5MlZEbWFsc29Ha21rbDBZVjF3aS1NdUJQZy1vN01rajhpV25Id09tcVBPQ1lseXh1ZUhnX3RCUlVZcUl4eTdNSGg0LWV6c2toVW5CckJRZllqUG9pbk44Smo2MG9IMHFocjItU0d2dGRldlJxVk5nMGtCTDB2WUpvNUJoRGRJdGE2MkVUNjM?oc=5">Expositions à Paris : un maître des ténèbres et une étoile de l’impressionnisme</a>
-   <i>Sud Ouest</i>
-• <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX3pBeUl5Q3dZUmRKc0tTVW9fSnBPdWRWcFdYS2tpSmZDOXpvS2kxSDdKSmlfbi11cTBIMnR6eWVyTU9WRHY0eGV5eVdNdDlvQjhiV3NnTC1LRVlyRzZwSWV0MmN1bVc2ZGRNUVdxMDM0V0tUZUh2V0g5LU0tU2dzUmtWLVdBUkxpSjhxZmZKMDlwaGdJRHlRZGpjMG9YVkhRTm5KMnp0aUkyLVZqTTZpeGx1QUwya2RqVFczWkdBNlNQWlBISnlpUUp6a18ySkZLcU5QTmV6TQ?oc=5">Atelier d’écriture en lien avec l’exposition « Monet, peindre le temps » Montparnasse Paris – 6 décembre 2026</a>
-   <i>Unidivers</i> · 🖌 Monet
-• <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYUlwV3lKbGdCUWdDaG1MZVFxNU9FQVNqa3lIQmswcWVZYW9wXzJEd0lpOEptZWI5UUc2ZTg0Z0E1WHBjOFhoYnQ3QkpueFhjbWZmLVJ4SnhlYVZJYU5GM290ZVZfZjVGa3VUNFFhWmdhNC02VHpwaUJtRWFvZWRSZTNwRWREY09hQXZXVF9rRVpBeG82TC1aLWxWNE1rWFVLMGZpYzFUWmVvUQ?oc=5">Mary Cassatt, peintre de la mère moderne à Orsay</a>
-   <i>Les Echos</i> · 🖌 Cassatt
-• <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTk1udkxoR1IyaEp0blJ1aDN5djVyV3VWenN1T3k4YV96dk9yYzBuOXNiS193SGk1Vk41YjR0UVYxanZoVWpyV1BTbWFadU02cjZyRlMybGFHTGZpN3VEMUNfd0pfV29PRnRGYl9lNUhNN1hNWi1VbUlEbnhnSmJMTkI0YW8tYTJ1YUd4TkE0QUlVSEVraTVQUE9VQS00SXE4NFJpbjBIc3dZMkdSaHo3emFSX0c1Q0Jl?oc=5">De Monet à Hockney, le paysage raconte plus d&#x27;un siècle d&#x27;histoire à Paris</a>
-   <i>mesinfos</i> · 🖌 Monet, Hockney
-• <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ1lpeWpFUEkydWx2Z2FiWFBZUEN3Vks1Q2k1MENuak9aRlZFajY4dGlUZFpWRzBsZEpubFNmd0Q4bGx2cWVTQ0ltRGxTZE5rQlNZSnVuX0JSbTZNR2lIMC0wRUdONjJ0RGYyWkRpbHFRV3FTRnlHOHVFTFBzdkdhU21SWXJNelhBTnEzSVA3b3BJQ0Y2Qm9aUUw4TGZiQ1k5WExyVFJfSXI4WElrWTJnSWRnMXRMWHFwNFRJY0xhaHpJNUtfamdXb2tTNXNMOFhjal85WG05VHc?oc=5">« Voilà quelqu’un qui sent comme moi » : le jour où Degas a repéré Mary Cassatt</a>
-   <i>Connaissance des Arts</i> · 🖌 Degas, Cassatt
-────────────────────────────────────────
-🔨 <b>Ventes &amp; marché</b>
-• <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxObjZtS29BV0pxNl9CUlZjSVpZSE1MTS01R1JsNllJM2VIQUhwMjNVOUNZVXpkcjZtaUNVanJaWm5qQjZPVS1sLTZ6UjQ3YmhQSnI3TkRoQVlKN2g3MlQ3M0NyRGRCbGxUX3l3OUM4azNjQVQzRGFnQ0ZGcVZ0Wk13TWM5N1YzLWVBdVVZV3Q3V19OVVprZktCVGVRRHdOZmlnNjJiYnBvOUtyS05BczZ2UmV2QnU?oc=5">Sotheby&#x27;s disputes demand for return of $180 million Van Gogh painting ahead of auction</a>
-   <i>ForumDaily New York (+41 médias)</i> · 🖌 Van Gogh
-• <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBUcHJfMmZNVDZ3VFp1bjF6eW5lTlVzTVltU2FsVVcwZXRBZ2FIOV9OdDdCWDZZX3dNaEk1b2N6eWQ3TUV1dDlCLXhyamx0N3Z2WXpXVERSU1FzMkE5NzM3YW1wclMyb3dDbFJKam5LR183di1i?oc=5">Claude Monet’s ‘Iris’ Sells for Record-Breaking $56.2M at Sotheby’s Paris Auction</a>
-   <i>My Modern Met</i> · 🖌 Monet
-• <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEV3V6WDFYU0FOUW5VdE04U3ROOUhoZ3hkNldpNlRobVZEcE1odEFNa2drM2RZZXpmdGRWQkd2Y1VPQnF1bjRVQzJwc2ExZnJvaEE?oc=5">Could a 240 Billion-Won Van Gogh Masterpiece Be Hobbled by Nazi Controversy?</a>
-   <i>매일경제</i> · 🖌 Van Gogh
-• <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFpoRzVUNzRnWWFnY3ctMmREVFNzWHBLSENNQ25fX3M0T1pwbzZhc0tTTkpHcjNad0F1Nzg4dGVkRWk1c25tTUd5XzlpbWxZQ2tpVGhoejFKYi1lcEl0c05xNklhb0Y3MUF3NmR2X0JKWWlDdGtqdkM4Y1VmQXZVSmNja0FyWWdoOWZXTElRTnZPYVRDZkJUaUZPSTZESjZnQlpRckZHOGNuN29kSlh6RlBXeF9mVzFnbi1IclB6M2RFU2lFV1lqbmNKSWZlWWVDZG5nb1JoUEhmZGs?oc=5">Inside Sotheby’s Abu Dhabi sale: Monet, Picasso and a piece of UAE art history</a>
-   <i>The National</i> · 🖌 Monet, Picasso
-• <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0dHb0QtZW43Q1YwMjNSMjlQNlVzeG9rSnZETXRMWC1UU3B6a3R3dWpZbEE0dTFELTMyOEtjT25ubjFlbWdqUm5sUkVSbjlQaVJqTlhJRTdfR3lDX3J2SHR5X0hWSDNzNzBGbXVQMFNlWjc5WEVDWHN6ZXFTdmRPNlpfMmw1RHFzbGpSbXhOUDRZR28xSzBvcEVrcVZqYnc?oc=5">Amid Legal Controversy, Christie’s Withdraws Frida Kahlo Painting Hours Before Auction</a>
-   <i>ARTnews.com</i> · 🖌 Frida Kahlo
-────────────────────────────────────────
-🌍 <b>Ailleurs dans le monde de l'art</b>
-• <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdk1KX2NwUWRMRTdOd2RKSmpYSFdIYTdLLU8zblY4b1gwMDFnRDNPbWV3OEI5Ym5pRFpKcVNLMTBlQzBuSnBnMW1jcnl2XzlSclJxWENzOTdzNU9kRHA2eE5uQ1RfMS1wblVwdE1WQWZZSmx3N1VlRFVnemg2Yi0zMjNLZ0Nla3pUNVBXN2EtbkgyeWo1NDBVZ0dPNWt5bnUwVGhWdUkxTVlESTBpRjN2YWh3ZlF1SGFWTENDNFVrdHhhT245NERzWjgtc3FFUncwam1jUHd3?oc=5">À Elbeuf, une exposition invite à découvrir l’univers de Claude Monet à travers les arts numériques</a>
-   <i>Paris Normandie</i> · 🖌 Monet
-• <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOTl9RdU4wQ3MxcWc5T3NyV1ZvNmhCVXNkbUxJWGd3bENpdDlUZXowbG5NaHVwME41dWFUa3J0clJnNzFTb3FJOGsxM2w4X0FPZWwzVW9veWdmNFVCUUQ3eURCQkNzNVo3YXNoWFpSVk41MllPSHJ6dVpNQk1abGIxNGxraGdPdU1Fb0ZKM3pMall1bTBFYlE?oc=5">Mary Cassatt Exhibition Reclaims Her Place in Impressionism</a>
-   <i>JournalArta (+1 médias)</i> · 🖌 Cassatt
-• <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMlJpMU95dVJHaXFYWTBwZDhtUTlHV1JyQ2V0aHlyWjFFZF84dGxnazRKT2VDQ2ZPaDFza0tsaVB6QWI5d2t6VFNfRVVzMTZHQkxQM2ZlbFVfd1hGREpsdEF2NkdtMFNqdEF4TmtsUTRZZlVIU0ppNnNhUF84MnA4MkdVRUFWYWxDd2pVNlZvbU5jSUxkXzh1cHB0X3FxdlRpWG1UX3VpQmM3cWg3V3VQX24wVHZoVXVhaENRUVVLUkMyNzZNVm1WdHJRNGVoUTJSTDd2MDROU0lIdw?oc=5">Au Van Gogh Museum d’Amsterdam, une magnifique rétrospective de James McNeill Whistler</a>
-   <i>Télérama</i> · 🖌 Van Gogh, Whistler
-• <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxORkpJbkxjSGEzaXAwcDg3bEp2c25iUXZhekJPdmZqM1M3RlJUNW83SUowem56SW82R1JUbVJrU0hwLXNJd0F4Rl96TU5vRGRhT1hYUkEycGF6eFdENU1lTHBzZGZOeVpSRU43cDY1NFZ3a3drYWFuTVpkU2w0MDN2UElPNW9hTEgwV1ZsOUd4S1Ryd01oRGZaNjlxZkFaRzg?oc=5">“Bonjour Monsieur Gauguin”: Rare Exhibition Reveals the French Master’s World</a>
-   <i>Hungary Today</i> · 🖌 Gauguin
-• <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWJVTGVLYndWMm1GWVhsbmw5eS16QTk3ZVhGcHFUQ3dMbUpfODBtZ2JqZXBvVGdhc0liMTJWaGlsV2kwRURCYmQzUmhTNlF6aUhEMG94ZzE2WS1iT2U4Nk12Q1pJdjBYT2ViR1ppV3hmNkpPcWdCeTVVREVpbGJqQklMal9xNEJxOWUtbGxtOWU0UHFJWnp0MnRIRExkUzNUTmZKTFZ6YnB0LXVudVJoT1hhcF90dXhGblFzU05wZ1NxV1RtYnhuLU1JM0l6VFZUTFdkeHJNbE9fV1FUb1A0aA?oc=5">From Renoir To Monet, The Rau Collection—An Exceptional Exhibition And A Troubled Legacy</a>
-   <i>Forbes</i> · 🖌 Monet, Renoir
+• The Arrival of Spring Royal Academy Exhibition Poste… (2020) by David Hockney - For Sale <i>(Artsy · 🖌 Hockney)</i>
+• National Gallery exhibition brings together more than 60 Cayman makers <i>(Cayman Compass)</i>
+• Explore the Dulwich College Archive at the ‘Alleyn 1626’ exhibition <i>(Southwark News)</i>
 
-<i>381 articles lus cette semaine, 23 retenus pour toi.</i>
+🇫🇷 <b>Paris</b>
+• Mary Cassatt au musée d’Orsay : l’impressionniste avait son refuge dans l’Oise <i>(Courrier picard · 🖌 Cassatt)</i>
+• La Nuit étoilée de Van Gogh quitte le musée d&#x27;Orsay pour Noël : une copie en chocolat se cache dans cette malle à 130 <i>(Toutes les Box · 🖌 Van Gogh)</i>
+• Atelier « Nymphéas et origami » par le Musée Marmottan Monet (à partir de 5 ans), Le Temps des Cerises, Issy-les-Moulineaux <i>(Unidivers · 🖌 Monet)</i>
+
+🔨 <b>Ventes &amp; marché</b>
+• Van Gogh Becomes Top Lot of the Year After a Last-Minute Settlement <i>(MutualArt · 🖌 Van Gogh)</i>
+• When a $190M Van Gogh Becomes a Remnant <i>(The Times of Israel · 🖌 Van Gogh)</i>
+• Painter Pierre Bonnard’s Calder and Surrealist André Breton’s Picabia lead Bonhams in Paris <i>(Martin Cid Magazine · 🖌 Bonnard)</i>
+
+🌍 <b>Ailleurs dans le monde de l'art</b>
+• Une exposition consacrée à Vincent Van Gogh aux Bassins des lumières à Bordeaux : voici ce qu&#x27;il faut savoir <i>(Actu.fr · 🖌 Van Gogh)</i>
+• GUSTAVE CAILLEBOTTE: A RETROSPECTIVE EXHIBITION OPENS FEBRUARY 12 AT THE BROOKLYN MUSEUM <i>(Brooklyn Museum · 🖌 Caillebotte)</i>
+• How did critics and the public react to Camille Pissarro’s paintings at the first Impressionist exhibition? <i>(Britannica · 🖌 Pissarro)</i>
+
+<i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/630b093e-f171-764c-6cc7-4bbfb009f789/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/744cb88d-8420-eedc-b335-db3d0bbe6919/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Tree Trunks (study for La Grande Jatte)</b>, 1884
-Georges Seurat
-<i>Black Conté crayon on ivory laid paper</i>
-Art Institute of Chicago · <a href="https://www.artic.edu/artworks/69697">voir en grand</a>
+<b>Cypresses</b> (1889)
+Vincent van Gogh
+
+
+
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/87327">voir en grand</a>
 ────────────────────────────────────────
