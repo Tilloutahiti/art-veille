@@ -466,16 +466,17 @@ Ta mission :
 Réponds UNIQUEMENT avec ce JSON :
 {{
   "une": [{{"id": 0, "titre": "6 à 9 mots", "points": ["fait concret (≤ 22 mots)", "…"]}}],
-  "londres": [{{"id": 0, "titre": "…", "resume": "une phrase (≤ 30 mots)"}}],
-  "paris": [{{"id": 0, "titre": "…", "resume": "…"}}],
-  "ailleurs": [{{"id": 0, "titre": "…", "resume": "…"}}],
   "ventes": [{{"id": 0, "prix": "ex. 180 M$", "artiste": "…", "oeuvre": "titre (année)",
               "maison": "ex. Sotheby's New York", "provenance": "à qui elle appartenait (collection, musée, famille…)",
               "contexte": "ce qui rend la vente notable (≤ 25 mots)"}}],
+  "londres": [{{"id": 0, "titre": "…", "resume": "une phrase (≤ 30 mots)"}}],
+  "paris": [{{"id": 0, "titre": "…", "resume": "…"}}],
+  "ailleurs": [{{"id": 0, "titre": "…", "resume": "…"}}],
   "agenda": ["date ou échéance utile : billetterie qui ouvre, vernissage, dernière semaine d'une expo (≤ 18 mots)"]
 }}
-Ne laisse pas "ventes" vide si un article mentionne une vente aux enchères chiffrée
-(rubrique marche) : c'est une rubrique qu'elle adore. Idem pour "londres" s'il y a
+Chaque objet DOIT contenir "id" : le numéro de l'article entre crochets.
+"ventes" est OBLIGATOIRE dès qu'un article (marche) cite un prix ou une vente aux enchères :
+c'est une rubrique qu'elle adore. Idem pour "londres" s'il y a
 une exposition à Londres.
 Quantités : "une" 1 à 2 sujets avec 2 à 3 points chacun ; "londres" et "paris" 0 à 3 ;
 "ailleurs" 0 à 2 ; "ventes" 0 à 3 (uniquement des adjudications ou estimations chiffrées,
@@ -506,9 +507,20 @@ def render_ai(d: dict, stories: list[dict]) -> tuple[str, list[dict], str | None
         m = re.search(r"\d+", str((e or {}).get("id", "")) if isinstance(e, dict) else "")
         return int(m.group()) if m else -1
 
+    def guess(e) -> int:
+        """Si Gemini oublie le numéro, on retrouve l'article le plus proche par les mots."""
+        words = tokens(" ".join(str(v) for v in (e or {}).values() if isinstance(v, str)))
+        best = max(range(len(stories)), key=lambda j: len(words & (tokens(stories[j]["title"])
+                   | {w for a in stories[j]["also"] for w in tokens(a["title"])})), default=-1)
+        return best
+
+    def pos(e) -> int:
+        i = idx(e)
+        return i if 0 <= i < len(stories) else guess(e)
+
     def take(e):
         try:
-            x = stories[idx(e)] if idx(e) >= 0 else None
+            x = stories[pos(e)] if pos(e) >= 0 else None
             if x is None:
                 return
             if x not in used:
@@ -547,13 +559,16 @@ def render_ai(d: dict, stories: list[dict]) -> tuple[str, list[dict], str | None
             blk.append("\n".join(x for x in (l1, l2, esc(e.get("contexte"))) if x))
         parts.append("\n\n".join(blk).replace("</b>\n\n<b>", "</b>\n<b>", 1))
         try:
-            top = stories[idx(ventes[0])]
+            top = stories[pos(ventes[0])]
             image = next((y.get("image") for y in [top] + top["also"] if y.get("image")), None)
         except (TypeError, ValueError, IndexError):
             pass
     if len(parts) == 1:
         parts.append("Semaine calme : rien de marquant sur tes artistes et tes musées. 🌿")
     parts.append(FEEDBACK_LINE)
+    # Gemini a vu tous les candidats : on les marque comme traités pour ne pas les resservir.
+    if len(parts) > 2:
+        used = list(stories)
     return fit("\n\n".join(parts)), used, image
 
 
