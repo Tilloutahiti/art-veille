@@ -573,12 +573,19 @@ def render_ai(d: dict, stories: list[dict]) -> tuple[str, list[dict], str | None
         parts.append("📅 <b>À noter</b>\n" + "\n".join(f"• {esc(a)}" for a in agenda))
     ventes = [e for e in (d.get("ventes") or []) if isinstance(e, dict)
               and re.search(r"\d", str(e.get("prix", "")))][:3]  # pas de prix chiffré : on écarte
+    vague = ("majeur", "record", "vente aux encheres", "marche de l'art", "inconnu",
+             "non precise", "historique", "chef-d'oeuvre", "toile")
+    for e in ventes:  # on efface les formules creuses plutôt que de les afficher
+        for f in ("oeuvre", "maison", "provenance"):
+            if any(w in norm(str(e.get(f, ""))) for w in vague) and len(norm(str(e.get(f, ""))).split()) <= 4:
+                e[f] = ""
     image = None
     if ventes:
         blk = ["🔨 <b>Les ventes de la semaine</b>"]
         for e in ventes:
             take(e)
-            l1 = f"<b>{esc(e.get('prix'))}</b> · {esc(e.get('artiste'))}, <i>{esc(e.get('oeuvre'))}</i>"
+            l1 = f"<b>{esc(e.get('prix'))}</b> · {esc(e.get('artiste'))}" + (
+                f", <i>{esc(e.get('oeuvre'))}</i>" if e.get("oeuvre") else "")
             l2 = " · ".join(x for x in (esc(e.get("maison")),
                                         f"provenance : {esc(e.get('provenance'))}" if e.get("provenance") else "") if x)
             blk.append("\n".join(x for x in (l1, l2, esc(e.get("contexte"))) if x))
