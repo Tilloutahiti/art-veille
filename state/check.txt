@@ -1,4 +1,4 @@
-Test du 2026-11-29 22:36 UTC (commit 05f18fc)
+Test du 2026-11-29 22:42 UTC (commit 4eef3aa)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,46 +8,69 @@ Test du 2026-11-29 22:36 UTC (commit 05f18fc)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   59  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   78  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
   ok   19  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   58  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
   ok   54  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   37  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   14  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   53  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-410 articles lus, 27 nouveaux.
+  ok   62  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   25  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   31  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+450 articles lus, 12 nouveaux.
 Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=110)
-Gemini gemini-flash-latest : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=110)
-Gemini gemini-flash-lite-latest (recherche=False) : 200 en 1 s
-Gemini gemini-3.8-flash (recherche=False) : 200 en 96 s
+Gemini gemini-flash-latest (recherche=False) : 429 en 0 s
+Gemini gemini-flash-latest (recherche=False) : 503 en 5 s
+Gemini gemini-flash-latest (recherche=False) : 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-flash-lite-latest (recherche=False) : 200 en 2 s
+Gemini indisponible : récap simple.
+Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=110)
+Gemini : temps écoulé, on passe à la version simple.
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
-<b>L&#x27;arsenal secret de Vincent Van Gogh</b>
-• Le musée d&#x27;Arles dévoile la collection personnelle de plus de 5000 images de Van Gogh.
-• Il s&#x27;agit de reproductions, estampes et coupures de presse accumulées pour nourrir son inspiration.
+• Exposition à Aix-en-Provence : en 2027, l’hôtel de Caumont racontera la folle histoire de la couleur en peinture, de Monet à Matisse <i>(Connaissance des Arts · 🖌 Monet, Matisse)</i>
+• Documentaire · Monet et les « Nymphéas », l’éternité retrouvée <i>(Musée d&#x27;Orsay · 🖌 Monet)</i>
+• Mary Cassatt au musée d’Orsay : l’impressionniste avait son refuge dans l’Oise <i>(Courrier picard · 🖌 Cassatt)</i>
+
+🇬🇧 <b>Londres</b>
+• List of exhibitions as Tate Liverpool edges closer to opening <i>(Liverpool Echo)</i>
+• Explore the Dulwich College Archive at the ‘Alleyn 1626’ exhibition <i>(Southwark News)</i>
+• V&amp;A 2027 exhibitions: South Asia Now, Sculpture in Clay and Chintz <i>(London x London)</i>
 
 🇫🇷 <b>Paris</b>
-• <b>Le Fifre d&#x27;or et mode</b> — Pour les 40 ans du musée d&#x27;Orsay, agnès b. signe une collection textile inspirée du célèbre Fifre de Manet.
-• <b>Un Van Gogh à la table de fêtes</b> — La Grande Épicerie de Paris propose un gâteau de Noël inspiré d&#x27;un chef-d&#x27;œuvre impressionniste du musée d&#x27;Orsay.
-• <b>Le refuge de Mary Cassatt dans l&#x27;Oise</b> — Le musée d&#x27;Orsay met en lumière les liens intimes de la peintre impressionniste américaine avec la région de l&#x27;Oise.
+• Un Van Gogh en gâteau de Noël ? Le chef-d’œuvre impressionniste du musée d’Orsay s’invite à table à la Grande Épicerie <i>(Connaissance des Arts · 🖌 Van Gogh)</i>
+• L’art du paysage et son évolution au musée Marmottan Monet <i>(Le Café pédagogique · 🖌 Monet)</i>
+• Van Gogh, the influencer: the exhibition exploring the painter’s legacy at Château d’Auvers-sur-Oise <i>(Sortir à Paris · 🖌 Van Gogh)</i>
+
+🔨 <b>Ventes &amp; marché</b>
+• Van Gogh Becomes Top Lot of the Year After a Last-Minute Settlement <i>(MutualArt · 🖌 Van Gogh)</i>
+• When a $190M Van Gogh Becomes a Remnant <i>(The Times of Israel · 🖌 Van Gogh)</i>
+• Painter Pierre Bonnard’s Calder and Surrealist André Breton’s Picabia lead Bonhams in Paris <i>(Martin Cid Magazine · 🖌 Bonnard)</i>
 
 🌍 <b>Ailleurs dans le monde de l'art</b>
-• <b>Van Gogh en immersion à Bordeaux</b> — Les Bassins des Lumières accueillent une nouvelle grande exposition numérique consacrée à l&#x27;œuvre de Vincent Van Gogh.
+• Une exposition consacrée à Vincent Van Gogh aux Bassins des lumières à Bordeaux : voici ce qu&#x27;il faut savoir <i>(Actu.fr · 🖌 Van Gogh)</i>
+• GUSTAVE CAILLEBOTTE: A RETROSPECTIVE EXHIBITION OPENS FEBRUARY 12 AT THE BROOKLYN MUSEUM <i>(Brooklyn Museum · 🖌 Caillebotte)</i>
+• How did critics and the public react to Camille Pissarro’s paintings at the first Impressionist exhibition? <i>(Britannica · 🖌 Pissarro)</i>
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/d5ebfc97-c87c-b3ae-816f-5c8b519a082c/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/f11bd233-6cc3-4221-59eb-f7363be4119e/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Trees (study for La Grande Jatte)</b> (1884)
-Georges Seurat
+<b>Grapes, Lemons, Pears, and Apples</b> (1887)
+Vincent van Gogh (Dutch, 1853–1890)
 
-Ce dessin au crayon Conté sur papier vergé représente les arbres de la rive de l&#x27;île de la Grande Jatte. Il faut y regarder le jeu subtil des ombres et la texture du grain, avec lesquels Georges Seurat traduit le velouté de la lumière sans aucun trait de contour. Cette feuille compte parmi la quarantaine d&#x27;études préparatoires à son chef-d&#x27;œuvre néo-impressionniste de 1884 : l&#x27;artiste fusionnera finalement l&#x27;arbre du premier plan et celui penchant vers la Seine pour guider le regard vers l&#x27;eau.
+This is one of a group of related canvases featuring seasonal fruit that Vincent van Gogh painted in the fall of 1887. In these works, he simplified his palette, employed more vibrant colors, and used a thicker, broader paint application than he had earlier. Here he explored the use of complementary colors—yellow and purple, blue and orange, and red and green—in the service of chromatic intensity. The effect of…
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/154022">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/64957">voir en grand</a>
 ────────────────────────────────────────
