@@ -9,7 +9,8 @@
 [settings]
 # Score minimum pour qu'un article entre dans le récap du dimanche.
 min_score = 5
-# Nombre d'articles proposés à Gemini, qui choisit et résume les meilleurs.
+# Nombre d'articles proposés à Gemini (secret GEMINI_API_KEY), qui choisit,
+# vérifie et résume les meilleurs.
 max_candidats = 35
 # Sans Gemini : nombre max d'articles par rubrique dans le récap.
 max_par_rubrique = 5
