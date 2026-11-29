@@ -5,9 +5,9 @@ Chaque dimanche vers 9h (heure de Londres), un récap des actus art arrive sur T
 - ⭐ **À ne pas manquer** : les 3 infos les plus importantes de la semaine
 - 🇬🇧 **Londres** : Tate, National Gallery, Royal Academy, Courtauld, V&A…
 - 🇫🇷 **Paris** : Orsay, Orangerie, Marmottan, Fondation Louis Vuitton, Grand Palais…
-- 🔨 **Ventes & marché** : grosses ventes Christie's et Sotheby's
+- 🔨 **Ventes** : les plus grosses adjudications, avec prix, œuvre et provenance
 - 🌍 **Ailleurs** : le reste du monde, si ça concerne ses artistes
-- 🖼 **L'œuvre de la semaine** : un tableau impressionniste du Met, avec son image
+- 🖼 **L'œuvre de la semaine** : un tableau impressionniste (Art Institute of Chicago), avec son image et un commentaire
 
 En semaine, le bot collecte en silence chaque matin. Il ne fait jamais de spam.
 
