@@ -367,16 +367,22 @@ GEMINI_MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-3.8-flash",
                              "gemini-flash-latest", "gemini-flash-lite-latest") if m]
 
 
-def gemini(prompt: str, search: bool = True, budget: int = 420) -> str | None:
+SEARCH_OK = True  # passe à False si le quota gratuit refuse la recherche Google
+
+
+def gemini(prompt: str, search: bool = True, budget: int = 600) -> str | None:
     """Appelle Gemini en s'arrêtant au bout de `budget` secondes au total."""
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         return None
+    global SEARCH_OK
     deadline = time.monotonic() + budget
     for model in dict.fromkeys(GEMINI_MODELS):
-        for use_search in ([True, False] if search else [False]):
-            body = {"contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {"temperature": 0.3}}
+        for use_search in ([True, False] if search and SEARCH_OK else [False]):
+            gen = {"temperature": 0.3}
+            if "gemini-3" in model:
+                gen["thinkingConfig"] = {"thinkingLevel": "low"}  # réponse plus rapide
+            body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}
             if use_search:
                 body["tools"] = [{"google_search": {}}]
             r = None
@@ -389,11 +395,17 @@ def gemini(prompt: str, search: bool = True, budget: int = 420) -> str | None:
                 try:
                     r = requests.post(
                         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                        params={"key": key}, json=body, timeout=min(200, left))
+                        params={"key": key}, json=body, timeout=min(240, left))
                 except requests.RequestException as ex:
                     log(f"Gemini {model} : {ex}")
                     break
                 log(f"Gemini {model} (recherche={use_search}) : {r.status_code} en {time.monotonic() - t0:.0f} s")
+                if r.status_code == 400 and "thinking" in r.text.lower():
+                    body["generationConfig"].pop("thinkingConfig", None)
+                    continue
+                if r.status_code == 429 and use_search:
+                    SEARCH_OK = False  # pas de recherche dans le quota gratuit : on s'en passe
+                    break
                 if r.status_code in (429, 500, 503) and attempt == 0:
                     time.sleep(20)
                     continue
@@ -444,7 +456,7 @@ et titres d'autres médias sur le même sujet) :
 Ta mission :
 1. Choisis les sujets les plus intéressants pour elle. Un sujet n'apparaît qu'une fois.
    Écarte les critiques d'opinion sans information, le hors-sujet, la promo.
-2. Utilise la recherche Google pour comprendre et vérifier chaque sujet retenu :
+2. Si tu as accès à la recherche Google, utilise-la pour comprendre et vérifier chaque sujet :
    de quelle exposition il s'agit, où, jusqu'à quand, quelle œuvre, quel collectionneur
    ou propriétaire, quel prix. N'écris QUE des faits que tu as vérifiés. Si un détail
    est incertain, ne le mentionne pas.
