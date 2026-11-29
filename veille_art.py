@@ -395,7 +395,7 @@ def gemini(prompt: str, search: bool = True, budget: int = 600) -> str | None:
                 try:
                     r = requests.post(
                         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                        params={"key": key}, json=body, timeout=min(240, left))
+                        params={"key": key}, json=body, timeout=min(110, left))
                 except requests.RequestException as ex:
                     log(f"Gemini {model} : {ex}")
                     break
@@ -473,6 +473,9 @@ Réponds UNIQUEMENT avec ce JSON :
               "contexte": "ce qui rend la vente notable (≤ 25 mots)"}}],
   "agenda": ["date ou échéance utile : billetterie qui ouvre, vernissage, dernière semaine d'une expo (≤ 18 mots)"]
 }}
+Ne laisse pas "ventes" vide si un article mentionne une vente aux enchères chiffrée
+(rubrique marche) : c'est une rubrique qu'elle adore. Idem pour "londres" s'il y a
+une exposition à Londres.
 Quantités : "une" 1 à 2 sujets avec 2 à 3 points chacun ; "londres" et "paris" 0 à 3 ;
 "ailleurs" 0 à 2 ; "ventes" 0 à 3 (uniquement des adjudications ou estimations chiffrées,
 du plus gros au plus petit) ; "agenda" 0 à 3. Une liste peut être vide.
@@ -593,8 +596,10 @@ def oeuvre(st: dict) -> dict | None:
     return None
 
 
-OEUVRE_PROMPT = """Présente en français cette œuvre à une passionnée d'impressionnisme,
-comme un guide de musée chaleureux, en 3 ou 4 phrases (85 mots maximum) :
+OEUVRE_PROMPT = """Présente en français cette œuvre à une passionnée d'impressionnisme, comme le ferait
+un bon guide de musée, en 3 ou 4 phrases (85 mots maximum). Ton naturel et précis :
+pas de formule d'accueil, ne t'adresse pas à la lectrice, commence directement par l'œuvre.
+Dis :
 ce qu'elle représente, ce qu'il faut y regarder, et une anecdote ou un élément de contexte
 sur l'artiste à ce moment-là. Base-toi sur la notice du musée et vérifie avec la recherche
 Google ; n'invente rien. Texte brut, sans titre, sans markdown, sans lien.
