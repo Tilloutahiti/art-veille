@@ -1,4 +1,4 @@
-Test du 2026-11-29 20:29 UTC (commit 4b9c5fe)
+Test du 2026-11-29 20:31 UTC (commit d7996a2)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,30 +8,30 @@ Test du 2026-11-29 20:29 UTC (commit 4b9c5fe)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   75  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   53  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
   ok   16  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
   ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
-  ok   33  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+  ok   54  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
   ok   61  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   25  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   15  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
   ok   30  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-414 articles lus, 8 nouveaux.
+403 articles lus, 8 nouveaux.
 🎨 <b>Ta veille art · 29 nov.</b>
 
 ⭐ <b>À ne pas manquer</b>
 • Exposition à Aix-en-Provence : en 2027, l’hôtel de Caumont racontera la folle histoire de la couleur en peinture, de Monet à Matisse <i>(Connaissance des Arts · 🖌 Monet, Matisse)</i>
 • Documentaire · Monet et les « Nymphéas », l’éternité retrouvée <i>(Musée d&#x27;Orsay · 🖌 Monet)</i>
-• Atelier enfants Croquer l&#x27;instant avec Mary Cassatt au musée d&#x27;Orsay <i>(Arts in the City · 🖌 Cassatt)</i>
+• Mary Cassatt au musée d’Orsay : l’impressionniste avait son refuge dans l’Oise <i>(Courrier picard · 🖌 Cassatt)</i>
 
 🇬🇧 <b>Londres</b>
-• The Arrival of Spring Royal Academy Exhibition Poste… (2020) by David Hockney - For Sale <i>(Artsy · 🖌 Hockney)</i>
-• National Gallery exhibition brings together more than 60 Cayman makers <i>(Cayman Compass)</i>
 • Explore the Dulwich College Archive at the ‘Alleyn 1626’ exhibition <i>(Southwark News)</i>
+• V&amp;A 2027 exhibitions: South Asia Now, Sculpture in Clay and Chintz <i>(London x London)</i>
+• V&amp;A Punk to Pop exhibition 2027: dates, tickets and what&#x27;s in it <i>(London x London)</i>
 
 🇫🇷 <b>Paris</b>
-• Mary Cassatt au musée d’Orsay : l’impressionniste avait son refuge dans l’Oise <i>(Courrier picard · 🖌 Cassatt)</i>
-• La Nuit étoilée de Van Gogh quitte le musée d&#x27;Orsay pour Noël : une copie en chocolat se cache dans cette malle à 130 <i>(Toutes les Box · 🖌 Van Gogh)</i>
-• Atelier « Nymphéas et origami » par le Musée Marmottan Monet (à partir de 5 ans), Le Temps des Cerises, Issy-les-Moulineaux <i>(Unidivers · 🖌 Monet)</i>
+• Un Van Gogh en gâteau de Noël ? Le chef-d’œuvre impressionniste du musée d’Orsay s’invite à table à la Grande Épicerie <i>(Connaissance des Arts · 🖌 Van Gogh)</i>
+• L’art du paysage et son évolution au musée Marmottan Monet <i>(Le Café pédagogique · 🖌 Monet)</i>
+• Van Gogh, the influencer: the exhibition exploring the painter’s legacy at Château d’Auvers-sur-Oise <i>(Sortir à Paris · 🖌 Van Gogh)</i>
 
 🔨 <b>Ventes &amp; marché</b>
 • Van Gogh Becomes Top Lot of the Year After a Last-Minute Settlement <i>(MutualArt · 🖌 Van Gogh)</i>
@@ -45,12 +45,12 @@ Test du 2026-11-29 20:29 UTC (commit 4b9c5fe)
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/744cb88d-8420-eedc-b335-db3d0bbe6919/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Cypresses</b> (1889)
-Vincent van Gogh
+<b>Woman at Her Toilette</b> (1875–80)
+Berthe Morisot (French, 1841–1895)
 
+In Woman at Her Toilette , Berthe Morisot provided a glimpse into the private life of a Parisienne—one of the fashionable, urban women who epitomized modernity in late nineteenth-century France. The ﬁgure is shown at her vanity table after a ball, still wearing her earrings and a velvet ribbon around her neck as she reaches up to take down her chignon hairstyle. In the background, Morisot’s soft, feathery…
 
-
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/87327">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/11723">voir en grand</a>
 ────────────────────────────────────────
