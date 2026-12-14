@@ -1,5 +1,4 @@
-Test du 2026-12-14 17:30 UTC (commit 4d107ef)
-=== Aperçu du récap (rien n'est envoyé) ===
+Test du déclenchement par push (2026-12-14 17:35 UTC)
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
   ok   10  Artnet News  
@@ -8,78 +7,69 @@ Test du 2026-12-14 17:30 UTC (commit 4d107ef)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   61  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   24  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   60  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   23  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
   ok   60  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
   ok   46  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   58  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   57  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
   ok   27  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
   ok   57  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-456 articles lus, 74 nouveaux.
+453 articles lus, 76 nouveaux.
 Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-3.8-flash (recherche=False) : 200 en 132 s
-Gemini gemini-3.8-flash (recherche=False) : 503 en 1 s
-Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=99.08634051199999)
-Gemini gemini-3.8-flash (recherche=False) : 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+Gemini gemini-3.8-flash (recherche=False) : 200 en 92 s
+Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=119.99999112699999)
 Gemini : temps écoulé, on passe à la version simple.
 🎨 <b>Ta veille art · 14 déc.</b>
 
 ⭐ <b>À ne pas manquer</b>
-<b>Le musée d&#x27;Orsay fête ses quarante ans</b>
-• Le musée célèbre son 40e anniversaire en intégrant un nouveau chef-d&#x27;œuvre de Gustave Caillebotte à ses collections nationales.
-• Une soirée festive sous les nefs a rassemblé le public autour des toiles emblématiques de Manet et Courbet.
+<b>Orsay célèbre ses quarante ans en grand</b>
+• Le musée d&#x27;Orsay fête son quarantième anniversaire avec l&#x27;entrée exceptionnelle d&#x27;une œuvre majeure de Gustave Caillebotte dans ses collections.
+• L&#x27;institution a célébré l&#x27;événement lors d&#x27;une grande soirée festive organisée sous sa célèbre nef, au milieu des chefs-d&#x27;œuvre.
 
-<b>Monet intime célébré au musée de l&#x27;Orangerie</b>
-• À l&#x27;occasion du centenaire de sa disparition, l&#x27;Orangerie dévoile des photographies rares issues des archives familiales du maître.
-• L&#x27;historien Philippe Piguet commente ces clichés inédits montrant le peintre dans la quiétude de son quotidien à Giverny.
+<b>Monet intime au musée de l&#x27;Orangerie</b>
+• À l&#x27;approche du centenaire de sa mort, l&#x27;Orangerie dévoile des photographies rares issues directement des archives familiales du peintre.
+• L&#x27;historien Philippe Piguet commente ces clichés d&#x27;archives pour explorer la vie quotidienne et le travail du maître à Giverny.
 
 🇬🇧 <b>Londres</b>
-• <b>Mary Cassatt à la National Portrait Gallery</b> — La National Portrait Gallery consacre un bel hommage à l&#x27;unique peintre américaine du groupe impressionniste et amie intime d&#x27;Edgar Degas.
-• <b>Hommage numérique aux Nymphéas à Piccadilly Lights</b> — Pour le centenaire de Monet, l&#x27;artiste Refik Anadol réinterprète les emblématiques Nymphéas sur les écrans géants de Piccadilly Circus.
+• <b>Mary Cassatt à la National Portrait Gallery</b> — La grande figure impressionniste américaine fait l&#x27;objet d&#x27;une remarquable rétrospective de portraits à Londres.
+• <b>Monet réinventé sur Piccadilly Lights</b> — L&#x27;artiste numérique Refik Anadol rend hommage aux Nymphéas de Monet à travers une spectaculaire installation vidéo sur les écrans géants de Piccadilly.
 
 🇫🇷 <b>Paris</b>
-• <b>Peindre le temps avec Claude Monet à l&#x27;Orangerie</b> — Le musée de l&#x27;Orangerie propose un parcours captivant explorant la capture de l&#x27;instant et du temps chez le chef de file impressionniste.
-• <b>Un hiver avec Monet raconté par Cédric Klapisch</b> — Le musée d&#x27;Orsay lance un podcast inédit où le cinéaste et la conservatrice Sylvie Patry dialoguent autour des toiles du maître.
+• <b>Un hiver avec Monet en podcast à Orsay</b> — Le réalisateur Cédric Klapisch et la conservatrice Sylvie Patry s&#x27;associent pour une série audio inédite plongeant dans l&#x27;univers du peintre.
+• <b>Monet et le passage du temps à l&#x27;Orangerie</b> — Une exposition thématique confronte les séries emblématiques de Monet pour sonder sa quête obsessionnelle de l&#x27;instant lumineux.
 
 🌍 <b>Ailleurs dans le monde de l'art</b>
-• <b>Édouard Manet exposé à Tournai</b> — Une exposition exceptionnelle met en valeur des œuvres rares de Manet à seulement trente minutes en train de Lille.
-• <b>Monet en quête d&#x27;absolu à Montréal</b> — Le Musée des beaux-arts de Montréal explore l&#x27;obsession de Claude Monet pour l&#x27;insaisissable lumière à travers ses toiles maîtresses.
+• <b>Édouard Manet exposé à Tournai</b> — Le musée belge présente un ensemble rare de toiles de Manet à seulement une demi-heure de Lille.
+• <b>Claude Monet au Musée des beaux-arts de Montréal</b> — Le musée québécois rassemble une vaste sélection d&#x27;œuvres explorant l&#x27;obsession du maître pour les variations atmosphériques impossibles à capturer.
 
 📅 <b>À noter</b>
 • Février 2027 : ouverture de la grande rétrospective Monet Painting Time à la Tate Modern de Londres.
 
 🔨 <b>Les ventes de la semaine</b>
 <b>180 M$</b> · Vincent van Gogh
-Sotheby&#x27;s · provenance : Collection privée d&#x27;exception
-Cette adjudication spectaculaire propulse le maître post-impressionniste parmi les tableaux les plus chers jamais vendus aux enchères mondiales.
+Sotheby&#x27;s · provenance : Collection privée exceptionnelle
+Une adjudication spectaculaire qui confirme l&#x27;engouement historique du marché pour les chefs-d&#x27;œuvre absolus du maître post-impressionniste.
 
-<b>35 M£</b> · J.M.W. Turner, <i>Rome, from Mount Aventine</i>
-Sotheby&#x27;s Londres
-Vendue le 9 décembre, cette toile historique bat son propre record aux enchères pour le maître britannique précurseur de l&#x27;impressionnisme.
+<b>35 M£</b> · J.M.W. Turner, <i>Rome, from Mount Aventine (1835)</i>
+Sotheby&#x27;s Londres · provenance : Rosebery Collection
+Ce chef-d&#x27;œuvre du précurseur de l&#x27;impressionnisme établit un record mondial absolu pour l&#x27;artiste lors des ventes de maîtres anciens.
 
-<b>2,7 M€</b> · Katsushika Hokusai, <i>Sous la vague au large de Kanagawa</i>
-Hôtel Drouot
-Ce tirage originel de la célèbre Grande Vague devient l&#x27;estampe japonaise la plus chère jamais vendue aux enchères.
+<b>2,7 M€</b> · Katsushika Hokusai, <i>Sous la vague au large de Kanagawa (vers 1831)</i>
+Hôtel Drouot · provenance : Collection particulière
+Issu d&#x27;un des tout premiers tirages, ce tirage rarissime devient l&#x27;estampe japonaise la plus chère jamais vendue aux enchères.
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/ef7560c5-2d0e-a2ea-bdf2-6ea2c60e2188/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Woman at Her Toilette</b> (1875–80)
-Berthe Morisot (French, 1841–1895)
+<b>Young Girl Holding a Basket</b> (1891)
+Berthe Morisot
 
-In Woman at Her Toilette , Berthe Morisot provided a glimpse into the private life of a Parisienne—one of the fashionable, urban women who epitomized modernity in late nineteenth-century France. The ﬁgure is shown at her vanity table after a ball, still wearing her earrings and a velvet ribbon around her neck as she reaches up to take down her chignon hairstyle. In the background, Morisot’s soft, feathery…
+This large-scale drawing is a study for the painting The Cherry Tree (1891, Musée Marmottan Monet, Paris). The model is Berthe Morisot’s niece, Jeanne Gobillard, who lifts a basket to gather fruit. The light passages of yellow pastel suggest patches of sunlight reflecting off her hat, hair, and dress. The pink paper Morisot used adds additional luminosity to this outdoor scene.
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/11723">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/186319">voir en grand</a>
 ────────────────────────────────────────
