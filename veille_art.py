@@ -33,6 +33,7 @@ import tomllib
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.parse import quote_plus
 
 import feedparser
@@ -780,6 +781,9 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-state", action="store_true")
     ap.add_argument("--from-file")
+    ap.add_argument("--send-at", help="HH:MM heure de Londres : prépare la lettre puis attend cette heure")
+    ap.add_argument("--skip-if-sent", action="store_true",
+                    help="n'envoie rien si la lettre de la semaine est déjà partie (filet de sécurité)")
     args = ap.parse_args()
 
     cfg = tomllib.loads(CONFIG.read_text())
@@ -802,22 +806,43 @@ def main() -> int:
         Telegram(dry=not os.environ.get("TELEGRAM_BOT_TOKEN")).feedback(st)
 
     if args.mode == "digest":
+        last = st.get("last_digest")
+        if args.skip_if_sent and last and NOW - datetime.fromisoformat(last) < timedelta(days=5):
+            log(f"Lettre déjà envoyée le {last} : rien à faire.")
+            return 0
         tg = Telegram(args.dry_run)
         tg.feedback(st)
         collect(cfg, st, args.from_file)  # dernière collecte juste avant l'envoi
+        # On prépare tout (lettre + œuvre) avant l'heure d'envoi…
         msg, shown, image = build_digest(cfg, st)
-        tg.text(msg, image)
-        for x in shown:
-            st["items"][x["id"]]["sent"] = True
-            for a in x["also"]:
-                st["items"][a["id"]]["sent"] = True
+        art = None
         if cfg["settings"].get("oeuvre_de_la_semaine") and not args.from_file:
             try:
                 o = oeuvre(st)
                 if o:
-                    tg.photo(o["image"], oeuvre_caption(o))
+                    art = (o["image"], oeuvre_caption(o))
             except Exception as ex:
                 log(f"Œuvre de la semaine indisponible : {ex}")
+        # … puis on attend l'heure pile (au plus 40 min ; en retard, on envoie tout de suite).
+        if args.send_at and not args.dry_run:
+            london = datetime.now(ZoneInfo("Europe/London"))
+            hh, mm = map(int, args.send_at.split(":"))
+            wait = (london.replace(hour=hh, minute=mm, second=0, microsecond=0) - london).total_seconds()
+            if 0 < wait <= 40 * 60:
+                log(f"Lettre prête, envoi à {args.send_at} (dans {wait / 60:.0f} min).")
+                time.sleep(wait)
+        tg.text(msg, image)
+        if art:
+            try:
+                tg.photo(*art)
+            except Exception as ex:
+                log(f"Œuvre de la semaine non envoyée : {ex}")
+        for x in shown:
+            st["items"][x["id"]]["sent"] = True
+            for a in x["also"]:
+                st["items"][a["id"]]["sent"] = True
+        if not args.dry_run and args.send_at:  # les tests manuels ne comptent pas
+            st["last_digest"] = datetime.now(timezone.utc).isoformat()
 
     if not args.no_state:
         save_state(st)

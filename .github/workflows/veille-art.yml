@@ -2,15 +2,16 @@ name: Veille Art
 
 on:
   schedule:
-    # Heures en UTC. Londres = UTC en hiver, UTC+1 en été.
-    - cron: "23 6 * * 1-6"   # lundi→samedi ~6h : collecte silencieuse
-    - cron: "7 9 * * 0"      # dimanche ~9h (Londres) : envoi du récap
+    # Heures en UTC. GitHub déclenche souvent ces tâches avec des heures de retard :
+    # l'envoi à l'heure pile vient de cron-job.org (voir README), ceci n'est qu'un filet.
+    - cron: "23 6 * * *"     # tous les jours : collecte silencieuse
+    - cron: "37 17 * * 3"    # mercredi : filet de sécurité si la lettre n'est pas partie
   workflow_dispatch:
     inputs:
       mode:
-        description: "collect = collecter, digest = envoyer le récap, check = tester les sources"
+        description: "digest = envoyer la lettre maintenant ; digest-18h = à 18h00 pile, une fois par semaine (cron-job.org) ; collect ; check"
         type: choice
-        options: [check, digest, collect]
+        options: [check, digest, digest-18h, collect]
         default: check
 
 permissions:
@@ -23,7 +24,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
 
@@ -38,9 +39,17 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MODE: ${{ inputs.mode || (github.event.schedule == '7 9 * * 0' && 'digest' || 'collect') }}
+          # digest      : bouton manuel, envoi immédiat
+          # digest-18h  : cron-job.org et filet GitHub du mercredi → 18h00 pile (Londres),
+          #               et jamais deux lettres la même semaine
+          MODE: ${{ inputs.mode || (github.event.schedule == '37 17 * * 3' && 'digest-18h' || 'collect') }}
           TZ: Europe/London
-        run: python veille_art.py "$MODE"
+        run: |
+          if [ "$MODE" = "digest-18h" ]; then
+            python veille_art.py digest --send-at 18:00 --skip-if-sent
+          else
+            python veille_art.py "$MODE"
+          fi
 
       - name: Sauvegarder la mémoire du bot
         if: always()
