@@ -97,9 +97,11 @@ semaine est déjà partie.
     - `Accept` : `application/vnd.github+json`
     - `Content-Type` : `application/json`
   - Request body : `{"ref":"main","inputs":{"mode":"digest-18h"}}`
-- Bouton **Test run** : la réponse doit être **204**. Le bot démarre alors dans
-  l'onglet Actions ; comme ce n'est pas mercredi 17h50, il enverra une lettre tout de suite
-  (sauf si elle est déjà partie dans les 5 derniers jours).
+- Pour tester sans rien envoyer : mets d'abord le body
+  `{"ref":"main","inputs":{"mode":"check"}}`, clique sur **Test run** : la réponse doit
+  être **204** et un passage « check » apparaît dans l'onglet Actions. Remets ensuite
+  `digest-18h` et enregistre. (Un test en `digest-18h` enverrait une vraie lettre tout de
+  suite et bloquerait celle du mercredi suivant.)
 
 Pour changer le jour ou l'heure : modifie la planification sur cron-job.org, et
 l'heure `--send-at` dans `.github/workflows/veille-art.yml`.
