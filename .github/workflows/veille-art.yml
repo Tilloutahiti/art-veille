@@ -6,6 +6,11 @@ on:
     # l'envoi à l'heure pile vient de cron-job.org (voir README), ceci n'est qu'un filet.
     - cron: "23 6 * * *"     # tous les jours : collecte silencieuse
     - cron: "37 17 * * 3"    # mercredi : filet de sécurité si la lettre n'est pas partie
+  # Envoi à l'heure : une tâche programmée modifie le fichier .send chaque mercredi
+  # à 17h45 (Londres). Un push déclenche le bot tout de suite, contrairement à « schedule ».
+  push:
+    branches: [main]
+    paths: [".send"]
   workflow_dispatch:
     inputs:
       mode:
@@ -45,6 +50,15 @@ jobs:
           MODE: ${{ inputs.mode || (github.event.schedule == '37 17 * * 3' && 'digest-18h' || 'collect') }}
           TZ: Europe/London
         run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            # « test » dans .send : aperçu sans envoi, enregistré dans state/check.txt
+            if grep -qi '^test' .send; then
+              { echo "Test du déclenchement par push ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+                timeout 1200 python veille_art.py digest --dry-run --no-state 2>&1; } > state/check.txt || true
+              exit 0
+            fi
+            MODE=digest-18h
+          fi
           if [ "$MODE" = "digest-18h" ]; then
             python veille_art.py digest --send-at 18:00 --skip-if-sent
           else
