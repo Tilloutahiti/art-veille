@@ -1,4 +1,4 @@
-Test du 2026-11-29 22:57 UTC (commit 55e630c)
+Test du 2026-12-14 17:30 UTC (commit 4d107ef)
 === Aperçu du récap (rien n'est envoyé) ===
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
@@ -8,21 +8,22 @@ Test du 2026-11-29 22:57 UTC (commit 55e630c)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   59  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   19  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
-  ok   33  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   35  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   24  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   53  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-397 articles lus, 26 nouveaux.
+  ok   61  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   24  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   60  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   46  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+  ok   58  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   27  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   57  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+456 articles lus, 74 nouveaux.
 Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-3.8-flash (recherche=False) : 429 en 0 s
+Gemini gemini-3.8-flash (recherche=False) : 200 en 132 s
 Gemini gemini-3.8-flash (recherche=False) : 503 en 1 s
+Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=99.08634051199999)
 Gemini gemini-3.8-flash (recherche=False) : 503 {
   "error": {
     "code": 503,
@@ -31,42 +32,54 @@ Gemini gemini-3.8-flash (recherche=False) : 503 {
   }
 }
 
-Gemini gemini-flash-lite-latest (recherche=False) : 200 en 2 s
-Gemini gemini-3.8-flash (recherche=False) : 429 en 0 s
-Gemini gemini-3.8-flash (recherche=False) : 429 en 0 s
-Gemini gemini-3.8-flash (recherche=False) : 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-flash-lite-latest (recherche=False) : 200 en 1 s
-🎨 <b>Ta veille art · 29 nov.</b>
+Gemini : temps écoulé, on passe à la version simple.
+🎨 <b>Ta veille art · 14 déc.</b>
 
 ⭐ <b>À ne pas manquer</b>
-<b>Orsay fête ses quarante ans</b>
-• Le musée d&#x27;Orsay célèbre ses 40 ans en collaboration avec la styliste agnès b.
-• Une nouvelle collection textile s&#x27;inspire directement du célèbre Fifre de Manet.
+<b>Le musée d&#x27;Orsay fête ses quarante ans</b>
+• Le musée célèbre son 40e anniversaire en intégrant un nouveau chef-d&#x27;œuvre de Gustave Caillebotte à ses collections nationales.
+• Une soirée festive sous les nefs a rassemblé le public autour des toiles emblématiques de Manet et Courbet.
+
+<b>Monet intime célébré au musée de l&#x27;Orangerie</b>
+• À l&#x27;occasion du centenaire de sa disparition, l&#x27;Orangerie dévoile des photographies rares issues des archives familiales du maître.
+• L&#x27;historien Philippe Piguet commente ces clichés inédits montrant le peintre dans la quiétude de son quotidien à Giverny.
+
+🇬🇧 <b>Londres</b>
+• <b>Mary Cassatt à la National Portrait Gallery</b> — La National Portrait Gallery consacre un bel hommage à l&#x27;unique peintre américaine du groupe impressionniste et amie intime d&#x27;Edgar Degas.
+• <b>Hommage numérique aux Nymphéas à Piccadilly Lights</b> — Pour le centenaire de Monet, l&#x27;artiste Refik Anadol réinterprète les emblématiques Nymphéas sur les écrans géants de Piccadilly Circus.
 
 🇫🇷 <b>Paris</b>
-• <b>Le refuge picard de Mary Cassatt</b> — Le musée d&#x27;Orsay met en lumière les liens intimes entre l&#x27;impressionniste Mary Cassatt et son havre de paix dans l&#x27;Oise.
-• <b>L&#x27;évolution du paysage au Marmottan</b> — Le musée Marmottan Monet propose une plongée passionnante dans l&#x27;histoire et les mutations de la peinture de paysage.
-• <b>L&#x27;influence de Van Gogh à Auvers</b> — Le château d&#x27;Auvers-sur-Oise consacre une exposition inédite à la formidable postérité artistique du peintre.
+• <b>Peindre le temps avec Claude Monet à l&#x27;Orangerie</b> — Le musée de l&#x27;Orangerie propose un parcours captivant explorant la capture de l&#x27;instant et du temps chez le chef de file impressionniste.
+• <b>Un hiver avec Monet raconté par Cédric Klapisch</b> — Le musée d&#x27;Orsay lance un podcast inédit où le cinéaste et la conservatrice Sylvie Patry dialoguent autour des toiles du maître.
 
 🌍 <b>Ailleurs dans le monde de l'art</b>
-• <b>L&#x27;arsenal iconographique de Van Gogh à Arles</b> — L&#x27;exposition dévoile la collection personnelle de plus de 5000 images, estampes et reproductions réunies par Van Gogh pour nourrir son inspiration.
+• <b>Édouard Manet exposé à Tournai</b> — Une exposition exceptionnelle met en valeur des œuvres rares de Manet à seulement trente minutes en train de Lille.
+• <b>Monet en quête d&#x27;absolu à Montréal</b> — Le Musée des beaux-arts de Montréal explore l&#x27;obsession de Claude Monet pour l&#x27;insaisissable lumière à travers ses toiles maîtresses.
+
+📅 <b>À noter</b>
+• Février 2027 : ouverture de la grande rétrospective Monet Painting Time à la Tate Modern de Londres.
 
 🔨 <b>Les ventes de la semaine</b>
-<b>190 M$</b> · Vincent Van Gogh
-Marché secondaire · provenance : Collection privée internationale
-Une transaction d&#x27;envergure autour d&#x27;une toile de Van Gogh estimée à 190 millions de dollars trouve enfin son dénouement après un accord de dernière minute.
+<b>180 M$</b> · Vincent van Gogh
+Sotheby&#x27;s · provenance : Collection privée d&#x27;exception
+Cette adjudication spectaculaire propulse le maître post-impressionniste parmi les tableaux les plus chers jamais vendus aux enchères mondiales.
+
+<b>35 M£</b> · J.M.W. Turner, <i>Rome, from Mount Aventine</i>
+Sotheby&#x27;s Londres
+Vendue le 9 décembre, cette toile historique bat son propre record aux enchères pour le maître britannique précurseur de l&#x27;impressionnisme.
+
+<b>2,7 M€</b> · Katsushika Hokusai, <i>Sous la vague au large de Kanagawa</i>
+Hôtel Drouot
+Ce tirage originel de la célèbre Grande Vague devient l&#x27;estampe japonaise la plus chère jamais vendue aux enchères.
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Woman and Child at the Well</b> (1882)
-Camille Pissarro (French, 1830–1903)
+<b>Woman at Her Toilette</b> (1875–80)
+Berthe Morisot (French, 1841–1895)
 
-Femme et enfant au puits, peint par Camille Pissarro en 1882, représente une jeune paysanne et un petit garçon prenant une pause près d un point d eau. Il faut y observer l ambiguité narrative qui se dégage de leurs poses, reflet du tournant artistique pris par le peintre dans les années 1880, lorsqu il délaissa les paysages pour se concentrer sur les figures humaines. Pour composer cette scène exposée lors de la septième exposition impressionniste, l artiste a fait poser son propre fils, Ludovic-Rodolphe, alors âgé de quatre ans.
+In Woman at Her Toilette , Berthe Morisot provided a glimpse into the private life of a Parisienne—one of the fashionable, urban women who epitomized modernity in late nineteenth-century France. The ﬁgure is shown at her vanity table after a ball, still wearing her earrings and a velvet ribbon around her neck as she reaches up to take down her chignon hairstyle. In the background, Morisot’s soft, feathery…
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/81552">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/11723">voir en grand</a>
 ────────────────────────────────────────
