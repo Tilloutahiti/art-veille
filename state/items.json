@@ -48,7 +48,7 @@
    "published": "2026-12-07T17:00:00+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Point de Vue",
    "summary": "",
    "tags": [
@@ -388,6 +388,20 @@
    ],
    "title": "Pour les 40 ans d’Orsay, agnès b. signe une collection inspirée de deux emblèmes du musée"
   },
+  "02af78b171ebaac4": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU29yT05XbExZYTdsR1lMN2hQeWt5UE1sekZvSDdramVNc3lHRUFaYjRWaEl2Y01BbjcyQnI0VGN4aHpVQ3pOVmppeDVPb0t2WEF0SzRGTXNXZmd5UlBlbF9yczhVNUVRdS1xWHJTM0QxUUh4VHpjelhvVTQwV2N6UDN4R19pT2h3dzdrN195ODFHYmVXbzQxSk85NHIwakwyM1lKcHhmQ0NKUkczaUVpX3lLdlliNldDLW5pZ0FITWtrVlZHYUlIQ3hUa2ZLaGVBSHhpRnBrd2Y3S0ZRWXhnaS1Oa2tSOGF0NG1JNQ?oc=5",
+   "published": "2026-12-13T12:21:09+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "franceinfo",
+   "summary": "",
+   "tags": [],
+   "title": "\"Un moment unique\" : le musée d'Orsay a fêté ses 40 ans avec une soirée signée Thomas Jolly"
+  },
   "02be7e949455dec1": {
    "first_seen": "2026-12-04T15:07:41.189176+00:00",
    "hint": "paris",
@@ -659,7 +673,7 @@
    "published": "2026-12-07T23:31:00+00:00",
    "rubrique": "londres",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "Bakchormeeboy",
    "summary": "",
    "tags": [],
@@ -2292,7 +2306,7 @@
    "published": "2026-12-08T10:00:49+00:00",
    "rubrique": "londres",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "ianVisits",
    "summary": "",
    "tags": [],
@@ -2503,20 +2517,6 @@
    ],
    "title": "Painting by van Gogh sells for record $190.4 million at Sotheby’s auction"
   },
-  "0ef47f5e56be91da": {
-   "first_seen": "2026-12-07T19:57:39.464800+00:00",
-   "hint": null,
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uaGNOZ29sZWR1OHBXdW9Fc2hMNXVvMFExbThIMmJEX1VFSDBEOGFucmY1aUVjQ2x3WHhEQ1hSaVdRWTRKZDlXeExrdjh2VkZGNldOejVWY3RLbTN4NERraHBTbnViWFI2ZWF1T0Jn?oc=5",
-   "published": "2026-12-06T14:12:18+00:00",
-   "rubrique": "paris",
-   "score": 4,
-   "sent": false,
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "summary": "",
-   "tags": [],
-   "title": "Paris se prépare à une saison artistique exceptionnelle : les expositions et lieux incontournables à découvrir en 2026-2027"
-  },
   "0ef6a12a2eb6fcae": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
    "hint": "londres",
@@ -2649,7 +2649,7 @@
    "published": "2026-12-11T12:28:38+00:00",
    "rubrique": "paris",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "expo.paris",
    "summary": "",
    "tags": [],
@@ -2708,6 +2708,20 @@
    "summary": "Nicolas Pariser met en scène un ancien journaliste, joué par Melvil Poupaud, bousculé dans ses convictions par des femmes de différentes générations.",
    "tags": [],
    "title": "« Un peu avant minuit » : le travail d’introspection d’un mâle blanc hétéro de 50 ans"
+  },
+  "105877b4954790da": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/01/16/304/0/2412/1206/644/322/60/0/537265a_upload-1-2vb2uscbtf9f-gettyimages-903060996.jpg",
+   "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+   "published": "2026-12-13T14:04:16+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. Il s’est éteint le samedi 12 décembre à l’âge de 87 ans.",
+   "tags": [],
+   "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort"
   },
   "108831667ff5c4f3": {
    "first_seen": "2026-11-24T17:58:34.709090+00:00",
@@ -3355,6 +3369,20 @@
    "tags": [],
    "title": "Talking Art and Data With Mona Chalabi"
   },
+  "14ba4f8c81fedd0b": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0U4clNqRDZfMU4zNnpsYk45bEZmQllaNkNDZzk4WEJ0b2JXXzNnV3FtT21oOGpJU3BtejlkeldsUEVVRjRSNWw2NXRTZHZLM2ttdGtiZHI0QkdQMFZ4NXlYUmxRemxPNXZpaHVUQ0NQcGlFUURLWmswTUQwVi0yUHFrcWZXcEZXXzMzUURaQW96bmZ2M1Y1aFh5UG5IeDA5MnJoNk12THdMQ0pKV0FGbUZ0QWdVQlJqR1RzTDhfemIzeFRvQ3c?oc=5",
+   "published": "2026-12-13T04:01:07+00:00",
+   "rubrique": "ailleurs",
+   "score": 1,
+   "sent": false,
+   "source": "Bota Sot",
+   "summary": "",
+   "tags": [],
+   "title": "After Venice, Doruntina Kastrati brings unseen work stories to Pristina"
+  },
   "14de0daa6b81ecb4": {
    "first_seen": "2026-11-27T16:51:00.047869+00:00",
    "hint": null,
@@ -3528,7 +3556,7 @@
    "published": "2026-12-09T16:42:24+00:00",
    "rubrique": "marche",
    "score": 2,
-   "sent": false,
+   "sent": true,
    "source": "Artnet News",
    "summary": "The rare single-lot sale at Sotheby's followed the little black dress's 3-month world tour. \n The post  Princess Diana’s ‘Revenge Dress’ Slays at $7.2M  appeared first on  Artnet News .",
    "tags": [],
@@ -3770,6 +3798,20 @@
     "Monet"
    ],
    "title": "Un spectacle inédit à Nevers : le centenaire de Monet célébré dans un voyage musical et théâtral"
+  },
+  "172e1bdb48cd4e6b": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://media.beauxarts.com/uploads/2026/12/unedali-persistence-memoire-bridgeman.4637527-1300x975.jpg",
+   "link": "https://www.beauxarts.com/vu/quand-dali-peint-le-temps-qui-nous-echappe/",
+   "published": "2026-12-13T06:00:38+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Beaux Arts Magazine",
+   "summary": "En 1931, à la fin d’un repas, un camembert coulant inspire à Salvador Dalí un …",
+   "tags": [],
+   "title": "Quand Dalí peint le temps qui nous échappe"
   },
   "17308609f668f801": {
    "first_seen": "2026-12-10T23:11:51.773323+00:00",
@@ -4047,20 +4089,6 @@
    "tags": [],
    "title": "Comment | If you think you know what AI art looks like, look again"
   },
-  "19263581587f98ee": {
-   "first_seen": "2026-12-07T19:57:39.464800+00:00",
-   "hint": "paris",
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkVLWFo4eGxaN3luREVOUEpSdl81SE9teHNXSC1LZzI2c2hCRDV2WmtsVHBDZENuQ3RsRlNkTVBYTEJTMmtIcjBIM0ZmMlc3V2tsUUFRRktHRHNqNFhSOXZLZVFOeTdzTGVIb3FNY1NaUnhGSFkzWk4zLXlyUlR3Q0lWWnpyQQ?oc=5",
-   "published": "2026-12-06T19:44:08+00:00",
-   "rubrique": "paris",
-   "score": 4,
-   "sent": false,
-   "source": "horticulture-abadie-pyrenees.com",
-   "summary": "",
-   "tags": [],
-   "title": "RER C : un incendie près du musée d’Orsay bloque la ligne"
-  },
   "1972964383697c4a": {
    "first_seen": "2026-11-19T15:54:45.036092+00:00",
    "hint": null,
@@ -4310,6 +4338,20 @@
    "tags": [],
    "title": "Cartes illimitées, accès en zone rurale… une loi de soutien à la filière cinématographique française adoptée par le Parlement"
   },
+  "1b0602e206a49682": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "marche",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2p2VndEdzVkS1VPYjRkX0dGN0JmN1E1WjBnenFBUlZTTEpHNVp4a3phdXBWUFZyNlFkdDluLVoyUE5TVUpJT0NVZXU3MmRDMEtTQTNva19rQ1pTbVdDMkVuN05BTTFsSFZvSHpxNno5U0lGOGR0UXQyeV9vLXhfbzl2MnU4S09mbGF6YU1kZ1VtM18wa1JmaFFVMm5xTnR2MVZN?oc=5",
+   "published": "2026-12-13T06:04:41+00:00",
+   "rubrique": "marche",
+   "score": 4,
+   "sent": false,
+   "source": "stupidDOPE",
+   "summary": "",
+   "tags": [],
+   "title": "Mouton Rothschild Paintings for the Labels Centenary Sale at Sotheby's London, February 2027"
+  },
   "1b12d45223d81ba7": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
    "hint": "paris",
@@ -4323,21 +4365,21 @@
    "tags": [],
    "title": "40ème anniversaire du musée d’Orsay la BD invitée"
   },
-  "1b1f52640da04e33": {
-   "first_seen": "2026-12-07T19:57:39.464800+00:00",
-   "hint": "paris",
+  "1b183db80a055a57": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
    "image": null,
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mRXd5dmNNMW5OdzlUUWVrMTVoV2VhWVRqai1lS2hENEcwWHQ1OXBDbVM0ZnVFeUJGaWgycWRWeTYwcHdQbEpHNEs0TU9HdUZfODlyM0tlMWVMa3ZNdFhSZ3hyUTdDQ0ZkSWhmbkNn?oc=5",
-   "published": "2026-12-07T14:22:58+00:00",
-   "rubrique": "paris",
-   "score": 15,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUDNjWG80NWhwVWZtQkdoOHRFeF9uT2VvM0NNZlZhdXRsSVRxWjNBNUJ4Z0V5LXNQanU4enFYZmpUa2lxMy1tajVyMkp2cWdHc0J4TDBsRjZYSHlXN1VEc0RxTHNoWFk5akFsQk1oWUR1d2Y5QVNLajlJVWFRLWltVDZhb21reDhScnhfdnJtZ2ZLYUFF?oc=5",
+   "published": "2026-12-13T09:00:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 8,
    "sent": false,
-   "source": "https://horticulture-abadie-pyrenees.com/",
+   "source": "BBJ - Budapest Business Journal",
    "summary": "",
    "tags": [
-    "Monet"
+    "Gauguin"
    ],
-   "title": "Nuit des Musées 2026 : le musée Marmottan Monet ouvre ses portes gratuitement pour une nocturne exceptionnelle"
+   "title": "Heart-warming Gauguin Show at the Museum of Fine Arts"
   },
   "1b3515974e2333e2": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
@@ -4480,6 +4522,20 @@
    "summary": "",
    "tags": [],
    "title": "Quelles expositions voir en novembre 2027 à Paris ? Suivez le guide !"
+  },
+  "1bc3dacd6e8965c7": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HTzlJbVpiNnVqUGxMVHIwOHBKbkFPd0dLWGRHMVpJQWlULVMxMEtONzdGd3dDbW03U0NDZGprSDlGaEEwN2ZYbHhWcVBZRGFCVXFZdlRrdXZ5emZERXAtXy00bU1WOFE3SFJCS3k1YXZ1ai0wUHFJbVdGVlM?oc=5",
+   "published": "2026-12-08T19:41:37+00:00",
+   "rubrique": "ailleurs",
+   "score": 3,
+   "sent": false,
+   "source": "The Virginian-Pilot",
+   "summary": "",
+   "tags": [],
+   "title": "French masterpiece paintings go on display at CNU, admission free"
   },
   "1bd1c9098f6a3d92": {
    "first_seen": "2026-11-19T15:54:45.036092+00:00",
@@ -4639,7 +4695,7 @@
    "published": "2026-12-08T11:36:01+00:00",
    "rubrique": "marche",
    "score": 9,
-   "sent": false,
+   "sent": true,
    "source": "Magzter",
    "summary": "",
    "tags": [
@@ -4715,6 +4771,22 @@
    "summary": "The Miami-based artist’s installation at Locust Projects originally addressed the Mediterranean migrant crisis, but in South Florida it resonates with different patterns of movement and displacement",
    "tags": [],
    "title": "‘The sea has always scared me’ : Edison Peñafiel's installation at Locust Projects immerses visitors in a perilous migratory journey"
+  },
+  "1d966aaad19c8220": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzTExaVk1JMEFQcG0wN1Y1Wjc2WGF2a2JvSHlBWnJoX2NlekFFaVRuUG9obkJ6S1hqbDdDU01sMUJybzE0bE1iSXdjOVhQenpqV2dzUXRHM2h5MHFBbGVvZGduUU9CVVJwRG9rb0hVa3Yzdnc?oc=5",
+   "published": "2026-12-10T20:16:48+00:00",
+   "rubrique": "londres",
+   "score": 4,
+   "sent": false,
+   "source": "Wallpaper*",
+   "summary": "",
+   "tags": [
+    "Turner"
+   ],
+   "title": "Meet the winner of the 2026 Turner Prize"
   },
   "1d97b6ccf07c6ba8": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
@@ -4798,6 +4870,20 @@
    "summary": "",
    "tags": [],
    "title": "Expositions à Paris : un maître des ténèbres et une étoile de l’impressionnisme"
+  },
+  "1e08917494d187fa": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONU9VbFRwdFBDWThJQTNReVFRZl9tZDFDdlc3SUVvakF4YlFaVFBOVmJvSGZyX1J5UVBhZ3BMODFnMGF0N3lDRUlCbHY4X3NFQjlUMWkxYUxzeGpEdW5ITVc2S1BaVkJKdUdTOUVWLVNVNU5IQ2Q4V3NGRzZGdE9HYXpUZ0hPUUsxOXRhWUllN0RQbHZSRlZZQ2xTM3pIekRzTG5Mem1ERjVyeFVyZGdvR3Zhb2tyNkhqY1E?oc=5",
+   "published": "2026-12-13T06:24:33+00:00",
+   "rubrique": "paris",
+   "score": 3,
+   "sent": false,
+   "source": "RFI",
+   "summary": "",
+   "tags": [],
+   "title": "From train station to art 'utopia': celebrating 40 years of the Musée d'Orsay"
   },
   "1e27f1a2db009c37": {
    "first_seen": "2026-11-24T17:58:34.709090+00:00",
@@ -4930,7 +5016,7 @@
    "published": "2026-12-09T17:58:16+00:00",
    "rubrique": "marche",
    "score": 2,
-   "sent": false,
+   "sent": true,
    "source": "ARTnews",
    "summary": "The previous high for a Diana-worn garment was $1.1 million.",
    "tags": [],
@@ -4949,6 +5035,20 @@
    "summary": "",
    "tags": [],
    "title": "Oli donne du flow au Grand Palais"
+  },
+  "1fa620d10136efdd": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVEtGU28xRV9JUjFMaWEyM2k2a3F6eDJPM1NmMkNwTUtCbkFoU2ttM0hRYXpleHJJbGJvUzBaT1NNbmRCU3RrVVpBVEM0bEVJYUhwMkVESmp0eFVnOFA4UV9HRG5hQVlMQnExV0VwMHpJa1VhUGE4Ni1aX2VXcTYxYkJ0TEViNnRRbERnQjY0ZjJWdVp5S1JCX285TzJBR2c?oc=5",
+   "published": "2026-12-12T08:00:00+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Le Parisien",
+   "summary": "",
+   "tags": [],
+   "title": "[Fermé] 14 juillet - Visite gratuite du Musée du Louvre"
   },
   "1fbd1f9fa57b82db": {
    "first_seen": "2026-12-03T07:54:21.474154+00:00",
@@ -5014,7 +5114,7 @@
    "published": "2026-12-07T16:08:00+00:00",
    "rubrique": "londres",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "CNA",
    "summary": "",
    "tags": [],
@@ -5098,7 +5198,7 @@
    "published": "2026-12-12T11:35:00+00:00",
    "rubrique": "londres",
    "score": 10,
-   "sent": false,
+   "sent": true,
    "source": "Foro3D",
    "summary": "",
    "tags": [
@@ -6121,6 +6221,20 @@
    ],
    "title": "Simeon Barclay wins 2026 Turner Prize"
   },
+  "27c51468c4539938": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/13/402/0/3847/1923/644/322/60/0/5bb44ed_ftp-1-tmwcholjshl2-afp-e2cu4l8.jpg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html",
+   "published": "2026-12-13T03:42:44+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première fois, une candidate mariée et mère de famille de 38 ans a participé au concours.",
+   "tags": [],
+   "title": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans"
+  },
   "27e9cc6ed748123b": {
    "first_seen": "2026-11-27T16:51:00.047869+00:00",
    "hint": "londres",
@@ -6406,7 +6520,7 @@
    "published": "2026-12-08T10:00:00+00:00",
    "rubrique": "londres",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "Alvinology",
    "summary": "",
    "tags": [],
@@ -6573,6 +6687,20 @@
    "summary": "Here's what we're reading this morning.",
    "tags": [],
    "title": "Federal Commission to Urge Creation of Smithsonian Asian Pacific American Museum, Actor and Art Collector Michael Caine Has Died, $15.8 M. Soup Bowl Breaks Auction Record, and More: Morning Links for December 2, 2026"
+  },
+  "2a68598a55643002": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDU2cUlMdXFNNWQxTFFtVGNqZXJXVzBVSTQteGU4V2FjLXp4YjBmdzJHQVFhZ0FZeko0TU9wLTFaZDJ0eXZjY3V4Q25DYi1aNmo3eWRQdmJ2RDRCa2NuOEZZMm1UN0MtMTNYXzVZMkhuWFk5NHo1c0llLXU4d2otRDd1aE45cjJEZHFIaWpzREcwVE9MR0p3?oc=5",
+   "published": "2026-12-13T07:30:36+00:00",
+   "rubrique": "londres",
+   "score": 4,
+   "sent": false,
+   "source": "Monaco Life",
+   "summary": "",
+   "tags": [],
+   "title": "Christmas in London? Discover the French Riviera at the Royal Academy"
   },
   "2a740f8154ff3559": {
    "first_seen": "2026-12-02T03:09:11.484486+00:00",
@@ -6911,7 +7039,7 @@
    "published": "2026-12-10T19:12:36+00:00",
    "rubrique": "marche",
    "score": 2,
-   "sent": false,
+   "sent": true,
    "source": "ARTnews",
    "summary": "The little black dress set a record on Wednesday for any item worn by the princess, and for any fashion garment at auction.",
    "tags": [],
@@ -7277,7 +7405,7 @@
    "published": "2026-12-10T10:55:08+00:00",
    "rubrique": "londres",
    "score": 14,
-   "sent": false,
+   "sent": true,
    "source": "Artlyst",
    "summary": "",
    "tags": [
@@ -7375,7 +7503,7 @@
    "published": "2026-12-10T17:30:30+00:00",
    "rubrique": "paris",
    "score": 6,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "Un « Lalique belge », une bacchanale d'enfants, une foule en grève : l'exposition « Bruxelles 1900 » du Petit Palais regorge de trésors dont la modernité se révèle dans chaque détail. \n Cet article  « Bruxelles 1900 » à Paris : 5 pépites méconnues de l’exposition du Petit Palais qui méritent à elles seules la visite  est apparu en premier sur  Connaissance des Arts .",
    "tags": [],
@@ -7786,7 +7914,7 @@
    "published": "2026-12-09T18:07:00+00:00",
    "rubrique": "ailleurs",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Gazeta Express",
    "summary": "",
    "tags": [
@@ -8038,7 +8166,7 @@
    "published": "2026-12-07T19:45:00+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "Wisevoter",
    "summary": "",
    "tags": [],
@@ -8425,6 +8553,20 @@
    ],
    "title": "A Van Gogh could break auction records. An art recovery lawyer sees a darker history"
   },
+  "35839eb29df6daf5": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFpUeXVmWDMzaENRcVRSMFNBSFJ1SDZENDhic3FkaWdJenp3YUlBaVhJVUtKUjFwQkE0NzB4aEw2cnhMU09DZlI5S21ZZHZtZGctSmR4SDNRR0I2TXhGS0RNRFdsdTZpWFBvOWlHenc0SFlQZ3ZPa2JPbUM3QTZ1TmZqRnEwMExDeG96VGVOejBmZHlOU19yRlBDNA?oc=5",
+   "published": "2026-12-13T18:20:21+00:00",
+   "rubrique": "paris",
+   "score": 1,
+   "sent": false,
+   "source": "FTN news",
+   "summary": "",
+   "tags": [],
+   "title": "Late RER B Trains at Paris Charles de Gaulle Airport to Stop December 14–18"
+  },
   "35adf4b42680d7f5": {
    "first_seen": "2026-11-27T16:51:00.047869+00:00",
    "hint": "paris",
@@ -8550,6 +8692,22 @@
    "summary": "",
    "tags": [],
    "title": "“The Muralists” exhibition: street art from the world’s great capitals comes to a gallery in Paris’s 7th arrondissement"
+  },
+  "3687c2cd9150582c": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaS1YUU9ITVNqV2xHYk1oa185eHZxbEgxODI2eTY2eE5OaG0yWDNaVUJZTUY3RmV4UFQwQ3h5RTRnejNkYTNwOXhWUHdxTjdTb0FGVkEtMDFURjBxQjZUZlBnQVozelBkN0VLNUpfVDNaMXJQUjhKMmtYWE9WSno5RjQtblZsRVBEYjE3OS10SXdWdnRMS21IVFNwRmM?oc=5",
+   "published": "2026-12-09T04:44:57+00:00",
+   "rubrique": "ailleurs",
+   "score": 11,
+   "sent": false,
+   "source": "Daily Sabah",
+   "summary": "",
+   "tags": [
+    "Monet"
+   ],
+   "title": "Monet’s late masterpieces trace journey through grief, change"
   },
   "369adc7b98de07c1": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
@@ -8692,6 +8850,20 @@
    "summary": "",
    "tags": [],
    "title": "Bemistudi0 Joins National Gallery of Art for “Symphony of Different Strokes’ Exhibition”"
+  },
+  "37164b2465e800bb": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWlHdHU3bzFVME5HNC1ZNks0QWVlazNWQjRnTVlvWE5lR1FneGFyR2tzX1Z0OUtEUnpTX2ozWjdHb056cFljQ1JWdVBwWUpzb2c2Ti0tZVMxLTRLNmEyNkN2RTZXakNPcURGTmtmcjVoaF9UTTB5ekQ3Q3Z4NnI3QWJZV3J1NE8xUVIyY2drT3FkU1NDWUJYX29R?oc=5",
+   "published": "2026-12-10T13:15:32+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Batirama",
+   "summary": "",
+   "tags": [],
+   "title": "Musée Fondation Louis Vuitton (2) : secrets d’un projet hors norme"
   },
   "3721b8a4fc72f78b": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
@@ -9041,7 +9213,7 @@
    "published": "2026-12-08T04:01:20+00:00",
    "rubrique": "paris",
    "score": 2,
-   "sent": false,
+   "sent": true,
    "source": "Sortir à Paris",
    "summary": "",
    "tags": [],
@@ -9386,7 +9558,7 @@
    "published": "2026-12-11T14:35:53+00:00",
    "rubrique": "marche",
    "score": 6,
-   "sent": false,
+   "sent": true,
    "source": "stupidDOPE",
    "summary": "",
    "tags": [
@@ -9565,7 +9737,7 @@
    "published": "2026-12-12T08:00:00+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Vogue France",
    "summary": "",
    "tags": [
@@ -9709,7 +9881,7 @@
    "published": "2026-12-10T08:00:00+00:00",
    "rubrique": "paris",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Sortir à Paris",
    "summary": "",
    "tags": [],
@@ -10328,6 +10500,20 @@
    "tags": [],
    "title": "Le musée d’Orsay dévoile 6 nouveaux joyaux « exceptionnels » des arts décoratifs du XIXe siècle"
   },
+  "41d15eb61fb0dca7": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXVVTGRUOXhDUll6bDIwdTRFaFQyNnZ2LTN5elFudFJPdWZLb0J1aFd6TnhOc0twRmdELXFfalhteVVXbzhkRzhaaHB3cEtrMEFjR2hwaVRJSWdtdng0ZVhaVjBwZTc5bDQ1ZDFrTGdMWU1Hc0pibFprTlJNWUdzTVhLWnRSMlNkZWEzQQ?oc=5",
+   "published": "2026-12-13T20:37:46+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "조선일보",
+   "summary": "",
+   "tags": [],
+   "title": "What Only Humans Can Do in the AI Era"
+  },
   "41d3ccbce1dbf051": {
    "first_seen": "2026-12-07T19:57:39.464800+00:00",
    "hint": "londres",
@@ -10697,7 +10883,7 @@
    "published": "2026-12-11T19:00:49+00:00",
    "rubrique": "marche",
    "score": 5,
-   "sent": false,
+   "sent": true,
    "source": "Artnet News",
    "summary": "Plus, Christie's posts a record $8.5 billion haul for 2026 and Felix Art Fair offers booth space to independent artists. \n The post  $4.6M Picasso Tops Sotheby’s First Abu Dhabi Art Auction  appeared first on  Artnet News .",
    "tags": [
@@ -11059,7 +11245,7 @@
    "published": "2026-12-10T06:00:15+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "Inaugurés à Notre-Dame de Paris, les six vitraux de Claire Tabouret donnent à la Pentecôte un visage contemporain et prolongent une œuvre peinte qui, des maisons inondées aux autoportraits, place la figure humaine au cœur de tout. \n Cet article  Des Nymphéas de Monet à Notre-Dame de Paris, Claire Tabouret, une peintre en pleine lumière  est apparu en premier sur  Connaissance des Arts .",
    "tags": [
@@ -11747,7 +11933,7 @@
    "published": "2026-12-12T02:27:00+00:00",
    "rubrique": "marche",
    "score": 6,
-   "sent": false,
+   "sent": true,
    "source": "Wisevoter",
    "summary": "",
    "tags": [
@@ -11933,6 +12119,20 @@
    "summary": "",
    "tags": [],
    "title": "Exposition Drogues au musée de l'Homme : nos photos de la visite"
+  },
+  "4a8b6f233cc296f7": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "marche",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53RWVYU0tpZzAxc3hESDdJN2JiYV9EODhHd0wzX2JwaWtUeC1Cb2NQWk9iSDF1ck5pYXg2NGpMdWkyTzhrWlVsR3diaXlkTWs4X0hR?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "rubrique": "marche",
+   "score": 3,
+   "sent": false,
+   "source": "Britannica",
+   "summary": "",
+   "tags": [],
+   "title": "Sotheby’s | History, Art Sales, & Facts"
   },
   "4a93d6b0b5df4427": {
    "first_seen": "2026-12-06T17:45:33.010767+00:00",
@@ -12736,7 +12936,7 @@
    "published": "2026-12-07T06:56:14+00:00",
    "rubrique": "paris",
    "score": 9,
-   "sent": false,
+   "sent": true,
    "source": "Gulf Today",
    "summary": "",
    "tags": [
@@ -13290,22 +13490,6 @@
    "tags": [],
    "title": "180 chefs-d'œuvre d'une collection privée débarquent au Grand Palais"
   },
-  "534e7249686615f5": {
-   "first_seen": "2026-12-07T19:57:39.464800+00:00",
-   "hint": "paris",
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wYVh5SEVCb2xNV2taTVJ5cDN3OFYyV1lpLVFOd0VvMV8yN3hadW1zdHYyQzlORjRyMTUtSWUteTh6bk5NMDZicm55UHlTYmg1TTN4cUtqZFRLYkdkSnlzQ1hSNTBqR21hYWVFTGN0SQ?oc=5",
-   "published": "2026-12-06T20:23:24+00:00",
-   "rubrique": "paris",
-   "score": 13,
-   "sent": false,
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "summary": "",
-   "tags": [
-    "Monet"
-   ],
-   "title": "Giovanni Segantini enfin à l’honneur au Musée Marmottan Monet : une plongée dans les montagnes symbolistes"
-  },
   "5369ca6535fd1cba": {
    "first_seen": "2026-11-19T15:54:45.036092+00:00",
    "hint": null,
@@ -13374,7 +13558,7 @@
    "published": "2026-12-09T06:00:37+00:00",
    "rubrique": "paris",
    "score": 6,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "Fermé pour travaux, le Centre Pompidou s'invite au département des Objets d'art du Louvre. Une exposition événement qui croise les collections anciennes et modernes, du ready-made de Duchamp au Pop Art, de Giacometti à Niki de Saint Phalle. \n Cet article  Warhol, Giacometti, Niki de Saint Phalle… : 150 œuvres du Centre Pompidou face aux trésors du Louvre dans une exposition inédite en février 2027  est apparu en premier sur  Connaissance des Arts .",
    "tags": [],
@@ -13621,7 +13805,7 @@
    "published": "2026-12-07T17:49:06+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "Hypebeast",
    "summary": "",
    "tags": [],
@@ -13705,7 +13889,7 @@
    "published": "2026-12-09T16:58:50+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "ProtoThema English",
    "summary": "",
    "tags": [],
@@ -13986,6 +14170,20 @@
    "summary": "A écouter aussi : la pop aristocratique et baroque d’Olivier Rocabois ; la réédition de l’album « Reveal » de R.E.M. pour ses 25 ans ; les neuf titres du beatmaker Passa Beatz, emblématiques de la vitalité de la scène hip-hop dakaroise.",
    "tags": [],
    "title": "Cinq albums à découvrir cette semaine, de l’œuvre pour clarinette de Carl Maria von Weber au rap alternatif de Dalí"
+  },
+  "57ce31e011f03b28": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd3RWU0dpYXR3UExiNWlXSnJqeUR2Z1FrYU5VTHpBRUZ2T1NCWWJmSXp6QTV2QmN5TGNIaktpNk51ZjN3UGk0azBFU3VHSE5oRmxXS041cDZyTVhodF8wQlJlaXY0cVdSeC1raS1BM2Jtc3JqWTVjVy1RemdDbTltRFdmZE5qZzIwRm94eFphWWl5WlUyTFlQaEdYQy1iMW9ZZk41aUItY3hhMDhpWXZpX3J0RHVHcTdITjFKZHlFc2FoRlllOHB4Wmdva0NJWXZXcG1iQXZKeUlEZ05vNDBtWTN4cGQ?oc=5",
+   "published": "2026-12-13T06:00:06+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Connaissance des Arts",
+   "summary": "",
+   "tags": [],
+   "title": "50 ans après sa mort, André Malraux inspire un « musée imaginaire » grandeur nature au Havre"
   },
   "57dd1ac00fc5a185": {
    "first_seen": "2026-12-12T22:30:37.582620+00:00",
@@ -14269,6 +14467,20 @@
    "tags": [],
    "title": "Du cinéma au théâtre, « La Loi du marché » conserve son acuité"
   },
+  "5a0df03eb457fe44": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/10/363/0/3508/1754/644/322/60/0/7585e98_upload-1-uco8psmuxgji-elysc389e-matignon2c-pour-le-meilleur-et-pour-le-pire.jpg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/elysee-matignon-pour-le-meilleur-et-pour-le-pire-sur-france-5-le-couple-executif-a-l-epreuve-sous-le-double-quinquennat-d-emmanuel-macron_6821397_3246.html",
+   "published": "2026-12-13T16:30:10+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Crises, vexations, réussites ou satisfactions… D’anciens premiers ministres témoignent de la particularité de leur fonction sous la Ve République.",
+   "tags": [],
+   "title": "« Elysée-Matignon, pour le meilleur et pour le pire », sur France 5 : le couple exécutif à l’épreuve sous le double quinquennat d’Emmanuel Macron"
+  },
   "5a3ae8b78f4c1322": {
    "first_seen": "2026-12-02T03:09:11.484486+00:00",
    "hint": null,
@@ -14341,6 +14553,20 @@
    "summary": "",
    "tags": [],
    "title": "NÎMES On aime trop l’art romain… du Louvre !"
+  },
+  "5abc4e06ccbc6d15": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4zY3AzcEF1ZndFVXVKa2g4MHdMWmxGSy1kckZUZUVzalQ0cXdFcW5nVmdRRndnbTI0cGwwbXpJb0JVcGtZ0gFKQVVfeXFMTmN2U2pQSnhUWjFSSjhHdW9RUXYtMzRiakF5QW5ld25WeGVUSnV2NlJOMkNmM2xKQlk2cFRkQ01wSHk0M0wxdlptUmc?oc=5",
+   "published": "2026-12-09T22:15:46+00:00",
+   "rubrique": "londres",
+   "score": 2,
+   "sent": false,
+   "source": "СПЖ",
+   "summary": "",
+   "tags": [],
+   "title": "Kyiv-Pechersk Lavra relics go on display in London"
   },
   "5b1c239e8f7a409b": {
    "first_seen": "2026-11-17T22:10:37.769936+00:00",
@@ -14442,7 +14668,7 @@
    "published": "2026-12-08T13:52:39+00:00",
    "rubrique": "marche",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Digg",
    "summary": "",
    "tags": [
@@ -14519,6 +14745,20 @@
    "summary": "",
    "tags": [],
    "title": "Les expositions à portée de Navigo, à découvrir absolument à travers l'Île-de-France"
+  },
+  "5c7d91191d9caa8e": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/11/133/0/1600/800/644/322/60/0/2ba6966_upload-1-e2ab1i062c3s-48580-img-0503-2-c-chesneau-marc-1600px.JPG",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/en-eure-et-loir-la-sacem-entrouvre-les-portes-de-sa-caverne-qui-regorge-de-partitions-de-documents-rares-et-d-histoires-cocasses_6821339_3246.html",
+   "published": "2026-12-13T04:15:09+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Un million de partitions et autant de CD sont conservés dans les archives de la Société des auteurs, compositeurs et éditeurs de musique, sans que les chercheurs ni le public ne puissent venir les consulter. Pour ses 175 ans, elle a exceptionnellement accordé quelques visites.",
+   "tags": [],
+   "title": "En Eure-et-Loir, la Sacem entrouvre les portes de sa caverne qui regorge de partitions, de documents rares et d’histoires cocasses"
   },
   "5c84f565e5fe028f": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
@@ -15195,6 +15435,20 @@
    "tags": [],
    "title": "Alicia Penalba en 2 minutes"
   },
+  "61ebfcc9baf1b0d8": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZEhPYzBFczJjWHp1T29ER1cyWEhhbE1nejJXLV9zMFNZbzNxZ1l5LV9jd0MxZWRBNWd4MjJUY1pTQXlLdmsyMm1HR3BUbE1taHlnaGpJMkVNNktoQW4xR3dUd1ZORGYxTTN3aWdFdXNLM0sxUHlBRDI4Q3hDUDRGeVJKanQ1Y0NvNFhnQzVaWVdqQXk0Q3M4bm9MRzY5YVZES2MxUjVlaktmN3JTajZrMDlDdw?oc=5",
+   "published": "2026-12-12T06:00:53+00:00",
+   "rubrique": "londres",
+   "score": 4,
+   "sent": false,
+   "source": "Fashion United",
+   "summary": "",
+   "tags": [],
+   "title": "New year, new exhibitions: Upcoming fashion exhibitions in 2027"
+  },
   "61fb6fb333bf5651": {
    "first_seen": "2026-12-06T17:45:33.010767+00:00",
    "hint": null,
@@ -15693,7 +15947,7 @@
    "published": "2026-12-10T01:19:00+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "JournalArta",
    "summary": "",
    "tags": [],
@@ -15787,6 +16041,22 @@
    "tags": [],
    "title": "Pantone’s Splashy New Color of the Year Trades Controversy for Whimsy"
   },
+  "65cc6d8509186440": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcjg0RU5Ta2pQMS1yTlY4aW9VSmt5ZURpTlF2SkJpWkZVZkJjaWNpR1MxMHZOajF4WmVxYktaVnlpeHB0ZUFPdFN3MGRjalBiNFBQLXJGalZWZWJYZDFaQXlfRmV1NkRmd0hoMnh0TDItcEg0eVBCU2F5bmdHV1J3ai1Sbk0xa0NOcWtuWFFBcnBDM21WVVpkWmtncHkzOENMcWpHSXdoRGVBOTByNmxjUzJ0bGNMUC1jblVQLTRUWFpIdVAycFpIVTZDZ2xTU0d5emVYVEVnMU52WEEyMTJ3?oc=5",
+   "published": "2026-12-11T06:38:09+00:00",
+   "rubrique": "paris",
+   "score": 13,
+   "sent": true,
+   "source": "Les Echos",
+   "summary": "",
+   "tags": [
+    "Rodin"
+   ],
+   "title": "Chaussettes impressionnistes à Orsay, moulages de Rodin pour Uniqlo: quand la culture cultive sa fibre entrepreneuriale..."
+  },
   "662bc9633af9bd67": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
    "hint": null,
@@ -15875,7 +16145,7 @@
    "published": "2026-12-12T00:00:00+00:00",
    "rubrique": "paris",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Presse Agence",
    "summary": "",
    "tags": [],
@@ -16257,6 +16527,34 @@
    "tags": [],
    "title": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business"
   },
+  "6856582d8ceca8d1": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRlJKdFBKTGNWY0M0LUxtVDlwMG8tbFk3Wks4ZlNkZlJHMUtOMTJNb1FXSlRMYXA2WjV1TDFVTkpNLWYtcklBRFhiNl84M2VzeW5Mb3RfNFlzMTN6Q3pWTGN4Vk11M2pZLXpGNUowNjMycE4yRGx4S2NqSllWUXhFWnREdnZXX1ZmWFdJN2lfWHloVWQ3X3ppQlRYY1hFQVFmVGRhV0JmOXJCc25GcUpzeXdqb3oxVmZIVUg5UkU4NW1BOXpRMmxuNEdRcw?oc=5",
+   "published": "2026-12-13T22:00:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "The Times",
+   "summary": "",
+   "tags": [],
+   "title": "Ace cafes and bars — with a nice theatre or gallery attached"
+  },
+  "685b43edd5a2b362": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JSmdmNnVrNHpvd0ZKSkdSZWV5SXhtLWxJalJYR1pDTGdBRWFjTnRzSnJQbFNTNldpQy0yS2ZtQ1U0ejhoLWNOa2dYdEtwVGU5Z1ZjdERyRnBnNzhhMVJiSmZDLS1wcWJjNURoUTJ1LVpPTHdTd2c?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "rubrique": "londres",
+   "score": 1,
+   "sent": false,
+   "source": "Harper's Bazaar Singapore",
+   "summary": "",
+   "tags": [],
+   "title": "All The Latest Lifestyle News In Singapore Worth Keeping Up With"
+  },
   "686aa6ac8ea04a98": {
    "first_seen": "2026-12-10T23:11:51.773323+00:00",
    "hint": "marche",
@@ -16265,7 +16563,7 @@
    "published": "2026-12-10T15:30:00+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "Buffalo News",
    "summary": "",
    "tags": [],
@@ -16309,7 +16607,7 @@
    "published": "2026-12-07T09:39:35+00:00",
    "rubrique": "paris",
    "score": 1,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "",
    "tags": [],
@@ -16725,7 +17023,7 @@
    "published": "2026-12-08T11:22:08+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Unidivers",
    "summary": "",
    "tags": [
@@ -16798,7 +17096,7 @@
    "published": "2026-12-10T20:26:57+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "Observer",
    "summary": "",
    "tags": [],
@@ -16883,7 +17181,7 @@
    "published": "2026-12-10T15:30:00+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "Lee News Central",
    "summary": "",
    "tags": [],
@@ -17315,6 +17613,22 @@
    "tags": [],
    "title": "Yu Nishimura, Valentine Gardiennet, Kelly Sinnapah Mary… Ces jeunes artistes que vous allez adorer découvrir"
   },
+  "6ef2705551b957b0": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbnM2WU5laFBvVGFIVXZDZEFmUlFyYlhQcXY2X1U2dkZzbE1VdVV0bDNJMkFqS1QzUkNJT1V5Rm41OEtyRjJycm5pelkzcklNLVNlbkJSSGxKbVF6dTJqUnoybUFEZ3d0QXQtNVNNRnRFcnp3ZXJUblRYR3hKaHFwdmlnYnZ4YkVjTFVVc0FqS0FDc2tDRkM4NW8zS1loazRxOS0yV3cydEF4UVhEb2h3UXRNRnk?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 8,
+   "sent": false,
+   "source": "Hyperallergic",
+   "summary": "",
+   "tags": [
+    "Cassatt"
+   ],
+   "title": "Early Prints by Mary Cassatt Offer a Glimpse into One of NYC's Overlooked Art Collections"
+  },
   "6efb5de0c4bd6012": {
    "first_seen": "2026-11-24T17:58:34.709090+00:00",
    "hint": null,
@@ -17486,6 +17800,20 @@
     "Van Gogh"
    ],
    "title": "Formerly Jewish-owned Van Gogh painting sets a new record"
+  },
+  "702991c8cb7d0371": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeW1XOGlnTDRTUzg3MEFFbzFERTlpUWNTUlhKdnB6UEpWTllMQVIxa3BCY2k3dmh1UmNtdk9lT3pMempxMmFmYnh6R3lJbC01cEx1Z2tONVlCR3pzZm5hbDRZdlU3ODNaaU5GSXBGNXJkT1ZId1NhSGcxNk1tYm5ickEwSGdhZWN2VkhrU09xZm5yd3hzRTY0RmhwbDlvc2VpT1JJeQ?oc=5",
+   "published": "2026-12-13T13:00:00+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Presse Agence",
+   "summary": "",
+   "tags": [],
+   "title": "Découvrez le MuM'Orsay, le musée itinérant en Auvergne-Rhône-Alpes"
   },
   "703a88bd6f540447": {
    "first_seen": "2026-11-28T15:42:11.658193+00:00",
@@ -18342,7 +18670,7 @@
    "published": "2026-12-10T20:25:09+00:00",
    "rubrique": "paris",
    "score": 9,
-   "sent": false,
+   "sent": true,
    "source": "The Daily Star",
    "summary": "",
    "tags": [
@@ -18673,7 +19001,7 @@
    "published": "2026-12-10T06:00:15+00:00",
    "rubrique": "paris",
    "score": 9,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "",
    "tags": [
@@ -19493,7 +19821,7 @@
    "published": "2026-12-12T10:08:40+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "AgoraVox le média citoyen",
    "summary": "",
    "tags": [
@@ -20592,6 +20920,20 @@
    "tags": [],
    "title": "« Paper Tiger » : le cinéaste James Gray livre le récit captivant d’une lente dislocation familiale"
   },
+  "83ebfe4e91c86992": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkxFSU9FLW92c1RyRUxNel9Za0h5R1dSM2VSbXhXVjdXXzFDTFVPVGFSaVhncEZyWUh2bTVxNTdRRGNoRUJHeXZKdVhTWHRhZTVLYXNyVlZ3TWllakF1YkFOZUNDcG8xaFhrY2FCUjFYSXRLcHlVYU9qdHNWYkhRT2c4a2JRX2xzb1ppNDd2NzlzZjFWajBSU2FVSUxtYmNWRHVnU0JnbG4zZXFmTTc3Ng?oc=5",
+   "published": "2026-12-13T13:29:44+00:00",
+   "rubrique": "londres",
+   "score": 1,
+   "sent": false,
+   "source": "DANAMIC",
+   "summary": "",
+   "tags": [],
+   "title": "Pop Art Meets Southeast Asia, and a Taped Banana Is Coming"
+  },
   "840022a201543476": {
    "first_seen": "2026-12-06T17:45:33.010767+00:00",
    "hint": null,
@@ -21220,6 +21562,20 @@
    "tags": [],
    "title": "France Inter. . Le \"Musée imaginaire\" d'Oli au Grand Palais, à Paris : une façon de \"décomplexer\" face à l'art contemporain ➡️ https://l.franceinter.fr/aV9"
   },
+  "872d9203010e29c7": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzVRckdKZFRQUTVTX3FIdlg3cVYwUktvLTh4eC10czZHclBEaXZ5c05lb3duNmxYYWY5MW5KR3hGOFVhNk03akJjdGZSSDdfd2V5aElXajU5UUdyRm5kSW5sSkFMeGlRUTdrUUhNRE9qTF9YQU80ZU0tWFU1VGZxUVpTZVo4RlJNWEtEX01iNTVoLV9RUTFuSU1fVDVoYWlCenI5OV9GR0t1SU5wQXBNadIBsAFBVV95cUxOdzVRckdKZFRQUTVTX3FIdlg3cVYwUktvLTh4eC10czZHclBEaXZ5c05lb3duNmxYYWY5MW5KR3hGOFVhNk03akJjdGZSSDdfd2V5aElXajU5UUdyRm5kSW5sSkFMeGlRUTdrUUhNRE9qTF9YQU80ZU0tWFU1VGZxUVpTZVo4RlJNWEtEX01iNTVoLV9RUTFuSU1fVDVoYWlCenI5OV9GR0t1SU5wQXBNaQ?oc=5",
+   "published": "2026-12-13T16:31:25+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Africanews",
+   "summary": "",
+   "tags": [],
+   "title": "Paris : le Musée d'Orsay fête ses 40 ans avec une soirée disco années 80"
+  },
   "872df755811ff04c": {
    "first_seen": "2026-11-17T22:10:37.769936+00:00",
    "hint": null,
@@ -21350,7 +21706,7 @@
    "published": "2026-12-10T22:07:30+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "crossroadstoday.com",
    "summary": "",
    "tags": [],
@@ -21476,7 +21832,7 @@
    "published": "2026-12-08T03:17:49+00:00",
    "rubrique": "ailleurs",
    "score": 8,
-   "sent": false,
+   "sent": true,
    "source": "Hürriyet Daily News",
    "summary": "",
    "tags": [
@@ -22189,6 +22545,20 @@
    "tags": [],
    "title": "« Le zouglou est une des meilleures publicités possibles pour les hommes politiques en Côte d’Ivoire »"
   },
+  "8e76489a3cf4c38f": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY0JUcGRoSE82azBSck9UaTRQbXNLSW83LTk5dEo4cDJvRkRSTWFZanc2czEtYktFdHgtTVROUTFtWHZQQWk1UThiZkhJTm05X05CTFNXM2tCOTVWd01MdUdMd3FQVGpodGZWblVmWVJFZDE0dEZ2ekZYc3pKckdyYzBZUmVjY0RTOFlETXU3UFo0bUlCWThhR2k5WDBWWnpJZEZUWlVYQ0c0LTliTnM1TmU0WHRwejBnRTFlb2VIT28xcFZqQU11SWxMWU83ZllsQmJpME1sX0tjWjZCRGJ6NHI3bEU?oc=5",
+   "published": "2026-12-10T21:23:38+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Sortir à Paris",
+   "summary": "",
+   "tags": [],
+   "title": "Exhibitions to see in Paris and the surrounding area in December 2026"
+  },
   "8ec3016e61551f66": {
    "first_seen": "2026-11-29T17:35:32.095390+00:00",
    "hint": null,
@@ -22791,7 +23161,7 @@
    "published": "2026-12-11T14:41:37+00:00",
    "rubrique": "ailleurs",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Cult News",
    "summary": "",
    "tags": [],
@@ -23345,7 +23715,7 @@
    "published": "2026-12-10T10:09:20+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "UkrMedia News",
    "summary": "",
    "tags": [],
@@ -23390,6 +23760,20 @@
    "summary": "",
    "tags": [],
    "title": "Pop after Pop: Art around Us at National Gallery Singapore"
+  },
+  "9678acb318bce72b": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cdadec26_muma_4-tt-width-653-height-350-fill-0-crop-0-bgcolor-eeeeee.jpg",
+   "link": "https://www.connaissancedesarts.com/arts-expositions/50-ans-apres-sa-mort-andre-malraux-inspire-un-musee-imaginaire-grandeur-nature-au-havre-11219468/",
+   "published": "2026-12-13T06:00:06+00:00",
+   "rubrique": "ailleurs",
+   "score": 3,
+   "sent": false,
+   "source": "Connaissance des Arts",
+   "summary": "Depuis 1976, le musée du Havre porte le nom de l’illustre ministre des Affaires culturelles qui l’a inauguré en 1961. Cinquante ans après sa mort, André Malraux est doublement à l’honneur avec une exposition temporaire et un réaccrochage complet des collections. \n Cet article  50 ans après sa mort, André Malraux inspire un « musée imaginaire » grandeur nature au Havre  est apparu en premier sur  Connaissance des Arts .",
+   "tags": [],
+   "title": "50 ans après sa mort, André Malraux inspire un « musée imaginaire » grandeur nature au Havre"
   },
   "96895b5211d627e2": {
    "first_seen": "2026-12-05T15:48:18.552614+00:00",
@@ -23737,7 +24121,7 @@
    "published": "2026-12-11T14:41:58+00:00",
    "rubrique": "ailleurs",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "Numéro Magazine",
    "summary": "",
    "tags": [],
@@ -24108,7 +24492,7 @@
    "published": "2026-12-10T12:00:00+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "Robb Report",
    "summary": "",
    "tags": [],
@@ -24342,6 +24726,22 @@
    "tags": [],
    "title": "A brush with... Zanele Muholi—podcast"
   },
+  "9c64bcdb7f82eb63": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYTDNEeExFRldWYnZxb25Nc084VTg4TUNFeEo1d2tvVDBITXJYaEhxTUVJTDk5YlEwMlI0cUtELVBQTU5tT0FpcDZkR1UwSVlRa1JOV0tJM1YxdVZEc3lOVw?oc=5",
+   "published": "2026-12-12T03:08:32+00:00",
+   "rubrique": "ailleurs",
+   "score": 11,
+   "sent": false,
+   "source": "Musée des beaux-arts de Montréal | MBAM",
+   "summary": "",
+   "tags": [
+    "Monet"
+   ],
+   "title": "Claude Monet : À la recherche de l’impossible | Exposition"
+  },
   "9c7f6c8f208de96a": {
    "first_seen": "2026-11-19T15:54:45.036092+00:00",
    "hint": null,
@@ -24408,6 +24808,20 @@
    "summary": "À l’occasion des 240 ans de leur dernier séjour, le château de Fontainebleau ravive la mémoire du couple royal, qui fut particulièrement friand du château. \n Cet article  Marie-Antoinette à Fontainebleau : l’exposition où les meubles royaux « ont la bougeotte »  est apparu en premier sur  Connaissance des Arts .",
    "tags": [],
    "title": "Marie-Antoinette à Fontainebleau : l’exposition où les meubles royaux « ont la bougeotte »"
+  },
+  "9cabf2218bf0fe52": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "marche",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVRqYUIxUktqNW1BQ3NXUFdqdXFOWHpOZG1Id3R6VXdHbHRybUwtN0lwNm9fdGwwUVljQnFtTmxvR3lQZzRnVzkyaGVTaUt3Y21QT0FuZm9wWWFhQ1MxLUtSTi1nLThJUjJQOGdvV1l3cmlScTJTMm00Yk1CUE83dHhn?oc=5",
+   "published": "2026-12-12T22:43:03+00:00",
+   "rubrique": "marche",
+   "score": 1,
+   "sent": false,
+   "source": "Mumbai Mirror",
+   "summary": "",
+   "tags": [],
+   "title": "10 Most Expensive Paintings Ever"
   },
   "9cb1ccbd809251bc": {
    "first_seen": "2026-11-17T22:10:37.769936+00:00",
@@ -24545,6 +24959,20 @@
     "Van Gogh"
    ],
    "title": "Van Gogh Auction"
+  },
+  "9d51acb44ca7181a": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX2Naa2RXVy1sOTNMcjVtM2xaa19jS25nNVZkTDg0eG9jZmg3YkVnTGJyS0YtMlVSS1pFa2dNU0g5djJmQ3B4d0pHWGdLTkF6dUVoa1VzaHJ4SnRqcnVmNUtoNXpyc0ZKcDEtNUhuaE5zSWl6QXVIOXhTcF9MVnNIQnpVdTVTN1A0dUtBOTVvY2daMjZxYlM5V0FiWlY1WUkwaHRZOFIwVXVNbElqWFJoQS1DT2gzU0Y3Y25kYQ?oc=5",
+   "published": "2026-12-10T04:07:21+00:00",
+   "rubrique": "londres",
+   "score": 1,
+   "sent": false,
+   "source": "Magzter",
+   "summary": "",
+   "tags": [],
+   "title": "South-east Asian and Western artists make art Pop in new show | The Straits Times - newspaper"
   },
   "9d620f34d81dd5a6": {
    "first_seen": "2026-11-17T22:10:37.769936+00:00",
@@ -24938,7 +25366,7 @@
    "published": "2026-12-11T18:15:27+00:00",
    "rubrique": "marche",
    "score": 2,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "Un inhabituel paysage peint vers 1520 par Albrecht Altdorfer a été adjugé 5,2 millions de livres. Un record absolu pour l’artiste qui couronne l’un des tout premiers paysages autonomes de l’histoire de l’art. \n Cet article  Adjugé 6,2 millions d’euros, un rarissime paysage d’Albrecht Altdorfer arrache deux nouveaux records aux enchères  est apparu en premier sur  Connaissance des Arts .",
    "tags": [],
@@ -25602,7 +26030,7 @@
    "published": "2026-12-08T09:00:05+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Beaux Arts Magazine",
    "summary": "",
    "tags": [
@@ -25710,6 +26138,20 @@
    ],
    "title": "Exposition Cezanne et nous au Grand Palais"
   },
+  "a44bebb79d495982": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEhicXljZkdFVHdFNlp0RDYyaUxEcERPMlMtYnFPSk9pek9sNERCN0FWTlM4TVZacjFYbkxJVHJ5OTk0NUpKOUVkQm1GZDJfZjE0Q285azNhclRrenhMTFJpaVlEdTN0Wm04REgtV1RTQVR0ck5wWEh1Y2R5eTMzLTF3?oc=5",
+   "published": "2026-12-13T04:14:00+00:00",
+   "rubrique": "paris",
+   "score": 6,
+   "sent": false,
+   "source": "Wisevoter",
+   "summary": "",
+   "tags": [],
+   "title": "Louvre to Stage 'Louvre Photo' Exhibition of Over 300 Images Spanning Nearly Two Centuries"
+  },
   "a477db459523e949": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
    "hint": "marche",
@@ -25774,7 +26216,7 @@
    "published": "2026-12-09T10:00:00+00:00",
    "rubrique": "londres",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "The Guardian",
    "summary": "",
    "tags": [
@@ -26105,7 +26547,7 @@
    "published": "2026-12-07T11:26:49+00:00",
    "rubrique": "paris",
    "score": 1,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "Notre-Dame de Paris accueille six nouveaux vitraux consacrés à la Pentecôte. Pensé par Claire Tabouret et réalisé par l’Atelier Simon-Marq, cet ensemble s’inscrit dans la longue histoire artistique de la cathédrale. \n Cet article  Notre-Dame de Paris : les 6 vitraux de Claire Tabouret enfin dévoilés, « un supplément de sens et de beauté »  est apparu en premier sur  Connaissance des Arts .",
    "tags": [],
@@ -26263,6 +26705,20 @@
    ],
    "title": "Sotheby’s $180 M. Van Gogh Sale Faces Eleventh-Hour Nazi-Era Restitution Claim"
   },
+  "a721233171f238ad": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2FkQm1TcWRQM3I1dXlPUDRjRWREZEE0MlUwa1R6V1c0V1dZcG5lblNPLU9QOGtJSEZVOFJ6UU1OV1JqM1I5SERwc2JLRDJsTVFUSTVKMXVaM1phMHJRRmh4OTRDSS13T1ZvbWtpV1QwRkUxUjlqY3ItUzNYX05YVUkyMGlsV19aclBoMGdQazF2OGpMVFE?oc=5",
+   "published": "2026-12-13T04:14:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 5,
+   "sent": false,
+   "source": "Wisevoter",
+   "summary": "",
+   "tags": [],
+   "title": "Emily Carr's Work Will Travel to Berlin and London Exhibitions in 2027 and 2028"
+  },
   "a72238d1ccbb0fe4": {
    "first_seen": "2026-12-11T23:46:46.876465+00:00",
    "hint": null,
@@ -26329,7 +26785,7 @@
    "published": "2026-12-11T10:35:44+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Libération",
    "summary": "",
    "tags": [
@@ -26385,7 +26841,7 @@
    "published": "2026-12-08T06:59:37+00:00",
    "rubrique": "paris",
    "score": 1,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "Dans l’effervescence de l’Atelier Simon-Marq à Reims, les vitraux de l’artiste française Claire Tabouret pour les chapelles du bas-côté sud de Notre-Dame de Paris sont entrés cet automne dans leur dernière phase d’exécution, avant leur installation le 7 décembre. \n Cet article  Vitraux de Notre-Dame de Paris : à Reims, dans l’atelier de maîtres-verriers où Claire Tabouret a fait naître la Pentecôte  est apparu en premier sur  Connaissance des Arts .",
    "tags": [],
@@ -26851,7 +27307,7 @@
    "published": "2026-12-09T21:22:06+00:00",
    "rubrique": "londres",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "My Modern Met",
    "summary": "",
    "tags": [
@@ -27061,7 +27517,7 @@
    "published": "2026-12-09T00:19:29+00:00",
    "rubrique": "londres",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "Flicker Magazine",
    "summary": "",
    "tags": [],
@@ -27264,7 +27720,7 @@
    "published": "2026-12-08T16:00:47+00:00",
    "rubrique": "paris",
    "score": 1,
-   "sent": false,
+   "sent": true,
    "source": "Beaux Arts Magazine",
    "summary": "Les vacances de fin d’année approchent à grand pas ! Pour faire patienter les petits …",
    "tags": [],
@@ -27278,7 +27734,7 @@
    "published": "2026-12-07T15:20:58+00:00",
    "rubrique": "paris",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Beaux Arts Magazine",
    "summary": "Deux ans jour pour jour après la réouverture de Notre-Dame de Paris endommagée par l’incendie …",
    "tags": [],
@@ -27392,6 +27848,20 @@
    "summary": "Cette minisérie biographique consacrée au créateur de dessins animés cultes, d’« Ulysse 31 » à « Inspecteur Gadget », fait souffler un vent de fantaisie qui fait du bien.",
    "tags": [],
    "title": "« Inventeur Gadget, les 1000 vies de Jean Chalopin », sur Canal+ : récit d’un visionnaire français aux rêves démesurés"
+  },
+  "ad9b44fa108d90e5": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTkxzYk5WX2FpLXkwUVdqZW4ySVcyWDlHdDdBRHV2SzVKT0pzNkVkX1lCcGlHTmJNSzZpSW1aekVyNDVaZXdoNVpNeUZ0NnRad2ZGaGVhVnV1aXh4OFNlLVFhYWt3WGdoYkh4OTBpdDB3T3ZPMlU0OEJyMnJoRHhydjlpOA?oc=5",
+   "published": "2026-12-13T16:49:32+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Yahoo Actualités",
+   "summary": "",
+   "tags": [],
+   "title": "Pour ses 40 ans, le musée d'Orsay se transforme en discothèque géante"
   },
   "ade279adbaa0174b": {
    "first_seen": "2026-12-03T07:54:21.474154+00:00",
@@ -27548,7 +28018,7 @@
    "published": "2026-12-10T02:06:35+00:00",
    "rubrique": "marche",
    "score": 5,
-   "sent": false,
+   "sent": true,
    "source": "Le Monde – Culture",
    "summary": "La vente de cette œuvre haute de 71,6 centimètres, qui n’avait pas été présentée aux enchères auparavant, est « la meilleure jamais enregistrée » par la maison Piguet, à Genève. Par ailleurs, un éléphant Fabergé de 11,5 kilos a été adjugé à 730 000 euros.",
    "tags": [
@@ -27777,6 +28247,22 @@
    "summary": "",
    "tags": [],
    "title": "Zeïneb et Jean-Pierre Marcie-Rivière"
+  },
+  "b01608cd5072b8d5": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT0I3R2ZHSzhaaG50RkkyVVR1cUU4dUJlbjI3UlJpZDZCSzFsVldQbjdlNko3M2xJeTl3a25vbWRsZEZhU0paRGN0aEhaalJlNWpaU1pQZGlFcmxTYzhiUVh4cEkzXzI4aWZaMUtnNnduV0pqZEFoVzZUWjlmMkxpODRKRktUSHlfeHhhdzJTbXBUSkVYd3FSdTF3QzVEWGYwMlNvWXNUNmFUSmR6c2o0TnlWVHBPNi02ZHFPT25NYldlMFhMczR3Sw?oc=5",
+   "published": "2026-12-13T19:10:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 8,
+   "sent": false,
+   "source": "Le Quotidien de l'Art",
+   "summary": "",
+   "tags": [
+    "Monet"
+   ],
+   "title": "Monet à Rouen : les secrets cachés derrière la cathédrale"
   },
   "b0216dd08dffd72d": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
@@ -28024,7 +28510,7 @@
    "published": "2026-12-09T08:12:09+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "매일경제",
    "summary": "",
    "tags": [
@@ -28225,6 +28711,20 @@
    "tags": [],
    "title": "V&A East Storehouse unveils 30 Years of MOBO display celebrating British music heritage"
   },
+  "b24aa8f601ef002d": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOenBXemtLWUR0cGdIMlE3anJ3NDRGSmoySXU1akZ6TlBPVVFSZ20yTXZVYjl3algwNU5LLWMyQ0ROeTBwSkViOHVDR3A2a0g3S1JNcVV2bUdSZzNGanRrTzByVDdHVEtHaTg0SHVoRFo5Z2NXeEh3T3c1QzBPWUZvUkVQRllvOWZxUWctYl9qRVpBaEN6TnFmVWxR?oc=5",
+   "published": "2026-12-09T14:29:01+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Centre Pompidou",
+   "summary": "",
+   "tags": [],
+   "title": "1927. Le temps retrouvé"
+  },
   "b278063672256b68": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
    "hint": null,
@@ -28264,7 +28764,7 @@
    "published": "2026-12-10T00:00:00+00:00",
    "rubrique": "marche",
    "score": 3,
-   "sent": false,
+   "sent": true,
    "source": "The Business Times",
    "summary": "",
    "tags": [],
@@ -28368,6 +28868,20 @@
    "summary": "L’ouverture d’une « information judiciaire sur plainte » d’une comédienne ayant tourné dans un film en 2018 avec l’acteur et l’écrivain, a été confirmée par le parquet, vendredi.",
    "tags": [],
    "title": "Une information judiciaire ouverte contre Gérard Depardieu et Michel Houellebecq, accusés de viol en réunion et d’agressions sexuelles lors d’un tournage"
+  },
+  "b2fdfeaaf61ffce9": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVlfUDA4LU5ILVl2dzF4N2lQalYyc3dOMGszMk5iLXlPOFhvV3JNc2UxNXJxamN1UHgwempYekRKeks1bkNMdmlUandfb19qODQycHdCN0Q1Ums0bmh6TkxURnZDcTNyOWhEQ29uMU8tX2N0NHc4djFDdEJOU2dScFFmRzBzdWc1MV8yY3VSMUxXNFhjR3c3MnBQclJyVWtu?oc=5",
+   "published": "2026-12-10T00:07:58+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Unidivers",
+   "summary": "",
+   "tags": [],
+   "title": "Gilles Caron. J’ai voulu voir, Le Grand Palais, Paris – 6 avril 2027"
   },
   "b30b784579976e0c": {
    "first_seen": "2026-12-10T23:11:51.773323+00:00",
@@ -28516,7 +29030,7 @@
    "published": "2026-12-07T13:56:00+00:00",
    "rubrique": "paris",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "La Montagne",
    "summary": "",
    "tags": [],
@@ -29068,7 +29582,7 @@
    "published": "2026-12-11T19:59:24+00:00",
    "rubrique": "marche",
    "score": 2,
-   "sent": false,
+   "sent": true,
    "source": "ARTnews",
    "summary": "The auction house beat its low estimate of $55.68 million, while achieving almost $85 million for 2026 in the Middle East.",
    "tags": [],
@@ -29082,7 +29596,7 @@
    "published": "2026-12-10T17:30:30+00:00",
    "rubrique": "paris",
    "score": 6,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "",
    "tags": [],
@@ -29312,6 +29826,20 @@
    "summary": "",
    "tags": [],
    "title": "Le Collège de France célèbre les quarante ans du musée d'Orsay"
+  },
+  "b9234d9687d577ce": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbEJjTGNOYW44bmlEdlRLUEFiYmxQVElHV1BTbGxoVDBQSjFDRk9VSWZCd2ttWngzVHI0SXNEdUxNcE1xUWg2MlZsTXhGOWI5blpPWnljWWxIUFNORGVITTRSYWFPN1k1Y3BHSGtTSGdLU0F3QkszRUFuNEFZSDgxTg?oc=5",
+   "published": "2026-12-08T10:41:43+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Yahoo Actualités",
+   "summary": "",
+   "tags": [],
+   "title": "\"Girls\" au Grand Palais: l'adolescence des filles sans clichés"
   },
   "b945accfc6c4ca92": {
    "first_seen": "2026-12-06T17:45:33.010767+00:00",
@@ -29907,7 +30435,7 @@
    "published": "2026-12-09T08:00:00+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Musée d'Orsay",
    "summary": "",
    "tags": [
@@ -30106,6 +30634,34 @@
    "summary": "",
    "tags": [],
    "title": "Full throttle"
+  },
+  "bee1cd0a36faafae": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbHlOd0xYUTluNUpaV1dsYmtJaUVDVDRUR3RuVlpnV2lMZDFQdmFaNHdRa01YaFpzcW1JM2dwcERTZlpTdjZqMnk3Mng3cERoa2N6eFBTWlRzWEx6aFFoaUtRNzdhaDJ3QUpmdVZ5U0dPbks0akZfT1pXTU5FUGliM2FPczg4TU9FX0UwYkVydlB1WDR4eGh2LTE0XzAyNFZLakp1amhVU2NFNXEtN3RwdjZTaHVrS191cUxGeHBuUlEyT3NkdFhRbTNOR0diaWZaMHJLNmYxOGRwNHJhXzhmQmNOdXJrUU9PdWxKUTViRUlydGhGV0E?oc=5",
+   "published": "2026-12-13T13:00:00+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Le Figaro",
+   "summary": "",
+   "tags": [],
+   "title": "Francisco de Zurbarán : les tableaux du maître de la peinture religieuse et de la nature morte s’exposent au Louvre"
+  },
+  "bee898a694539b59": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cdadec26_portfolio-fleche_8-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
+   "link": "https://www.connaissancedesarts.com/metiers_art/savoir-faire/cette-reconstruction-est-sans-doute-le-grand-chantier-de-ma-vie-a-saint-denis-130-artisans-unissent-leurs-savoir-faire-pour-faire-renaitre-la-fleche-disparue-de-la-basilique-11219330/",
+   "published": "2026-12-13T16:00:17+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Connaissance des Arts",
+   "summary": "De la taille minutieuse des chimères de pierre à la dorure du coq à près de 90 mètres du sol, la Fabrique de la flèche mobilise 130 artisans d’art (maçons, charpentiers, forgerons ou fondeurs de cloches) qui conjuguent gestes ancestraux et technologies de pointe pour faire renaître la mythique flèche de la basilique Saint-Denis. \n Cet article  « Cette reconstruction est sans doute le grand chantier de ma vie » : à Saint-Denis, 130 artisans unissent leurs savoir-faire pour faire renaître la flèche disparue de la basilique  est apparu en premier sur  Connaissance des Arts .",
+   "tags": [],
+   "title": "« Cette reconstruction est sans doute le grand chantier de ma vie » : à Saint-Denis, 130 artisans unissent leurs savoir-faire pour faire renaître la flèche disparue de la basilique"
   },
   "bf1663223dc18428": {
    "first_seen": "2026-11-19T15:54:45.036092+00:00",
@@ -30395,7 +30951,7 @@
    "published": "2026-12-10T18:20:53+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "jds.fr",
    "summary": "",
    "tags": [
@@ -30471,6 +31027,22 @@
     "Turner"
    ],
    "title": "Adjugé 35 millions de livres sterling, « un des plus importants tableaux de Turner » bat son propre record de vente aux enchères à Londres"
+  },
+  "c1536468e3ee3522": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/01/144/0/1822/911/644/322/60/0/002984b_upload-1-nxgx0s0diewh-monet-pose-devant-les-nympheas-collection-philippe-piguet.jpg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/dans-l-intimite-de-claude-monet-en-cinq-photos_6821346_3246.html",
+   "published": "2026-12-13T05:00:25+00:00",
+   "rubrique": "paris",
+   "score": 11,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Le musée de l’Orangerie, à Paris, met à l’honneur le célèbre peintre impressionniste, à l’occasion du centenaire de sa mort. L’historien Philippe Piguet livre à La Matinale du Monde sa sélection de clichés issus des archives familiales.",
+   "tags": [
+    "Monet"
+   ],
+   "title": "Dans l’intimité de Claude Monet en cinq photos"
   },
   "c1567f7da6c3953b": {
    "first_seen": "2026-12-07T19:57:39.464800+00:00",
@@ -30821,7 +31393,7 @@
    "published": "2026-12-07T09:25:51+00:00",
    "rubrique": "paris",
    "score": 2,
-   "sent": false,
+   "sent": true,
    "source": "Sortir à Paris",
    "summary": "",
    "tags": [],
@@ -31042,6 +31614,22 @@
    "summary": "",
    "tags": [],
    "title": "Salon du Bourget 2027 : 56e Salon international de l’aéronautique et de l’espace"
+  },
+  "c4e109e5c2e2d3cb": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYlk0Z2dxN1QwcU93U3ZmV2VoZmY3d29xN3RtRHM0d1M0N1diRjFJbHhreWgyT0U3MHk0eE1FN2s4Q2dQbHJFMWpkb01JSEQyaFN4TDhBYXBQdVdqV250RHNzNkhubGlqWHdfc2tzSmZlNjE3NEFKRXM0a0RFc1JodXNtRmZjNXhOWVhaQ0t1czJseWxTOThoYS1nOEpIUkp2SEdYNEFoTTB3ZDNobzN2U0U4bkozNXA4M1JIMXBBM0tMYWdlVWRQblRQU3p4M1U?oc=5",
+   "published": "2026-12-11T11:52:57+00:00",
+   "rubrique": "ailleurs",
+   "score": 8,
+   "sent": false,
+   "source": "The Art Newspaper",
+   "summary": "",
+   "tags": [
+    "Van Gogh"
+   ],
+   "title": "A Van Gogh watercolour of his lover at the new Lucas Museum reveals the artist's tender side"
   },
   "c4f3efff9ba75c1f": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
@@ -31339,6 +31927,20 @@
    "summary": "",
    "tags": [],
    "title": "Exposition Apparitions de David Gilbert à la MEP, Paris"
+  },
+  "c741dbc16ae4da13": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/11/490/0/5662/2831/644/322/60/0/f2a90af_upload-1-6i0kyk1bsd02-afp-20250605-49cy3hh-v2-highres-franceheritagelibrary.jpg",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html",
+   "published": "2026-12-13T05:00:27+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Un collectif de romanciers, de poètes, d’auteurs de romans dessinés et de traducteurs demande, dans une tribune au « Monde », que soit retiré aux contenus produits par une machine le nom de « livres ». Ils estiment qu’à la différence de ces derniers, qui offrent un gage de permanence, les textes écrits par l’IA dévorent la création des autres.",
+   "tags": [],
+   "title": "« Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada, Virginie Despentes, Isabelle Sorente et plus de 170 écrivains s’inquiètent des attaques contre la création et le savoir"
   },
   "c74396cc90c54478": {
    "first_seen": "2026-11-20T15:38:27.892148+00:00",
@@ -31756,7 +32358,7 @@
    "published": "2026-12-11T12:17:53+00:00",
    "rubrique": "marche",
    "score": 5,
-   "sent": false,
+   "sent": true,
    "source": "Beaux Arts Magazine",
    "summary": "Belle moisson pour la maison de ventes Piguet. Mis aux enchères pour la première fois …",
    "tags": [
@@ -31772,7 +32374,7 @@
    "published": "2026-12-07T09:39:35+00:00",
    "rubrique": "paris",
    "score": 1,
-   "sent": false,
+   "sent": true,
    "source": "Connaissance des Arts",
    "summary": "Ce lundi 7 décembre 2026, les nouveaux vitraux de Notre-Dame de Paris sont révélés au public. Rencontre avec l’artiste Claire tabouret créatrice du projet. \n Cet article  « J’ai voulu contribuer à rendre le patrimoine vivant » : Claire Tabouret dévoile les secrets des nouveaux vitraux de Notre-Dame de Paris  est apparu en premier sur  Connaissance des Arts .",
    "tags": [],
@@ -31918,6 +32520,20 @@
    "tags": [],
    "title": "La Monte Young, ‘American Mystic’ Who Masterminded Minimalist Music, Dies at 91"
   },
+  "cb525f946b8ac717": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/09/437/0/5250/2625/644/322/60/0/68181a7_ftp-1-gp62a8h1d0at-afp-d9zm69h.jpg",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html",
+   "published": "2026-12-13T10:25:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Après plusieurs années de gestion bicéphale, l’abbaye et les remparts, jusqu’ici du ressort du Centre des monuments nationaux, passent sous la responsabilité de l’établissement public du Mont-Saint-Michel, qui était auparavant chargé uniquement des abords.",
+   "tags": [],
+   "title": "Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret"
+  },
   "cb6861972abc0cea": {
    "first_seen": "2026-11-24T17:58:34.709090+00:00",
    "hint": null,
@@ -31930,6 +32546,34 @@
    "summary": "",
    "tags": [],
    "title": "WALLS TOKYO Presents On the Green, a Solo Exhibition by Minoru Inoue"
+  },
+  "cb76b9a641d1dc6c": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53OWdobm1yckFWbjZPaTkwMzgwZjB6OGxqNEZ2cDZhSXNGS0NYaFlrZlRIYzdUcnZDV1pNd3JqNzFYRmh0aVFud2IzMmZpTFFldTJRUzBtTmlVOFN2RnJmRjMySzZ3ekd5R3NnMTNibGRwTVlNMF8tNGhNd1lqUQ?oc=5",
+   "published": "2026-12-11T17:04:59+00:00",
+   "rubrique": "londres",
+   "score": 1,
+   "sent": false,
+   "source": "ianVisits",
+   "summary": "",
+   "tags": [],
+   "title": "The London Buzz – 11th Dec 2026"
+  },
+  "cb78d0ba19a8c61a": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/04/0/0/1594/797/644/322/60/0/f6976b0_upload-1-dvzar9xa9bys-potted-potter-in-french-6711.jpg",
+   "link": "https://www.lemonde.fr/intimites/article/2026/12/13/et-si-on-leur-offrait-un-moment-plutot-qu-un-objet-huit-cadeaux-immateriels-pour-enfants-et-ados_6821392_6190330.html",
+   "published": "2026-12-13T15:00:01+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Fabriquer des mochis dans un écovillage, rêver dans les vestiaires de Clairefontaine, partir sur les traces de Jules Verne ou d’Harry Potter : voici des  expériences uniques à offrir aux plus jeunes, qu’ils aient une âme d’artiste, de sportif ou de gourmand.",
+   "tags": [],
+   "title": "Et si on leur offrait un moment plutôt qu’un objet ? Huit cadeaux immatériels pour enfants et ados"
   },
   "cb8fb330ba923b27": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
@@ -31980,7 +32624,7 @@
    "published": "2026-12-11T19:57:19+00:00",
    "rubrique": "marche",
    "score": 6,
-   "sent": false,
+   "sent": true,
    "source": "Le Monde – Culture",
    "summary": "L’estampe, qui est devenue l’une des images les plus emblématiques et célèbres de l’histoire de l’art, était estimée entre 500 000 et 600 000 euros.",
    "tags": [
@@ -31996,7 +32640,7 @@
    "published": "2026-12-07T06:28:25+00:00",
    "rubrique": "paris",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Le Monde – Culture",
    "summary": "Les imposants vitraux représentent chacun un verset de la Bible consacré à la Pentecôte. Le projet est né, après l’incendie, d’une « volonté commune » du chef de l’Etat et de l’archevêque de Paris, Laurent Ulrich.",
    "tags": [],
@@ -32122,7 +32766,7 @@
    "published": "2026-12-07T14:32:23+00:00",
    "rubrique": "paris",
    "score": 1,
-   "sent": false,
+   "sent": true,
    "source": "ARTnews",
    "summary": "Here's what we're reading this morning.",
    "tags": [],
@@ -32463,7 +33107,7 @@
    "published": "2026-12-08T09:00:05+00:00",
    "rubrique": "paris",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Beaux Arts Magazine",
    "summary": "Elle compte parmi les rares femmes, aux côtés de Berthe Morisot et de Marie Bracquemond, …",
    "tags": [
@@ -32655,7 +33299,7 @@
    "published": "2026-12-08T14:20:57+00:00",
    "rubrique": "ailleurs",
    "score": 0,
-   "sent": false,
+   "sent": true,
    "source": "ARTnews",
    "summary": "Here's what we're reading this morning.",
    "tags": [],
@@ -32868,7 +33512,7 @@
    "published": "2026-12-08T22:56:00+00:00",
    "rubrique": "paris",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [],
@@ -32882,7 +33526,7 @@
    "published": "2026-12-11T14:05:28+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "l'Essentiel media",
    "summary": "",
    "tags": [
@@ -32912,7 +33556,7 @@
    "published": "2026-12-07T08:00:00+00:00",
    "rubrique": "londres",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Hyperallergic",
    "summary": "",
    "tags": [],
@@ -32954,7 +33598,7 @@
    "published": "2026-12-11T13:51:05+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -33053,7 +33697,7 @@
    "published": "2026-12-08T08:00:00+00:00",
    "rubrique": "paris",
    "score": 2,
-   "sent": false,
+   "sent": true,
    "source": "Sortir à Paris",
    "summary": "",
    "tags": [],
@@ -33552,6 +34196,20 @@
    ],
    "title": "La Nuit étoilée de Van Gogh quitte le musée d'Orsay pour Noël : une copie en chocolat se cache dans cette malle à 130"
   },
+  "d76f17abe07ebd11": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLUQ5cWR3VEFnSXJER3ItT2ZQMnEycGJKeWZrZjVUTWRSSWxwZFNtOFNsd19FZE50UFY0TE9BdjdiZkJiNVBfSXhNdTZPa3gtSk1fNWZZbGVRS0JYRHRGNUhlbWNuekR3RHlaYU1ZdWFETnota0NHV3RzUjlpSUo4VHgwRENrVXdGM0NWMVlZV1ZqTXdDd3JhbXY2dThXNzZ1TDk3LWNNOFlGNzYtOXdj?oc=5",
+   "published": "2026-12-13T16:18:26+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Euronews.com",
+   "summary": "",
+   "tags": [],
+   "title": "Vidéo. Pour ses 40 ans, le musée d'Orsay se transforme en discothèque géante"
+  },
   "d770ca9edf43fdf4": {
    "first_seen": "2026-11-27T16:51:00.047869+00:00",
    "hint": null,
@@ -33647,6 +34305,20 @@
    "summary": "Like the Liberal government’s 2025 budget proposal, this year’s also calls for adopting an artist’s resale right policy",
    "tags": [],
    "title": "Canada’s proposed federal budget includes tax breaks for artists and $554m funding boost for museums"
+  },
+  "d7f3fa3098e396a4": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0tzZ0RJVmtoX0RYWVpLaUVCYzJQU0EwMGg4Z3NoYXpkR3ZWbU5PYnRLd2M1ZnBiX19Ea2o3TTlibVJONXp5QVVxTGFRX1hSOGJyRUlIQWl2bExiejdRVE5kZ2FFVmdoUEFOdHpLbV9ET1hxMlVCdDg4cC11R0dWZGFfQ0UzTDZUS2c5RF81YW02aVFXalFJLWdSOVdXckZxZFNoSHk3N25uQQ?oc=5",
+   "published": "2026-12-12T06:39:05+00:00",
+   "rubrique": "londres",
+   "score": 1,
+   "sent": false,
+   "source": "inITALY",
+   "summary": "",
+   "tags": [],
+   "title": "Talent Prize 2026 showcases contemporary Italian creativity"
   },
   "d877eee4dfbc3f34": {
    "first_seen": "2026-11-25T17:27:19.008666+00:00",
@@ -33765,7 +34437,7 @@
    "published": "2026-12-12T11:00:21+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Facebook",
    "summary": "",
    "tags": [],
@@ -33861,7 +34533,7 @@
    "published": "2026-12-09T16:55:04+00:00",
    "rubrique": "marche",
    "score": 1,
-   "sent": false,
+   "sent": true,
    "source": "BBC",
    "summary": "",
    "tags": [],
@@ -35100,6 +35772,20 @@
    "tags": [],
    "title": "More than 80 couture gowns are coming to Adelaide in a major Paolo Sebastian exhibition"
   },
+  "e01b1ef8160249ec": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQXdkWjFKVUVkQlB0Y0F3c1JVM3laa00wX1hYblNxMjdIT1VMcnotQmZ3WjlfRXFxQlMyd1JYRElwbDlfTU5oU3Rsc1pialpPMWdQcUhYUTRRaXlRM2RJQ0hKQXFid3puSTFfODFUbGludlQ0YlZyMktLWXFKWXZMcjJZWFVSTnhPLVZadGp5UUF6U3R3RmVpTWd1aDdJUm9ja2xXN1BWWl8xdkJlWEtXUnFOMmhTbG5UR2JHX2hLbXBhR1plMXQ3NGl4S18yZzFV?oc=5",
+   "published": "2026-12-13T05:07:00+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "La Montagne",
+   "summary": "",
+   "tags": [],
+   "title": "Cérilly accueille le MuM’Orsay : l'art du musée d'Orsay à la portée des écoliers"
+  },
   "e03bc952aa06b12d": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
    "hint": null,
@@ -35200,6 +35886,20 @@
    "summary": "A conversation with artists misael soto and Leo Castañeda, ANGA looks back on a year of activism at the Venice Biennale, and more.",
    "tags": [],
    "title": "Miami Through the GTA VI Looking-Glass"
+  },
+  "e0b61b43ebb7cf72": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObWhsUlhkeG9xakhJZm02RTFRVk1ha3JaTWdEUkptVGpLRnZGSUxNd0JSTFM5cUlzTjFzcDRoSWRTZ0pNcUhibVVZNWs2R3FuWm5udGp5bVNhUGdOLXltSUx3c1o4UHFDYWJwbV9raXZ0cjNkeVNMSzU0RU0tVmNmcHVKeko4YjY3dkllNTNsYWdkOXFpbFp4MDcwOUJnMFVQR2tod1VYbWp2SWEwZTZ3Y2R3?oc=5",
+   "published": "2026-12-12T23:57:00+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "tv5monde",
+   "summary": "",
+   "tags": [],
+   "title": "Une boum anniversaire : les années 1980 résonnent au musée d'Orsay"
   },
   "e0c2d710b0e5aaf2": {
    "first_seen": "2026-12-10T23:11:51.773323+00:00",
@@ -35346,7 +36046,7 @@
    "published": "2026-12-07T23:56:25+00:00",
    "rubrique": "londres",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Little Day Out",
    "summary": "",
    "tags": [],
@@ -35426,7 +36126,7 @@
    "published": "2026-12-06T12:14:22+00:00",
    "rubrique": "londres",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "London TV",
    "summary": "",
    "tags": [],
@@ -35856,7 +36556,7 @@
    "published": "2026-12-07T22:32:00+00:00",
    "rubrique": "paris",
    "score": 9,
-   "sent": false,
+   "sent": true,
    "source": "India's News.Net",
    "summary": "",
    "tags": [
@@ -36110,6 +36810,20 @@
    "summary": "In \"Bury Me Standing,\" Walker's acquisition is turned into a new artwork by Kara Walker, which was on view in the exhibition \"Monuments.\"",
    "tags": [],
    "title": "Artists Feature Heavily in 2027 Sundance Premieres, Including Doc Tracing Curator Hzama Walker’s Purchase of Decommissioned Confederate Monument"
+  },
+  "e7e34115c5b5396e": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://media.beauxarts.com/uploads/2026/12/unejeu-familial-claude-monet--pirouette-cacahouete-1300x975.jpg",
+   "link": "https://www.beauxarts.com/lifestyle/ces-8-jeux-et-jouets-artistiques-qui-feront-plaisir-aux-petits-et-grands-enfants-a-noel/",
+   "published": "2026-12-13T09:00:04+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Beaux Arts Magazine",
+   "summary": "Et si l’on glissait un peu d’art sous le sapin de Noël cette année ? …",
+   "tags": [],
+   "title": "Ces 8 jeux et jouets artistiques qui feront plaisir aux petits (et grands) enfants à Noël"
   },
   "e7f42eff34583e6e": {
    "first_seen": "2026-12-09T21:26:13.525232+00:00",
@@ -36525,6 +37239,22 @@
    "tags": [],
    "title": "Karpidas Jewels Rake in a Stunning $25M at Sotheby’s"
   },
+  "ea3a7e49cfc98acd": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeXZSeF96MnZNZzQ4MS1sRFpvYXY1Z0h3WHp2clFNcDJMVUdNYlBGb3M2ZjMwVWxpalFHUlFSWnkyZnJ6OHJlckVlMEFaWVliMGlIMmNsNnpHeU95SDdkeXJVQl8yb0xtYko0eUc3Mm52T1hMT1MzQ0gyNlpGZ3FOc1pUdy1mbmJ6MjZZVGE5SmY5RlVkS3NfQ0xJekxubExWYVBJ?oc=5",
+   "published": "2026-12-13T18:15:00+00:00",
+   "rubrique": "paris",
+   "score": 12,
+   "sent": true,
+   "source": "Arts in the City",
+   "summary": "",
+   "tags": [
+    "Caillebotte"
+   ],
+   "title": "Caillebotte, Boulevard vu d'en haut, entre au musée d'Orsay"
+  },
   "ea4a8c805c003093": {
    "first_seen": "2026-11-21T14:49:08.746885+00:00",
    "hint": null,
@@ -36551,6 +37281,20 @@
    "summary": "Adapté du manga du même nom, l’anime nous propulse dans un univers où l’humanité ne peut survivre qu’en se transformant en végétaux.",
    "tags": [],
    "title": "« Fool Night », sur Netflix : un thriller dans un monde dystopique peuplé d’hybrides hommes-plantes"
+  },
+  "ea7cb10f3e08ee27": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYmlIT29YZVhLbXBIWlBMWmFpcmp2UjdTa09fM3QyeGwzcGRabHJWNjJqVkpwVWMwdUVDbjkyQ2tUdm5TTWNsRTZ1VkNHQVpkemswbWlFNnhpanF2VXFWc1gtbTRQUFMyclpZdzh3UkowUk5rMnJETGVKQjAwdDNFcGt1TGJnaGQxbXBkOXkzZzFETjd5b3JPYVdaQmNWMWFwR2FWcktMWXJNOFN5UGNiQWpqSEdWNjl2dWRPS0JKMTlXVW1kbzRDWC1FRElNU1k?oc=5",
+   "published": "2026-12-13T08:50:31+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Finestre sull'Arte",
+   "summary": "",
+   "tags": [],
+   "title": "Don't Create Students, but Free Artists: Bologna Honors Concetto Pozzati and His School"
   },
   "ea8bcce9905883cd": {
    "first_seen": "2026-12-08T18:51:26.896537+00:00",
@@ -36925,20 +37669,6 @@
    "tags": [],
    "title": "Expositions au musée du Luxembourg : que voir en ce moment ?"
   },
-  "ecf4cc06663cc66a": {
-   "first_seen": "2026-12-09T21:26:13.525232+00:00",
-   "hint": "paris",
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByVjM4T2dTRTAweWttd2tzdnVCZkxXS2ZVYUoyN1R4WjZTOVhDWUlVeldCdWhmY1g1TmF4djFaTE1RSG5xTHY2NkZfUVpjaFNkckhkLVE4NUYzS3pQNVNXd1p1UTh6RG5sZHlMREZmQQ?oc=5",
-   "published": "2026-12-08T15:44:48+00:00",
-   "rubrique": "paris",
-   "score": 5,
-   "sent": false,
-   "source": "horticulture-abadie-pyrenees.com",
-   "summary": "",
-   "tags": [],
-   "title": "5 expositions photographiques à ne pas manquer à Paris cet été"
-  },
   "ed166ee34fca6720": {
    "first_seen": "2026-11-29T17:35:32.095390+00:00",
    "hint": null,
@@ -37222,6 +37952,20 @@
    "summary": "",
    "tags": [],
    "title": "Les Lalanne’s Bestiary Breaks New Records During Sotheby’s December Design Week"
+  },
+  "eeed03d8e3df63f5": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/13/550/0/6605/3302/644/322/60/0/5ac05c5_upload-1-b488bak1sjrh-boom-86-thomas-jolly-20261212-76.jpeg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/boum-1986-avec-thomas-jolly-le-club-dorothee-s-invite-au-musee-d-orsay_6821370_3246.html",
+   "published": "2026-12-13T10:44:30+00:00",
+   "rubrique": "paris",
+   "score": 3,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Pour fêter ses 40 ans, le musée parisien a donné ses clefs au metteur en scène, samedi 12 décembre, pour une soirée anniversaire.",
+   "tags": [],
+   "title": "« Boum 1986 » avec Thomas Jolly : le club Dorothée s’invite au Musée d’Orsay"
   },
   "eefc191c90b7735e": {
    "first_seen": "2026-12-02T03:09:11.484486+00:00",
@@ -37555,6 +38299,20 @@
    "tags": [],
    "title": "Toyen to Švankmajer: Prague exhibition explores 90 years of Czech surrealism"
   },
+  "f15d46852d1b8c03": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/09/108/0/1510/755/644/322/60/0/9ed6125_upload-1-qergmxp914ng-34951-53.jpg",
+   "link": "https://www.lemonde.fr/livres/article/2026/12/13/six-beaux-livres-de-photographie-selectionnes-par-le-monde-des-livres-pour-noel-luce-lebart-george-harrison-guillaume-herbaut_6821361_3260.html",
+   "published": "2026-12-13T08:00:10+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Les nuages et la photographie ont une histoire, un Beatle photographe (un autre), vingt-cinq ans de photojournalisme… Des journalistes du « Monde » vous proposent, pour les fêtes, leurs choix de beaux livres de photographie.",
+   "tags": [],
+   "title": "Six beaux livres de photographie sélectionnés par « Le Monde des livres » pour Noël : Luce Lebart, George Harrison, Guillaume Herbaut…"
+  },
   "f15dc10b2a304054": {
    "first_seen": "2026-12-02T03:09:11.484486+00:00",
    "hint": null,
@@ -37770,7 +38528,7 @@
    "published": "2026-12-09T08:36:27+00:00",
    "rubrique": "londres",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Magzter",
    "summary": "",
    "tags": [
@@ -37928,6 +38686,20 @@
    "summary": "À Nouméa, un musée et une bibliothèque rénovés à grands frais restent fermés au public, deux ans et demi après les violences de 2024 qui ont plongé l’archipel dans une crise économique sans précédent.",
    "tags": [],
    "title": "En Nouvelle-Calédonie, des équipements culturels flambant neufs mais fermés faute d’argent"
+  },
+  "f2ed8a314ab10bc2": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": "marche",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rTUxoMk5KNUZGZXdJY3FLQlp3X0lyeFgycGNMTm4ycG5BQ2RwYkVNMzFRTGlrdmg4SWRUTUkxLUVBWGhUeGZwZ3lHMllNdFlMdlRxLVpsdno0ZmpFSnJWcUZRUVhzdzR6di1GUlhEX01uRU5hejNXUWJsNDE?oc=5",
+   "published": "2026-12-12T17:25:32+00:00",
+   "rubrique": "marche",
+   "score": 3,
+   "sent": false,
+   "source": "DW.com",
+   "summary": "",
+   "tags": [],
+   "title": "Most expensive artworks sold at auction"
   },
   "f2f34e08f1a89231": {
    "first_seen": "2026-12-09T21:26:13.525232+00:00",
@@ -38125,6 +38897,22 @@
     "Van Gogh"
    ],
    "title": "A Van Gogh painting expected to fetch $180 million at Sotheby’s in New York faces a last-minute challenge"
+  },
+  "f48bc77d8bb041f9": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/07/219/0/1500/750/644/322/60/0/cd0cc59_upload-1-4a39yoj14a5a-81cn4twq-xl-ac-sl1500.jpg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/quels-coffrets-dvd-et-blu-ray-offrir-pour-noel-2026-les-12-choix-du-monde_6821354_3246.html",
+   "published": "2026-12-13T06:00:01+00:00",
+   "rubrique": "ailleurs",
+   "score": 6,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "De Julien Duvivier à Philip Kaufman, en passant par Jean Renoir et Akira Kurosawa, les critiques cinéma de la rédaction proposent leur sélection de coffrets pour les fêtes de fin d’année.",
+   "tags": [
+    "Renoir"
+   ],
+   "title": "Quels coffrets DVD et Blu-ray offrir pour Noël 2026 ? Les 12 choix du « Monde »"
   },
   "f493a0ef975256d2": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
@@ -38329,7 +39117,7 @@
    "published": "2026-12-06T14:00:00+00:00",
    "rubrique": "ailleurs",
    "score": 8,
-   "sent": false,
+   "sent": true,
    "source": "AsiaOne.com",
    "summary": "",
    "tags": [
@@ -38430,7 +39218,7 @@
    "published": "2026-12-07T03:30:00+00:00",
    "rubrique": "ailleurs",
    "score": 8,
-   "sent": false,
+   "sent": true,
    "source": "The Business Times",
    "summary": "",
    "tags": [
@@ -39030,7 +39818,7 @@
    "published": "2026-12-12T09:24:05+00:00",
    "rubrique": "londres",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "The Art Insider",
    "summary": "",
    "tags": [
@@ -39257,6 +40045,20 @@
    "summary": "",
    "tags": [],
    "title": "Des expos pour zéro euro : découvrez le programme des sorties de décembre 2026 à Paris"
+  },
+  "fba7981d2f3c5e4f": {
+   "first_seen": "2026-12-14T00:43:02.808954+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNDI5dE02U3prenNQT3NWVmZjQ1lMUGZBOWpJUzJXNVJvekFqN3pscTVtd3FPbEViY3hHRUNXNDdvOUlleURqTTZDSGtwRjB6UzBJcWJGckI4cTMwQUhpZzlEZHp4NjdPck52ZXNKa2FwOU9ZUmlia2M2ZVBPbkpxaVkzMDNkTW85TTNRWml3cGVfeXcxZFY5akxKM3dCQjd4UGpaMg?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "rubrique": "londres",
+   "score": 1,
+   "sent": false,
+   "source": "Londonist",
+   "summary": "",
+   "tags": [],
+   "title": "Things To Do In London Between Christmas And New Year"
   },
   "fbb36b0ffc93cd30": {
    "first_seen": "2026-11-26T17:07:45.341254+00:00",
@@ -39851,6 +40653,7 @@
   202357,
   69697,
   26650,
-  20684
+  20684,
+  16584
  ]
 }
