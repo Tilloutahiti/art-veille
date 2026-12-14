@@ -73,38 +73,19 @@ Tout se règle dans `config.toml`, sans toucher au code :
 - **Sources** : ajouter un bloc `[[flux]]` (un flux RSS) ou `[[google_news]]` (une recherche)
 - **Volume** : `min_score` (plus haut = plus sélectif) et `max_par_rubrique`
 
-## Envoi à l'heure pile : cron-job.org
+## Envoi à l'heure pile
 
-GitHub déclenche ses tâches planifiées avec parfois **des heures de retard**. Pour un
-envoi à 18h00 pile, c'est le service gratuit **cron-job.org** qui lance le bot chaque
-mercredi à 17h50 : le bot prépare la lettre, puis l'envoie à 18h00. Une planification
-GitHub du mercredi reste en filet de sécurité ; elle n'envoie rien si la lettre de la
-semaine est déjà partie.
+GitHub déclenche ses tâches planifiées (`schedule`) avec parfois **des heures de retard**.
+Un **push**, lui, lance le bot tout de suite. Une tâche programmée Claude modifie donc le
+fichier `.send` chaque **mercredi à 17h35 (Londres)** : le bot prépare la lettre et
+l'œuvre, puis les envoie à **18h00 pile**.
 
-**1. Jeton GitHub** : github.com → Settings → Developer settings → Personal access tokens
-→ **Fine-grained tokens** → Generate new token.
-- Repository access : *Only select repositories* → `art-veille`
-- Permissions → Repository permissions → **Actions : Read and write**
-- Copie le jeton (`github_pat_...`).
-
-**2. cron-job.org** : crée un compte gratuit, puis **Create cronjob** :
-- URL : `https://api.github.com/repos/TillAlexanderHani/art-veille/actions/workflows/veille-art.yml/dispatches`
-- Planification : *Custom* → tous les **mercredis à 17:50**, fuseau **Europe/London**
-- Onglet **Advanced** :
-  - Request method : **POST**
-  - Headers :
-    - `Authorization` : `Bearer github_pat_...` (ton jeton)
-    - `Accept` : `application/vnd.github+json`
-    - `Content-Type` : `application/json`
-  - Request body : `{"ref":"main","inputs":{"mode":"digest-18h"}}`
-- Pour tester sans rien envoyer : mets d'abord le body
-  `{"ref":"main","inputs":{"mode":"check"}}`, clique sur **Test run** : la réponse doit
-  être **204** et un passage « check » apparaît dans l'onglet Actions. Remets ensuite
-  `digest-18h` et enregistre. (Un test en `digest-18h` enverrait une vraie lettre tout de
-  suite et bloquerait celle du mercredi suivant.)
-
-Pour changer le jour ou l'heure : modifie la planification sur cron-job.org, et
-l'heure `--send-at` dans `.github/workflows/veille-art.yml`.
+- Le planning GitHub du mercredi reste en filet de sécurité. Il n'envoie rien si la
+  lettre de la semaine est déjà partie.
+- Si `.send` contient une ligne qui commence par `test`, le bot fait seulement un aperçu,
+  enregistré dans `state/check.txt`.
+- Pour changer l'heure : modifie la tâche programmée, et `--send-at` dans
+  `.github/workflows/veille-art.yml`.
 
 ## Débogage
 
