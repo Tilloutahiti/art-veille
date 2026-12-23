@@ -1,4 +1,4 @@
-Test du déclenchement par push (2026-12-14 17:35 UTC)
+Test du déclenchement par push (2026-12-23 14:21 UTC)
   KO       The Guardian – Art    → 403 Client Error: Forbidden for url: https://www.theguardian.com/artanddesign/rss
   ok   61  The Art Newspaper  
   ok   10  Artnet News  
@@ -7,69 +7,65 @@ Test du déclenchement par push (2026-12-14 17:35 UTC)
   ok   10  Connaissance des Arts  
   ok   12  Beaux Arts Magazine  
   ok   20  Le Monde – Culture  
-  ok   60  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
-  ok   23  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
-  ok   60  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
-  ok   46  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
-  ok   57  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
-  ok   27  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
-  ok   57  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
-453 articles lus, 76 nouveaux.
+  ok   56  Google News  exhibition (Tate OR "National Gallery" OR "Royal Academy" OR Courtauld OR "V&A" OR Dulwich)
+  ok   26  Google News  London exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionist OR Degas OR Cezanne)
+  ok   51  Google News  exposition (Orsay OR Orangerie OR Marmottan OR "Fondation Louis Vuitton" OR "Jacquemart-André")
+  ok   52  Google News  exposition Paris (Monet OR "Van Gogh" OR Manet OR Gauguin OR impressionnisme OR Degas OR Cézanne)
+  ok   58  Google News  exposition ("Grand Palais" OR "Petit Palais" OR Louvre OR "Musée d'Art Moderne")
+  ok   15  Google News  (Christie's OR Sotheby's) (Monet OR "Van Gogh" OR Gauguin OR Impressionist) auction
+  ok   48  Google News  exhibition (Monet OR "Van Gogh" OR Manet OR Gauguin OR Impressionism)
+429 articles lus, 195 nouveaux.
 Gemini gemini-3.8-flash (recherche=True) : 429 en 0 s
 Gemini gemini-3.8-flash (recherche=True) : 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini gemini-3.8-flash (recherche=False) : 200 en 92 s
-Gemini gemini-3.8-flash : HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=119.99999112699999)
-Gemini : temps écoulé, on passe à la version simple.
-🎨 <b>Ta veille art · 14 déc.</b>
+Gemini gemini-3.8-flash (recherche=False) : 200 en 36 s
+Gemini gemini-3.8-flash (recherche=False) : 200 en 25 s
+🎨 <b>Ta veille art · 23 déc.</b>
 
 ⭐ <b>À ne pas manquer</b>
-<b>Orsay célèbre ses quarante ans en grand</b>
-• Le musée d&#x27;Orsay fête son quarantième anniversaire avec l&#x27;entrée exceptionnelle d&#x27;une œuvre majeure de Gustave Caillebotte dans ses collections.
-• L&#x27;institution a célébré l&#x27;événement lors d&#x27;une grande soirée festive organisée sous sa célèbre nef, au milieu des chefs-d&#x27;œuvre.
+<b>Monet célèbrera son centenaire à la Tate Modern</b>
+• La Tate Modern prépare une exposition majeure intitulée Running After Time pour marquer le centenaire de la mort de Claude Monet.
+• Tate Publishing publiera pour l&#x27;occasion une série inédite d&#x27;ouvrages consacrés au maître impressionniste.
 
-<b>Monet intime au musée de l&#x27;Orangerie</b>
-• À l&#x27;approche du centenaire de sa mort, l&#x27;Orangerie dévoile des photographies rares issues directement des archives familiales du peintre.
-• L&#x27;historien Philippe Piguet commente ces clichés d&#x27;archives pour explorer la vie quotidienne et le travail du maître à Giverny.
+<b>Saisie massive de milliers de faux tableaux en Belgique</b>
+• La justice belge a saisi jusqu&#x27;à 6 500 œuvres d&#x27;art dans le cadre d&#x27;un vaste coup de filet contre la contrefaçon.
+• Le réseau d&#x27;escroquerie écoulait notamment de fausses peintures attribuées à Claude Monet, Pablo Picasso et Salvador Dalí.
 
 🇬🇧 <b>Londres</b>
-• <b>Mary Cassatt à la National Portrait Gallery</b> — La grande figure impressionniste américaine fait l&#x27;objet d&#x27;une remarquable rétrospective de portraits à Londres.
-• <b>Monet réinventé sur Piccadilly Lights</b> — L&#x27;artiste numérique Refik Anadol rend hommage aux Nymphéas de Monet à travers une spectaculaire installation vidéo sur les écrans géants de Piccadilly.
+• <b>Renoir et l&#x27;amour à la National Gallery</b> — La National Gallery met à l&#x27;honneur les représentations tendres et lumineuses d&#x27;Auguste Renoir dans une exposition centrée sur le sentiment amoureux.
+• <b>Mary Cassatt à la National Portrait Gallery</b> — L&#x27;institution londonienne consacre une rétrospective à la peintre américaine Mary Cassatt pour souligner son rôle radical au cœur du groupe impressionniste.
 
 🇫🇷 <b>Paris</b>
-• <b>Un hiver avec Monet en podcast à Orsay</b> — Le réalisateur Cédric Klapisch et la conservatrice Sylvie Patry s&#x27;associent pour une série audio inédite plongeant dans l&#x27;univers du peintre.
-• <b>Monet et le passage du temps à l&#x27;Orangerie</b> — Une exposition thématique confronte les séries emblématiques de Monet pour sonder sa quête obsessionnelle de l&#x27;instant lumineux.
+• <b>Gustave Fayet à la Fondation Louis Vuitton</b> — Une exposition dévoile la collection pionnière de Gustave Fayet, amateur éclairé qui soutint Paul Gauguin et les maîtres post-impressionnistes.
+• <b>Monet et le mont Kolsås au musée Marmottan Monet</b> — Le musée parisien confronte les paysages d&#x27;hiver norvégiens de Claude Monet avec les créations du peintre Soriano.
+• <b>Histoires de familles au musée d&#x27;Orsay</b> — Le musée d&#x27;Orsay explore la sphère intime et les représentations familiales chez les artistes du XIXe siècle, d&#x27;Edgar Degas aux pionniers du cinéma.
 
 🌍 <b>Ailleurs dans le monde de l'art</b>
-• <b>Édouard Manet exposé à Tournai</b> — Le musée belge présente un ensemble rare de toiles de Manet à seulement une demi-heure de Lille.
-• <b>Claude Monet au Musée des beaux-arts de Montréal</b> — Le musée québécois rassemble une vaste sélection d&#x27;œuvres explorant l&#x27;obsession du maître pour les variations atmosphériques impossibles à capturer.
+• <b>Bonnard et Vuillard à Giverny</b> — Le musée des impressionnismes Giverny réunit Pierre Bonnard et Édouard Vuillard pour explorer leurs cadrages audacieux et leur complicité esthétique.
+• <b>De Monet à Matisse à Caumont</b> — L&#x27;hôtel de Caumont à Aix-en-Provence retrace l&#x27;émancipation de la couleur, depuis les touches impressionnistes jusqu&#x27;aux prémices du fauvisme.
 
 📅 <b>À noter</b>
-• Février 2027 : ouverture de la grande rétrospective Monet Painting Time à la Tate Modern de Londres.
+• Mary Cassatt: Radical Impressionist ouvrira ses portes à Londres le 11 mars 2027.
 
 🔨 <b>Les ventes de la semaine</b>
+<b>190 M$</b> · Vincent van Gogh
+provenance : Collection privée
+Cette adjudication historique a fait de la toile l&#x27;une des œuvres d&#x27;art les plus chères vendues aux enchères en 2026.
+
 <b>180 M$</b> · Vincent van Gogh
-Sotheby&#x27;s · provenance : Collection privée exceptionnelle
-Une adjudication spectaculaire qui confirme l&#x27;engouement historique du marché pour les chefs-d&#x27;œuvre absolus du maître post-impressionniste.
-
-<b>35 M£</b> · J.M.W. Turner, <i>Rome, from Mount Aventine (1835)</i>
-Sotheby&#x27;s Londres · provenance : Rosebery Collection
-Ce chef-d&#x27;œuvre du précurseur de l&#x27;impressionnisme établit un record mondial absolu pour l&#x27;artiste lors des ventes de maîtres anciens.
-
-<b>2,7 M€</b> · Katsushika Hokusai, <i>Sous la vague au large de Kanagawa (vers 1831)</i>
-Hôtel Drouot · provenance : Collection particulière
-Issu d&#x27;un des tout premiers tirages, ce tirage rarissime devient l&#x27;estampe japonaise la plus chère jamais vendue aux enchères.
+Maison de vente aux enchères · provenance : Héritiers d&#x27;un collectionneur juif spolié
+La vente programmée de ce chef-d&#x27;œuvre estimé à 180 millions de dollars est contestée par les ayants droit légitimes.
 
 <i>💬 Une remarque ? Réponds simplement à ce message.</i>
 ────────────────────────────────────────
-[photo] https://www.artic.edu/iiif/2/ef7560c5-2d0e-a2ea-bdf2-6ea2c60e2188/full/843,/0/default.jpg
+[photo] https://www.artic.edu/iiif/2/a67e56f3-b839-d9d5-a9d5-88986039902e/full/843,/0/default.jpg
 🖼 <b>L'œuvre de la semaine</b>
-<b>Young Girl Holding a Basket</b> (1891)
-Berthe Morisot
+<b>Susan in a Straw Bonnet</b> (c. 1883)
+Mary Cassatt
 
-This large-scale drawing is a study for the painting The Cherry Tree (1891, Musée Marmottan Monet, Paris). The model is Berthe Morisot’s niece, Jeanne Gobillard, who lifts a basket to gather fruit. The light passages of yellow pastel suggest patches of sunlight reflecting off her hat, hair, and dress. The pink paper Morisot used adds additional luminosity to this outdoor scene.
+Ce pastel sur papier figure une jeune femme de profil, vêtue de blanc et coiffée d&#x27;un chapeau de paille. Observez la virtuosité des hachures vaporeuses et le cadrage resserré, qui capturent avec une grande fraîcheur le jeu de la lumière naturelle sur les textures. Le modèle est Susan, une cousine de Mathilde Valet, la gouvernante de Mary Cassatt. Posant régulièrement pour elle au début des années 1880, elle illustre la prédilection de l’artiste américaine pour ses proches, loin des modèles professionnels d’atelier.
 
-<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/186319">voir en grand</a>
+<i>Art Institute of Chicago</i> · <a href="https://www.artic.edu/artworks/68384">voir en grand</a>
 ────────────────────────────────────────
