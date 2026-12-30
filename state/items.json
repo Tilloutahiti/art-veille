@@ -1088,6 +1088,20 @@
    ],
    "title": "A Tiny Monet With a Wild Backstory Just Fetched More Than 20 Times its Estimate at a Christie’s Day Sale"
   },
+  "04a3390ad9b4573e": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
+   "published": "2026-12-30T21:26:55+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "His ouster has intensified artists' demands for transparency in the Biennale's decision-making.",
+   "tags": [],
+   "title": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy"
+  },
   "04a7884f1a0011e1": {
    "first_seen": "2026-12-09T21:26:13.525232+00:00",
    "hint": "paris",
@@ -3419,6 +3433,24 @@
    "tags": [],
    "title": "Billie Holiday, légende du jazz condamnée pour détention de drogue en 1947, graciée à titre posthume par Donald Trump"
   },
+  "0da32d91f8b41538": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://media.beauxarts.com/uploads/2026/09/iris-in-situ--damien-perronnet-blok-design-group-art-digital-studio-sothebys-1300x975.jpg",
+   "link": "https://www.beauxarts.com/grand-format/van-gogh-monet-hokusai-les-records-de-ventes-aux-encheres-qui-ont-marque-2026/",
+   "published": "2026-12-30T16:00:00+00:00",
+   "rubrique": "marche",
+   "score": 11,
+   "sent": true,
+   "source": "Beaux Arts Magazine",
+   "summary": "De Van Gogh à la « revenge dress » de Lady Di en passant par …",
+   "tags": [
+    "Van Gogh",
+    "Monet",
+    "Hokusai"
+   ],
+   "title": "Van Gogh, Monet, Hokusai… Les records de ventes aux enchères qui ont marqué 2026"
+  },
   "0da744dff2ad0d03": {
    "first_seen": "2026-12-11T23:46:46.876465+00:00",
    "hint": "paris",
@@ -3707,20 +3739,6 @@
     "Van Gogh"
    ],
    "title": "Painting by van Gogh sells for record $190.4 million at Sotheby’s auction"
-  },
-  "0ef47f5e56be91da": {
-   "first_seen": "2026-12-24T14:07:27.889779+00:00",
-   "hint": "paris",
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uaGNOZ29sZWR1OHBXdW9Fc2hMNXVvMFExbThIMmJEX1VFSDBEOGFucmY1aUVjQ2x3WHhEQ1hSaVdRWTRKZDlXeExrdjh2VkZGNldOejVWY3RLbTN4NERraHBTbnViWFI2ZWF1T0Jn?oc=5",
-   "published": "2026-12-21T22:22:01+00:00",
-   "rubrique": "paris",
-   "score": 5,
-   "sent": false,
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "summary": "",
-   "tags": [],
-   "title": "Paris se prépare à une saison artistique exceptionnelle : les expositions et lieux incontournables à découvrir en 2026-2027"
   },
   "0ef6a12a2eb6fcae": {
    "first_seen": "2026-11-23T18:30:29.180963+00:00",
@@ -4758,7 +4776,7 @@
    "published": "2026-12-25T08:46:26+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -5068,7 +5086,7 @@
    "published": "2026-12-24T14:07:43+00:00",
    "rubrique": "paris",
    "score": 14,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -5166,7 +5184,7 @@
    "published": "2026-12-23T12:34:00+00:00",
    "rubrique": "londres",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "Time Out Worldwide",
    "summary": "",
    "tags": [],
@@ -5194,7 +5212,7 @@
    "published": "2026-12-28T10:11:17+00:00",
    "rubrique": "paris",
    "score": 15,
-   "sent": false,
+   "sent": true,
    "source": "deeparrival.com",
    "summary": "",
    "tags": [
@@ -5348,7 +5366,7 @@
    "published": "2026-12-24T13:30:00+00:00",
    "rubrique": "ailleurs",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -5977,20 +5995,6 @@
    "tags": [],
    "title": "Comment | If you think you know what AI art looks like, look again"
   },
-  "19263581587f98ee": {
-   "first_seen": "2026-12-24T14:07:27.889779+00:00",
-   "hint": "paris",
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkVLWFo4eGxaN3luREVOUEpSdl81SE9teHNXSC1LZzI2c2hCRDV2WmtsVHBDZENuQ3RsRlNkTVBYTEJTMmtIcjBIM0ZmMlc3V2tsUUFRRktHRHNqNFhSOXZLZVFOeTdzTGVIb3FNY1NaUnhGSFkzWk4zLXlyUlR3Q0lWWnpyQQ?oc=5",
-   "published": "2026-12-23T23:13:20+00:00",
-   "rubrique": "paris",
-   "score": 4,
-   "sent": false,
-   "source": "horticulture-abadie-pyrenees.com",
-   "summary": "",
-   "tags": [],
-   "title": "RER C : un incendie près du musée d’Orsay bloque la ligne"
-  },
   "1972964383697c4a": {
    "first_seen": "2026-11-19T15:54:45.036092+00:00",
    "hint": null,
@@ -6498,6 +6502,20 @@
     "Van Gogh"
    ],
    "title": "Vincent van Gogh painting auctioned for record €173.46m after dispute over Nazi era sale"
+  },
+  "1b897bf2c360fd73": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbU0weks2bTM2RmNNVkRrMUFpS2hPRUtSRGhVXzg2Q2RfcWh0bDNtMVpHcDNHcTV5SW9VSC1ray11NUwtb29UTUw1ZlY4S2ZVQzJMNjdTaWM1V0NzSmhOa2dwUWxWWnhLSWFLZWZpUmQ3N1BQNTlJQ0tCUHd5RnhzQkNnOFI5U1VfalItMDI0N3MxeGNvS041d3h3?oc=5",
+   "published": "2026-12-30T16:48:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews.com",
+   "summary": "",
+   "tags": [],
+   "title": "2026 Was a Year of Contrasts and Renewed Ambition Across Europe’s Various Art Scenes"
   },
   "1b8e4db722b973a7": {
    "first_seen": "2026-12-09T21:26:13.525232+00:00",
@@ -7528,7 +7546,7 @@
    "published": "2026-12-26T20:11:53+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Musée des beaux-arts de Montréal | MBAM",
    "summary": "",
    "tags": [
@@ -7601,7 +7619,7 @@
    "published": "2026-12-23T06:56:34+00:00",
    "rubrique": "londres",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Magzter",
    "summary": "",
    "tags": [
@@ -8352,6 +8370,20 @@
    "tags": [],
    "title": "En vidéo : Au musée des Arts décoratifs, un défilé grandiose pour célébrer 40 ans de mode en ses murs"
   },
+  "2458eaf8b90515ac": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://media.beauxarts.com/uploads/2026/12/une1280px-the_lady_shepenhor_the_hunterian_museum_glasgow_university.--wikimedia-commons-1300x975.jpg",
+   "link": "https://www.beauxarts.com/grand-format/des-momies-egyptiennes-retirees-de-musees-britanniques-en-labsence-de-consentement-des-defunts/",
+   "published": "2026-12-30T14:42:18+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Beaux Arts Magazine",
+   "summary": "Exposer des momies serait-il en passe de devenir tabou ? Au Royaume-Uni, plusieurs musées ont …",
+   "tags": [],
+   "title": "Des momies égyptiennes retirées de musées britanniques en « l’absence de consentement des défunts »"
+  },
   "246bb381d198f4ce": {
    "first_seen": "2026-12-09T21:26:13.525232+00:00",
    "hint": null,
@@ -8754,6 +8786,20 @@
    "tags": [],
    "title": "Kimberley artist’s world-premiere Wandjina spirit installation to glow on NGV’s Waterwall"
   },
+  "269fe5de2deb1711": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUDZlVHRaRmh5cW1EcnNhcHU1VV9uMGFaVFI3S2lISlNqRnFqdnU0dm41UkR4aHBNc3d1UzhIVDRmY0o2M2UwZklGeTNjcDZETVU3ZjE5YWliSHdmVGc5QXZuSkxrYUNSUFl1WS1MWVFFcmlyMnFuTXRxeG9CckxtdXVNRFFPd2c0SXE4d25xNkpPM1VIS05xVG16dVI?oc=5",
+   "published": "2026-12-24T13:32:00+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Arts in the City",
+   "summary": "",
+   "tags": [],
+   "title": "Exposition J. D. 'Okhai Ojeikere, Hairstyles au Jeu de Paume"
+  },
   "26ae21c5b36a7579": {
    "first_seen": "2026-11-25T17:27:19.008666+00:00",
    "hint": null,
@@ -8949,6 +8995,22 @@
    "summary": "The Palazzo Barberini will assemble more than 30 works by the Spanish grandmaster. \n The post  A Velázquez Feast Will Land in Rome Next Year  appeared first on  Artnet News .",
    "tags": [],
    "title": "A Velázquez Feast Will Land in Rome Next Year"
+  },
+  "27364a93c2d71b6a": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamtoOUxsZW8zYnBlVXBnVGw5blBRNTlvSVVaVnBhT0pMZmk5MU5yaHJTT0NWcnFCNmJWTFI1dWJOcGlsLUVIcDhSS3k3czhkWl92Q2ZkWW13d0dCMXV0RWUtZDdvQUhFbllaVXJNTEFQcHBucmpheVpaWks1bnBULS03RFUyemp0QkM5eUU3RjVTdw?oc=5",
+   "published": "2026-12-30T14:54:07+00:00",
+   "rubrique": "ailleurs",
+   "score": 8,
+   "sent": false,
+   "source": "Town Topics",
+   "summary": "",
+   "tags": [
+    "Manet"
+   ],
+   "title": "“Manet’s Bohémienne” Exhibit Coming to PU Art Museum"
   },
   "2788a7718bc84e52": {
    "first_seen": "2026-11-21T14:49:08.746885+00:00",
@@ -9399,6 +9461,20 @@
     "Van Gogh"
    ],
    "title": "$2B Auction Week Kicks Off With a Van Gogh Dispute"
+  },
+  "2975323fabb0fec2": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjJTeUVMbk56VjlRamgzQllEdnBjV19XMEMtbVpPNWxBeHVFMFVYaEY1SEMwU3FLclQwUnRNblkxQllqd3U5QVNFZGZGZ0hYMGlkRXVacm1Tb2hPMTI4WVdTSWZfVkcybERtSkNQMTM3S3drSFNCSUZQRVBxVFN4N0dCVnhYd0FBMUE3MERrZGFYbHhKZlIxNk01WdIBoAFBVV95cUxOV3NmYWRBQ0d5S2N5MlBXSGpLWTFXVUFiZ18ta1ZmY0Q4SFdablgxZWxPdVVaVXZhdWRwOWhDeUtoUU9xV3V4SzB1RTZFaWd2WVc5NUVCNVpRSWdCR1I2MFVYbTJ5d1NsWDNtMXJocGRFNFd2aUxVOG04dEQ5WWNpN0pOOXVFZXlvMTd5WHJpYllBWV94WEM1cGM3c1Y3X19Q?oc=5",
+   "published": "2026-12-30T07:00:00+00:00",
+   "rubrique": "londres",
+   "score": 4,
+   "sent": false,
+   "source": "Liverpool Echo",
+   "summary": "",
+   "tags": [],
+   "title": "Head of Tate Liverpool Jemima Pyne: 'We're not bringing beds into the office just yet'"
   },
   "2976c5b21234f1fb": {
    "first_seen": "2026-11-17T22:10:37.769936+00:00",
@@ -12230,7 +12306,7 @@
    "published": "2026-12-24T11:13:13+00:00",
    "rubrique": "londres",
    "score": 9,
-   "sent": false,
+   "sent": true,
    "source": "Secret London",
    "summary": "",
    "tags": [
@@ -12623,6 +12699,20 @@
    "summary": "",
    "tags": [],
    "title": "Setareh representing Harry Hugo Little"
+  },
+  "372529da0095046f": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://www.artnews.com/wp-content/themes/vip/pmc-artnews-2019/assets/public/lazyload-fallback.gif",
+   "link": "https://www.artnews.com/art-news/news/patrizia-sandretto-re-rebaudengo-madrid-museum-plan-revived-1234811935/",
+   "published": "2026-12-30T15:45:18+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "She has been trying to open an institution in the city since 2017.",
+   "tags": [],
+   "title": "Plans Revived for Major Madrid Museum from Collector Patrizia Sandretto Re Rebaudengo"
   },
   "372da97555e85a8f": {
    "first_seen": "2026-12-07T19:57:39.464800+00:00",
@@ -13632,7 +13722,7 @@
    "published": "2026-12-26T08:00:00+00:00",
    "rubrique": "marche",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "JournalStar.com",
    "summary": "",
    "tags": [
@@ -14571,6 +14661,20 @@
    "tags": [],
    "title": "London’s New Museum Needs a Better Reason to Exist"
   },
+  "3ff9c5aaa5969ca5": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://www.artnews.com/art-in-america/interviews/irving-norman-talia-heiman-san-jose-museum-of-art-1234812084/",
+   "published": "2026-12-30T20:24:28+00:00",
+   "rubrique": "ailleurs",
+   "score": 3,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "The painting is on view at the San Jose Museum of Art.",
+   "tags": [],
+   "title": "Irving Norman’s Tragically Timeless M.F.I. Complex Graces the Cover of Our Latest Issue"
+  },
   "3ffadffec10077e8": {
    "first_seen": "2026-12-16T17:25:29.520215+00:00",
    "hint": null,
@@ -15160,7 +15264,7 @@
    "published": "2026-12-24T20:46:26+00:00",
    "rubrique": "paris",
    "score": 14,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -16465,6 +16569,20 @@
    "tags": [],
    "title": "Exposition Willkommen im Paradies au Städel Museum de Francfort"
   },
+  "46da14ad45242908": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnpNWGN2Q1c4RVlsY25SNmxCUTVncVNiZ0FzS1FlOFpfWm1FQXFQTmVFY2Fzb3pKc3luaXBnMjVOemhLcnhLQjNHTkVnNTJwU2d6M05DSlNNVVpBZkdlVk5JNzhNVGdySVF6YjdOaG1ZOW9mWllYWDlaV25NOVUzcXNxNjJ1MVRQSGp5N3VVMTF0SFpQQlBHSkpn?oc=5",
+   "published": "2026-12-30T19:08:55+00:00",
+   "rubrique": "paris",
+   "score": 1,
+   "sent": false,
+   "source": "Le Dauphiné Libéré",
+   "summary": "",
+   "tags": [],
+   "title": "Les Nymphéas à voir au Musée de Grenoble"
+  },
   "46de3e51db2863fb": {
    "first_seen": "2026-12-24T14:07:27.889779+00:00",
    "hint": null,
@@ -16794,7 +16912,7 @@
    "published": "2026-12-24T13:30:00+00:00",
    "rubrique": "ailleurs",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -17109,6 +17227,22 @@
    "summary": "",
    "tags": [],
    "title": "Les belles expositions à voir à Paris : les immanquables à visiter d'urgence"
+  },
+  "49b39d73807647b7": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cdadec26_coree_1-tt-width-653-height-303-fill-0-crop-0-bgcolor-eeeeee.jpg",
+   "link": "https://www.connaissancedesarts.com/arts-expositions/paris/paris-15-expositions-a-voir-avant-quil-ne-soit-trop-tard-en-janvier-de-monet-a-warhol-11220110/",
+   "published": "2026-12-30T16:30:11+00:00",
+   "rubrique": "paris",
+   "score": 12,
+   "sent": true,
+   "source": "Connaissance des Arts",
+   "summary": "Avant que la nouvelle saison culturelle ne prenne le relais, il ne vous reste plus que quelques jours pour admirer les grands accrochages de l’hiver. De Mary Cassat à Andy Warhol, voici une sélection de 15 expositions parisiennes à rattraper de toute urgence. \n Cet article  Paris : 15 expositions à voir avant qu’il ne soit trop tard en janvier, de Monet à Warhol  est apparu en premier sur  Connaissance des Arts .",
+   "tags": [
+    "Monet"
+   ],
+   "title": "Paris : 15 expositions à voir avant qu’il ne soit trop tard en janvier, de Monet à Warhol"
   },
   "49bae7420e92451c": {
    "first_seen": "2026-12-12T22:30:37.582620+00:00",
@@ -17642,7 +17776,7 @@
    "published": "2026-12-29T22:17:00+00:00",
    "rubrique": "marche",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Mansion Global",
    "summary": "",
    "tags": [
@@ -18025,7 +18159,7 @@
    "published": "2026-12-29T05:11:45+00:00",
    "rubrique": "paris",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Ouest-France",
    "summary": "",
    "tags": [],
@@ -19504,22 +19638,6 @@
    "tags": [],
    "title": "180 chefs-d'œuvre d'une collection privée débarquent au Grand Palais"
   },
-  "534e7249686615f5": {
-   "first_seen": "2026-12-24T14:07:27.889779+00:00",
-   "hint": "paris",
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wYVh5SEVCb2xNV2taTVJ5cDN3OFYyV1lpLVFOd0VvMV8yN3hadW1zdHYyQzlORjRyMTUtSWUteTh6bk5NMDZicm55UHlTYmg1TTN4cUtqZFRLYkdkSnlzQ1hSNTBqR21hYWVFTGN0SQ?oc=5",
-   "published": "2026-12-23T10:51:13+00:00",
-   "rubrique": "paris",
-   "score": 13,
-   "sent": false,
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "summary": "",
-   "tags": [
-    "Monet"
-   ],
-   "title": "Giovanni Segantini enfin à l’honneur au Musée Marmottan Monet : une plongée dans les montagnes symbolistes"
-  },
   "5369ca6535fd1cba": {
    "first_seen": "2026-11-19T15:54:45.036092+00:00",
    "hint": null,
@@ -19535,6 +19653,20 @@
     "Cassatt"
    ],
    "title": "Van Gogh painting sells for record $190m at Sotheby’s following Nazi loot claims"
+  },
+  "538b5ff5a27f8713": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/30/1125/0/2486/1243/644/322/60/0/0b49cf3_upload-1-x9bouacwh7im-18-lucien-herve-secre-tariat-chandigarh-1955.jpg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/30/lucien-herve-le-photographe-amoureux-de-l-architecture_6826608_3246.html",
+   "published": "2026-12-30T15:30:08+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Le Pavillon populaire de Montpellier consacre une belle rétrospective à l’artiste, exilé hongrois installé à Paris qui a travaillé au côté de Le Corbusier.",
+   "tags": [],
+   "title": "Lucien Hervé, le photographe amoureux de l’architecture"
   },
   "53972058d8572a8c": {
    "first_seen": "2026-12-19T12:33:32.910474+00:00",
@@ -19622,6 +19754,22 @@
    "tags": [],
    "title": "Anne Truitt exhibition at the Museo Reina Sofía in Madrid"
   },
+  "53dc16230b3aa3e0": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tRHlzTzNEWnYwZURBVDI2aHNYeTlUWVQxT0NVb01aQWJhaGx3T0ZIWTZ5a3ZnMHpORWItQ1FTbDM5aUZobG9uUU9RdTEwRG5QRzd3eWZVeksyY1k5bUQ1clRfSjQ?oc=5",
+   "published": "2026-12-30T14:27:46+00:00",
+   "rubrique": "paris",
+   "score": 9,
+   "sent": false,
+   "source": "Paris Secret",
+   "summary": "",
+   "tags": [
+    "Monet"
+   ],
+   "title": "150 ans après Claude Monet, vous pourrez explorer les coulisses de la plus ancienne gare de Paris– et cette visite insolite ne coûte que 12 €"
+  },
   "53e2bd97528d458c": {
    "first_seen": "2026-12-16T02:29:17.815050+00:00",
    "hint": "paris",
@@ -19663,6 +19811,20 @@
    "summary": "",
    "tags": [],
    "title": "Sonia Boyce Gets Her First Tate Survey: 40 Years of Work at Tate Britain in 2027"
+  },
+  "541a72dd5401378f": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.artnet.com/multimedia/favorite-episodes-the-art-angle-2026-2829576",
+   "published": "2026-12-30T22:34:15+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Artnet News",
+   "summary": "From a history of how Raphael made the Renaissance, to Trevor Paglen's 'Society of the Psyop,' it was a big year on the Art Angle podcast. \n The post  Our Favorite Episodes of the Art Angle in 2026  appeared first on  Artnet News .",
+   "tags": [],
+   "title": "Our Favorite Episodes of the Art Angle in 2026"
   },
   "5438ca19c2650381": {
    "first_seen": "2026-12-28T16:58:40.473872+00:00",
@@ -19731,7 +19893,7 @@
    "published": "2026-12-26T07:41:15+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "stupidDOPE",
    "summary": "",
    "tags": [
@@ -21857,6 +22019,20 @@
    "tags": [],
    "title": "Full Throttle at the NGA: Car Art Exhibition in Canberra"
   },
+  "5e76a4a60a0566f0": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjAxc2tBY2liWk0xR2xuOURsMlhGV1YxVThWTG44aGxVNDRSbUVIWG1GdEtRMTQ5b2hCUjBUU2lyQnZCUm4zNmlwT1JCOXM2ajFnUDQyY0ZkNG1YVk1LUVZRU2xJTENudUtZQkthdjIwNVc4U09XbTA0dWxSNFpJd3hSRW0wcF83cXdvcHB2aVhENEFFM2xwRTRLZ2N5ZzMtTm1rSHBYdnhTXzVkSHc?oc=5",
+   "published": "2026-12-24T13:54:27+00:00",
+   "rubrique": "ailleurs",
+   "score": 3,
+   "sent": false,
+   "source": "Arts in the City",
+   "summary": "",
+   "tags": [],
+   "title": "Graciela Iturbide exhibition. Eyes to fly with at the Henri Cartier-Bresson Foundation"
+  },
   "5e97538135b2844b": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
    "hint": "paris",
@@ -22362,7 +22538,7 @@
    "published": "2026-12-24T13:33:00+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -24182,7 +24358,7 @@
    "published": "2026-12-26T07:55:00+00:00",
    "rubrique": "londres",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "ArmInfo",
    "summary": "",
    "tags": [],
@@ -24402,20 +24578,6 @@
     "Bonnard"
    ],
    "title": "Bonnard, Cranach, Canaletto : en 2027, 180 chefs-d’œuvre jamais vus à Paris vont envahir le Grand Palais"
-  },
-  "69eebb308c2b96aa": {
-   "first_seen": "2026-12-30T14:33:16.809529+00:00",
-   "hint": "paris",
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02S09YSmU1Y1h6OGJyUUVnOVhqOUdkNnR5blZWNTMzcjBQVmVjZm1MOXF4N2RxNnRRNWF3MHFxV21wTjZvR0RFQXRBSVQ1bi11U3k5VUF2RHNtQ1BqcHpnMW8wc2sxM1hnazZEWWJ6ZGw?oc=5",
-   "published": "2026-12-27T18:42:47+00:00",
-   "rubrique": "paris",
-   "score": 5,
-   "sent": false,
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "summary": "",
-   "tags": [],
-   "title": "Expositions à ne pas manquer dans le 16e arrondissement de Paris - Sélection 2026"
   },
   "69fb74a06a7a1430": {
    "first_seen": "2026-12-11T23:46:46.876465+00:00",
@@ -27003,7 +27165,7 @@
    "published": "2026-12-26T22:20:51+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "stupidDOPE",
    "summary": "",
    "tags": [
@@ -27189,6 +27351,24 @@
    "tags": [],
    "title": "Exposition à Paris : un dialogue envoûtant entre l’art médiéval et les sculptures abstraites de l’Américaine Kennedy Yanko à la Cité de l’architecture"
   },
+  "75fda5ba6ea40b17": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGRPVldTUjByZ0thRzA2c3VBTFNsVXFaSGJBTkxZM19hdkNRXzFKTUZDeXpiZWFLUng1SzV3dUJPaHZqWG4wcXZsakhUU1hSb09ScXR3UVIwaVhaODhKb01FcUFrb2VDMTk5UUFMNW5zWEc5TFczX3o5blYyNGNDc3V1SFZURDZXVV9fbXdwMGU5U0NGRTM2UEtQWWF4UjNEQzdneW5LZ0F2b1R3MXVOTzZhR2pmZ1lB?oc=5",
+   "published": "2026-12-30T16:00:00+00:00",
+   "rubrique": "marche",
+   "score": 11,
+   "sent": true,
+   "source": "Beaux Arts Magazine",
+   "summary": "",
+   "tags": [
+    "Van Gogh",
+    "Monet",
+    "Hokusai"
+   ],
+   "title": "Van Gogh, Monet, Hokusai… Quelles sont les œuvres les plus chères vendues aux enchères en 2026 ?"
+  },
   "76130d1897f832cb": {
    "first_seen": "2026-12-16T02:29:17.815050+00:00",
    "hint": "londres",
@@ -27269,7 +27449,7 @@
    "published": "2026-12-24T13:22:00+00:00",
    "rubrique": "paris",
    "score": 15,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -27665,6 +27845,20 @@
     "Cezanne"
    ],
    "title": "Conférence : \"Fous de Cézanne, Cézanne et nous au Grand Palais\" par Sylvaine Joy"
+  },
+  "7845bc550b0fcd55": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://www.artnews.com/list/art-news/news/year-in-review-2026-european-art-scenes-1234811948/",
+   "published": "2026-12-30T16:48:45+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "A look back at the developments and openings that defined the year.",
+   "tags": [],
+   "title": "2026 Was a Year of Contrasts and Renewed Ambition Across Europe’s Various Art Scenes"
   },
   "7865cda8ac917b6d": {
    "first_seen": "2026-12-05T15:48:18.552614+00:00",
@@ -28138,7 +28332,7 @@
    "published": "2026-12-28T22:54:49+00:00",
    "rubrique": "paris",
    "score": 10,
-   "sent": false,
+   "sent": true,
    "source": "Musée d'Orsay",
    "summary": "",
    "tags": [
@@ -29250,6 +29444,20 @@
    "tags": [],
    "title": "Auction Houses Chase Younger Collectors With Pop Culture, Diamonds, and Film-Style Marketing"
   },
+  "7ec0282ad20b6c18": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.artnet.com/art-world/re-air-roberta-smith-still-has-notes-2850927",
+   "published": "2026-12-30T20:03:10+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Artnet News",
+   "summary": "Roberta Smith is the exemplar of popular art criticism. For almost four decades, Smith was a familiar voice on the arts pages of the New York Times, serving for many of those years as co-lead art critic. Both feared and revered, she is known above all for close looking, precise description, and a style that’s […] \n The post  Re-Air: Roberta Smith Still Has Notes  appeared first on  Artnet News .",
+   "tags": [],
+   "title": "Re-Air: Roberta Smith Still Has Notes"
+  },
   "7ed8dd8c3398a8ed": {
    "first_seen": "2026-12-05T15:48:18.552614+00:00",
    "hint": "paris",
@@ -29373,7 +29581,7 @@
    "published": "2026-12-26T07:00:00+00:00",
    "rubrique": "paris",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Charente Libre",
    "summary": "",
    "tags": [
@@ -29797,6 +30005,22 @@
    "summary": "Après plusieurs mois de débats, et le succès d’un titre chanté par un personnage créé par l’IA, la Corée du Sud va passer le cap à partir du 4 janvier.",
    "tags": [],
    "title": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA"
+  },
+  "815b134e13d56a2e": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS3kwbjFoVTRNbzB1TEt5NjZGV3MySmFjQzUzOTljejhySVhUb184Y1BFSjRwMlpEWElDRXhwWkdxV2s3d3g1aVBNQTdaZUFzMTlQZUxmNW4wVWxsTWY3MnhBdFA4LU5acWVDeExqd3NMUG9YZHREaUdXSVJteHVuX2ZJaG1Lc3BITDlHaUdsSXA5bUtWZWhkclI4ZjJfclZneVMwcVI0eFJMd29KUnZUc2xNVVNmYnAtLUF1dUlYSU9tQ0pMTGd0U3lXOVExSV9tUTRVUG1DTjNuZDEzUzhWUmNROW9xMGxHLXc?oc=5",
+   "published": "2026-12-30T16:30:11+00:00",
+   "rubrique": "paris",
+   "score": 12,
+   "sent": true,
+   "source": "Connaissance des Arts",
+   "summary": "",
+   "tags": [
+    "Monet"
+   ],
+   "title": "Paris : 15 expositions à voir avant qu’il ne soit trop tard en janvier, de Monet à Warhol"
   },
   "8160c7fad38f6538": {
    "first_seen": "2026-11-18T15:50:40.487788+00:00",
@@ -30530,6 +30754,20 @@
    "summary": "",
    "tags": [],
    "title": "V&A East Storehouse unveils 30 Years of MOBO display celebrating British music heritage"
+  },
+  "846281e443c2314c": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://www.artnews.com/art-news/market/2026-what-the-art-market-recovery-really-looked-like-1234812145/",
+   "published": "2026-12-30T20:49:21+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "After several years of hand-wringing, there are legitimate reasons to feel good about the art business again.",
+   "tags": [],
+   "title": "Love, but Verify: What the Art Market Recovery Really Looked Like in 2026"
   },
   "846a3529872fbb92": {
    "first_seen": "2026-11-26T17:07:45.341254+00:00",
@@ -31627,6 +31865,20 @@
    ],
    "title": "Monet’s ‘Water Lilies’ still challenge the eye 100 years after his death"
   },
+  "88d2a8c41b46d58e": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmN5aEFVVzBnZERicEswUEJES1dlWTRsSldaZGthN0RFMGlSM1RhenZrbURHemhKNlh3bUFVajN0T3hHUW1fYUZGUDJlSGpLdXl2T3JIOGtJWG9QM3p0dV9JVEVTMzg2RkhZS1VzS1hrQ1E2eGp4eFdIdlhoTFY2V0lZT1Z3LXdvaGtv?oc=5",
+   "published": "2026-12-30T19:26:00+00:00",
+   "rubrique": "paris",
+   "score": 5,
+   "sent": false,
+   "source": "Cosmopolitan.fr",
+   "summary": "",
+   "tags": [],
+   "title": "Lady Diana, Billie Holiday, Marcel Duchamp... Les 8 expositions qui vont faire parler d'elles à Paris en 2027"
+  },
   "88d732c63613ace7": {
    "first_seen": "2026-11-25T17:27:19.008666+00:00",
    "hint": null,
@@ -31912,7 +32164,7 @@
    "published": "2026-12-24T13:15:00+00:00",
    "rubrique": "paris",
    "score": 6,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [],
@@ -32769,6 +33021,20 @@
    "tags": [],
    "title": "Cinq podcasts sur la sexualité à glisser dans la playlist de votre adolescent"
   },
+  "8f00f9e584cf0d28": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/16/564/0/5965/2982/644/322/60/0/bfff4c8_upload-1-jaeu3bgpd712-cie-lavolige-appel-foret2.jpg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/30/l-appel-de-la-foret-la-compagnie-la-volige-redonne-toute-sa-sauvagerie-au-recit-de-jack-london_6826602_3246.html",
+   "published": "2026-12-30T15:00:07+00:00",
+   "rubrique": "londres",
+   "score": 1,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Une surprenante et envoûtante épopée, librement adaptée du célèbre roman d’aventures.",
+   "tags": [],
+   "title": "« L’Appel de la forêt » : la compagnie La Volige redonne toute sa sauvagerie au récit de Jack London"
+  },
   "8f019fb6c94bbaf5": {
    "first_seen": "2026-12-09T21:26:13.525232+00:00",
    "hint": null,
@@ -33491,6 +33757,20 @@
    "tags": [],
    "title": "Tate Liverpool to reopen with Surrealism survey after two-year delay"
   },
+  "91ba4630c497164b": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLTdmemI5cEh3X1E5dXBlQXh1VFdTTkxzcHZMWDZjZUQxbUJYOXZoOEk3c3lWRWR5azFWMFY3UndXSzJ5clJtMU5PNXhfWHAzWmhCQWl6blpqUS1Xd0dUYzRTV3pHTnQtb2VJT1hkcWlNUDVzZlo5bzF4Vk13VDUwYzRldy1ZdWdVV2RoTkFUR0VaTmtMcjNaTlFDbDBRdkczeG1hUWRaQzVCRTN6eTdDdQ?oc=5",
+   "published": "2026-12-30T21:45:35+00:00",
+   "rubrique": "londres",
+   "score": 7,
+   "sent": false,
+   "source": "The Taiwan Times",
+   "summary": "",
+   "tags": [],
+   "title": "TFAM to Lend Qi Baishi and Liu Kuo-song Works for 2027 Tate Exhibition"
+  },
   "91c8cdb97c4f1c4f": {
    "first_seen": "2026-12-23T17:35:56.307490+00:00",
    "hint": "londres",
@@ -33740,7 +34020,7 @@
    "published": "2026-12-23T15:14:23+00:00",
    "rubrique": "marche",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "The Georgetowner",
    "summary": "",
    "tags": [
@@ -34266,6 +34546,20 @@
    "summary": "Our running list of every national pavilion announced so far.  \n The post  Which Artists Are Headed to the 2028 Venice Biennale?  appeared first on  Artnet News .",
    "tags": [],
    "title": "Which Artists Are Headed to the 2028 Venice Biennale?"
+  },
+  "958538e4cb2c5666": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/23/1845/0/4480/2240/644/322/60/0/057f5e6_upload-1-iiiyq6lphfx1-261218jbalague-lemonde-herve-002.jpg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/30/judith-elkan-herve-gardienne-de-la-memoire-du-photographe-lucien-herve-il-s-interessait-a-l-architecture-en-tant-que-projet-politique-philosophique_6826621_3246.html",
+   "published": "2026-12-30T17:00:09+00:00",
+   "rubrique": "ailleurs",
+   "score": 3,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "La veuve centenaire de l’artiste continue de se mobiliser afin que, à travers le monde, des expositions montrent le travail de son mari. Une rétrospective lui est consacrée au Pavillon populaire de Montpellier.",
+   "tags": [],
+   "title": "Judith Elkan-Hervé, gardienne de la mémoire du photographe Lucien Hervé : « Il s’intéressait à l’architecture en tant que projet politique, philosophique »"
   },
   "95865e58453d9d2d": {
    "first_seen": "2026-11-17T22:10:37.769936+00:00",
@@ -35359,6 +35653,20 @@
    "tags": [],
    "title": "Exposition Rêver l'Antiquité. Une odyssée du décor depuis 1850 au musée des Arts décoratifs"
   },
+  "99d1d1c124b64f17": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://www.artnews.com/art-news/market/sharjah-museum-reopens-art-centrals-curators-industry-moves-1234812153/",
+   "published": "2026-12-30T20:53:39+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "Happy (Almost) New Year! Here's who's moving and shaking in the art world this week.",
+   "tags": [],
+   "title": "Sharjah Museum Reopens, Art Central’s Curators, and More: Industry Moves for December 30, 2026"
+  },
   "99dba96c17166e9e": {
    "first_seen": "2026-12-03T07:54:21.474154+00:00",
    "hint": "londres",
@@ -35836,7 +36144,7 @@
    "published": "2026-12-28T04:29:08+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "ArtDaily",
    "summary": "",
    "tags": [
@@ -36318,6 +36626,20 @@
    "summary": "La galerie Martel, dans le 10ᵉ arrondissement de Paris, met en exergue une sélection de couvertures du célèbre magazine américain, que la directrice artistique, Françoise Mouly, a ouvert aux artistes internationaux comme Jacques Tardi, Lorenzo Mattotti ou Richard McGuire.",
    "tags": [],
    "title": "« The New Yorker », catalyseur de l’humour visuel chic et sophistiqué"
+  },
+  "9da2cccb7b66658d": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://www.artnews.com/list/art-news/news/album-covers-by-artists-1234812001/",
+   "published": "2026-12-30T19:42:38+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "See good ones for Sunn O))), Kurt Vile, Space Afrika, The Strokes, Hildur Guðnadóttir, and Interpol.",
+   "tags": [],
+   "title": "6 Significant Album Covers by Artists in 2026"
   },
   "9da2f0255bd6fdbc": {
    "first_seen": "2026-11-17T22:10:37.769936+00:00",
@@ -37057,6 +37379,20 @@
     "Van Gogh"
    ],
    "title": "Don McLean, chanteur folk américain auteur de l’emblématique « American Pie », est mort à 81 ans"
+  },
+  "a111ee57dee6f6d5": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/30/1093/0/2362/1181/644/322/60/0/69c8975_upload-1-gsasyjnsjzbv-opaleplus-opale2229-06.jpg",
+   "link": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html",
+   "published": "2026-12-30T22:42:55+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Elle avait obtenu le prix Femina en 1991 pour son roman « Deborah et les anges dissipés ». Elle est morte le 29 décembre à l’âge de 77 ans.",
+   "tags": [],
+   "title": "Paula Jacques, les livres, la radio et l’Egypte au cœur"
   },
   "a1235e0ceb7e38e9": {
    "first_seen": "2026-12-23T17:35:56.307490+00:00",
@@ -38831,7 +39167,7 @@
    "published": "2026-12-27T08:00:00+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "Pixidia",
    "summary": "",
    "tags": [
@@ -38861,7 +39197,7 @@
    "published": "2026-12-30T12:08:00+00:00",
    "rubrique": "londres",
    "score": 10,
-   "sent": false,
+   "sent": true,
    "source": "The Guardian",
    "summary": "",
    "tags": [
@@ -40869,6 +41205,20 @@
    "tags": [],
    "title": "Michael Caine en images, après la mort de l’acteur britannique doublement oscarisé"
   },
+  "aff6c461a893cf30": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkZTVzBpMTZBbWp1bzJmc1hicjg0YnVVamZJV2gwdUJuQVlweGZnQ3JEbHN6amtfd0J5NFltMi15djZQMlZGbkJ3dlM0WF9iTDMtdkNZVWxibW9OdFJUY3dCT210czd3Nm4tWm9MU3kxRnNuc1pzNUtTb3NVdEZEc1M3bTloNDhnbk8taktxeV9fY1k?oc=5",
+   "published": "2026-12-30T11:13:38+00:00",
+   "rubrique": "paris",
+   "score": 4,
+   "sent": false,
+   "source": "Info-lux.com",
+   "summary": "",
+   "tags": [],
+   "title": "Musée imaginaire d’Oli au Grand Palais : on fouille, on renifle et on rappe (et on a le droit)"
+  },
   "b013e551b992801c": {
    "first_seen": "2026-12-11T23:46:46.876465+00:00",
    "hint": "paris",
@@ -41785,7 +42135,7 @@
    "published": "2026-12-23T18:10:09+00:00",
    "rubrique": "marche",
    "score": 5,
-   "sent": false,
+   "sent": true,
    "source": "ARTnews",
    "summary": "Institutions like MoMA and the Centre Pompidou and companies including Artnet and Kalshi got in bed together in 2026. Will the marriages last?",
    "tags": [],
@@ -43159,7 +43509,7 @@
    "published": "2026-12-25T13:48:00+00:00",
    "rubrique": "londres",
    "score": 4,
-   "sent": false,
+   "sent": true,
    "source": "Armenpress",
    "summary": "",
    "tags": [],
@@ -43875,6 +44225,20 @@
    "summary": "",
    "tags": [],
    "title": "Le Musée de la Romanité prolonge son expo \"l'art romain du Louvre\""
+  },
+  "bc26d29556e73de9": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SemVIZk5RNXljbndHanFoWml4eDNsZHVlcGlUTTNhLWhZcHMzUjFTQUNxS2stZUN1dWJ0OTBaV0hkTG9xQXFCWVd3a2dnaUFNSVdZNFo3SWlVTGpERG1CcEdaRXdqOG1aWG5DOVJQSXJCUVRTQ1E?oc=5",
+   "published": "2026-12-28T14:48:04+00:00",
+   "rubrique": "paris",
+   "score": 2,
+   "sent": false,
+   "source": "Beaux Arts Magazine",
+   "summary": "",
+   "tags": [],
+   "title": "Derniers jours ! Ces expos qui finissent bientôt à Paris (et qui sont à voir)"
   },
   "bc28f94b4906962a": {
    "first_seen": "2026-12-07T19:57:39.464800+00:00",
@@ -45290,6 +45654,22 @@
    "tags": [],
    "title": "Avec « J’attends peu, j’aspire à beaucoup » au Théâtre 13 à Paris, la dystopie est une course d’endurance"
   },
+  "c24ae0bea6642969": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.artnet.com/art-world/art-bites-le-reve-picasso-steve-wynn-2803430",
+   "published": "2026-12-30T12:00:43+00:00",
+   "rubrique": "ailleurs",
+   "score": 3,
+   "sent": false,
+   "source": "Artnet News",
+   "summary": "Steve Wynn accidentally damaged the priceless painting a day before he was supposed to sell it. \n The post  The Time a Casino Mogul Put His Elbow Through a $139M Picasso  appeared first on  Artnet News .",
+   "tags": [
+    "Picasso"
+   ],
+   "title": "The Time a Casino Mogul Put His Elbow Through a $139M Picasso"
+  },
   "c252c0744ae22b3e": {
    "first_seen": "2026-12-18T13:03:10.422080+00:00",
    "hint": null,
@@ -45326,7 +45706,7 @@
    "published": "2026-12-25T13:36:00+00:00",
    "rubrique": "londres",
    "score": 7,
-   "sent": false,
+   "sent": true,
    "source": "Armenpress",
    "summary": "",
    "tags": [],
@@ -45380,7 +45760,7 @@
    "published": "2026-12-24T13:44:00+00:00",
    "rubrique": "paris",
    "score": 15,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -45707,7 +46087,7 @@
    "published": "2026-12-29T02:45:48+00:00",
    "rubrique": "paris",
    "score": 12,
-   "sent": false,
+   "sent": true,
    "source": "www.francetelevisions.fr",
    "summary": "",
    "tags": [
@@ -47982,6 +48362,23 @@
    "tags": [],
    "title": "After ‘Grave Misstep,’ Pioneer Works to Donate Palantir Cash to Two Nonprofits"
   },
+  "cd9cde461601c1cf": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGwxcldzTXBHZUw2dzZ3Q3VWcFJiYnhUR2ZOeTVqMk9raUgxeGdxS09kSnJzRFBhY1hJTzNaeU8xSkExcmhvcHN2aWZ3amFwNC1DUnp2M18tbnZuRVFXMDZaWHZTOFo1eWtRUXBHaEdMUGtUV19peWdKY1ZCQmNBaEtKTHRjUlRzbWJTNjVWQVFPcVJ6bVhXdHNzbFNFSmJheXYzeTVESlUzQm9aOHZuaWtfZ1lVeUFzTjRLVWQ3N1lWSUVLVVJnX0hR?oc=5",
+   "published": "2026-12-30T20:30:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 9,
+   "sent": true,
+   "source": "Gazeta Express",
+   "summary": "",
+   "tags": [
+    "Monet",
+    "Rembrandt"
+   ],
+   "title": "From Monet and Rembrandt to Bauhaus: The 30 most important art and architecture events in 2027"
+  },
   "cda27ae91ce44d6d": {
    "first_seen": "2026-12-25T14:04:48.225564+00:00",
    "hint": null,
@@ -48113,6 +48510,20 @@
     "Van Gogh"
    ],
    "title": "Van Gogh painting with ‘complex Nazi-era history’ sells for record £145m at auction"
+  },
+  "ce30ff1b3e96efa0": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://www.artnews.com/art-news/news/saatchi-gallery-reports-loss-2025-financial-uncertainty-1234811958/",
+   "published": "2026-12-30T17:56:51+00:00",
+   "rubrique": "londres",
+   "score": 3,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "An auditor warned that the gallery’s debts and declining income may hinder \"the company’s ability to continue.\"",
+   "tags": [],
+   "title": "Saatchi Gallery Reports More Than $4.6 M. in Losses in 2025 Amid Financial ‘Uncertainty’"
   },
   "ce4ec8185baddb90": {
    "first_seen": "2026-11-19T15:54:45.036092+00:00",
@@ -50017,7 +50428,7 @@
    "published": "2026-12-24T06:00:04+00:00",
    "rubrique": "ailleurs",
    "score": 0,
-   "sent": false,
+   "sent": true,
    "source": "Beaux Arts Magazine",
    "summary": "Trésors antiques exhumés des profondeurs de la Méditerranée ou des sables d’Égypte, cités oubliées révélant …",
    "tags": [],
@@ -50709,7 +51120,7 @@
    "published": "2026-12-29T17:07:47+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Le Bonbon",
    "summary": "",
    "tags": [
@@ -50774,6 +51185,20 @@
    "summary": "",
    "tags": [],
    "title": "Présence de médiateurs dans l’exposition André Derain. L’art est un jeu Troyes – 20 décembre 2026"
+  },
+  "db31197231a47de7": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNalB2cklvbVUzNjRwR3lPczdhUWwzaEpPVEZsZXdLQkdTaDdFMTZ0WG40Y3B5UHhFSEpfWFQxeWY4X3hGUkJxRGk4TE5JWEhKaEFSd0VCWU4xaTNXaWVGQk1XZG9IaHByNU1MajM0Ymcyd3FOZjhTVlpGTnlkclQ5OXhTVXNlSVU0Y3M2WGtLOXlLZnh0RWNGeWNWcVlLX2lld25DU2ctdW5fUlA0?oc=5",
+   "published": "2026-12-30T22:30:00+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Arts in the City",
+   "summary": "",
+   "tags": [],
+   "title": "Musée des Beaux-Arts de Reims : réouverture fin juin 2027, chantier ouvert gratuitement les 9 et 10 janvier"
   },
   "db4316cd15a83b5e": {
    "first_seen": "2026-12-08T18:51:26.896537+00:00",
@@ -51323,7 +51748,7 @@
    "published": "2026-12-24T13:30:00+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -52937,7 +53362,7 @@
    "published": "2026-12-30T11:41:23+00:00",
    "rubrique": "londres",
    "score": 5,
-   "sent": false,
+   "sent": true,
    "source": "London x London",
    "summary": "",
    "tags": [],
@@ -53303,7 +53728,7 @@
    "published": "2026-12-28T08:34:00+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Taiwan News",
    "summary": "",
    "tags": [
@@ -54060,6 +54485,20 @@
    "tags": [],
    "title": "Belgian forgery investigators seize thousands of artworks"
   },
+  "e9260c348f5cc468": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "paris",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVBzSl9wSmdILTZXQWViMVZ5S2Y4LVg2UDdOVzV3ejdmT0twOVRZaDR2R1FJQ2cwdFprLTgySkRGVnVzZHVUR2VsNkdaaFVEU3NPUmh5ci1VTzY4WF9XUE45dkU0TDVQejVrX1N4cDA1RDVUZWR6RmE1RnVZMExwNG1vZmhoYngtM3JOdkJWUGlBRmRWM2sw?oc=5",
+   "published": "2026-12-30T19:56:14+00:00",
+   "rubrique": "paris",
+   "score": 7,
+   "sent": false,
+   "source": "jds.fr",
+   "summary": "",
+   "tags": [],
+   "title": "Exposition : L'art romain du Louvre. Un monde d'images, Exposition à Nîmes : dates, horaires, tarifs"
+  },
   "e937bdebe760fbf2": {
    "first_seen": "2026-12-23T17:35:56.307490+00:00",
    "hint": "paris",
@@ -54600,6 +55039,20 @@
    "tags": [],
    "title": "Forum: BTS pop-up at National Gallery blurs boundaries between high and pop culture perfectly"
   },
+  "eb3fc1a34049bac9": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/30/1181/0/2362/1181/644/322/60/0/e9cd97f_upload-1-x3v97lsuymxz-opale-photo-opale12762-34.jpg",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/30/paula-jacques-ecrivaine-et-ancienne-voix-de-france-inter-est-morte-a-l-age-de-77-ans_6826626_3246.html",
+   "published": "2026-12-30T17:22:34+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "Connue pour ses romans, elle gagna le prix Femina en 1991 pour son livre intitulé « Déborah et les anges dissipés », avant d’entrer au jury de ce prix.",
+   "tags": [],
+   "title": "Paula Jacques, écrivaine et ancienne voix de France Inter, est morte à l’âge de 77 ans"
+  },
   "eb53aa4b0fc7e438": {
    "first_seen": "2026-12-17T13:30:11.668738+00:00",
    "hint": null,
@@ -54917,20 +55370,6 @@
    "summary": "",
    "tags": [],
    "title": "Sword Napoleon carried into battle on his path to emperor sells for $3.4 million in Paris"
-  },
-  "ecf4cc06663cc66a": {
-   "first_seen": "2026-12-26T13:28:22.317733+00:00",
-   "hint": "paris",
-   "image": null,
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByVjM4T2dTRTAweWttd2tzdnVCZkxXS2ZVYUoyN1R4WjZTOVhDWUlVeldCdWhmY1g1TmF4djFaTE1RSG5xTHY2NkZfUVpjaFNkckhkLVE4NUYzS3pQNVNXd1p1UTh6RG5sZHlMREZmQQ?oc=5",
-   "published": "2026-12-20T17:41:16+00:00",
-   "rubrique": "paris",
-   "score": 5,
-   "sent": false,
-   "source": "horticulture-abadie-pyrenees.com",
-   "summary": "",
-   "tags": [],
-   "title": "5 expositions photographiques à ne pas manquer à Paris cet été"
   },
   "ecf512142c2da2c6": {
    "first_seen": "2026-12-30T14:33:16.809529+00:00",
@@ -55332,6 +55771,20 @@
     "Cezanne"
    ],
    "title": "Van Gogh, Manet et Cézanne en XXL dans les rues de Paris"
+  },
+  "ee8df3f6fd35fac7": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://www.artnews.com/wp-content/themes/vip/pmc-artnews-2019/assets/public/lazyload-fallback.gif",
+   "link": "https://www.artnews.com/art-news/news/2026-the-year-conspiracy-came-to-the-museum-1234812090/",
+   "published": "2026-12-30T21:02:19+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "Conspiracists, activists, and the president all wanted the same thing: institutional authority.",
+   "tags": [],
+   "title": "2026 Was the Year Conspiracies Came to Museums"
   },
   "ee9d6c6df3e98cb3": {
    "first_seen": "2026-11-26T17:07:45.341254+00:00",
@@ -56112,6 +56565,20 @@
    "tags": [],
    "title": "Lubaina Himid Installation Vandalized, Christie’s Closing 2026 with $8.6 B. Global Sales, Pierre-Olivier Costa Ousted from Marseille Museum, and More: Morning Links for December 11, 2026"
   },
+  "f20d01c8b86c3d37": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": "https://img.lemde.fr/2026/12/02/458/0/2047/1023/644/322/60/0/b06da23_upload-1-hyprhwljso5b-059-5h9a3148-millerand.jpg",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/30/la-france-a-l-heure-du-declassement-comment-le-modele-de-l-exception-culturelle-a-ete-sape-au-fil-des-coupes-budgetaires_6826610_823448.html",
+   "published": "2026-12-30T16:00:09+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "Le Monde – Culture",
+   "summary": "« La peur du déclassement français » (5/10). La France a longtemps fait de la création artistique une priorité et un symbole de son identité. Mais les récents gels et coupes des budgets de l’Etat et des collectivités locales ont provoqué une crise profonde dans les lieux et chez les acteurs culturels.",
+   "tags": [],
+   "title": "La France à l’heure du déclassement : comment le modèle de l’« exception culturelle » a été sapé au fil des coupes budgétaires"
+  },
   "f20ffec75b9f967c": {
    "first_seen": "2026-12-03T07:54:21.474154+00:00",
    "hint": null,
@@ -56667,7 +57134,7 @@
    "published": "2026-12-24T13:33:00+00:00",
    "rubrique": "ailleurs",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "Arts in the City",
    "summary": "",
    "tags": [
@@ -56884,6 +57351,20 @@
    "summary": "",
    "tags": [],
    "title": "Échos de l’Invisible"
+  },
+  "f5500f5203ca86dd": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": null,
+   "image": null,
+   "link": "https://www.artnews.com/art-news/news/cuban-artists-respond-us-bombing-alma-allen-morning-links-1234811967/",
+   "published": "2026-12-30T16:54:52+00:00",
+   "rubrique": "ailleurs",
+   "score": 0,
+   "sent": false,
+   "source": "ARTnews",
+   "summary": "Here's what we're reading this morning.",
+   "tags": [],
+   "title": "Cuban Artists Respond to US Bombing, US Pavilion Stranded at Venice Biennale, and More: Morning Links for December 30, 2026"
   },
   "f553ea7980fd0b3f": {
    "first_seen": "2026-11-26T17:07:45.341254+00:00",
@@ -58581,7 +59062,7 @@
    "published": "2026-12-30T04:40:00+00:00",
    "rubrique": "marche",
    "score": 11,
-   "sent": false,
+   "sent": true,
    "source": "PRESS Insider",
    "summary": "",
    "tags": [
@@ -58701,6 +59182,20 @@
    "summary": "Christopher U. Browne will take the helm in January. \n The post  Smithsonian Names New Acting Secretary: Air and Space Museum Director  appeared first on  Artnet News .",
    "tags": [],
    "title": "Smithsonian Names New Acting Secretary: Air and Space Museum Director"
+  },
+  "fcde59dd77bb6572": {
+   "first_seen": "2026-12-30T22:56:34.588686+00:00",
+   "hint": "londres",
+   "image": null,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2xOT1F6RjJkR0VtbS0xQWJDcm1GUTg3U19VV1hzdGktVlpmODdXSnRieDZ4Uzl0OG5KNkpFOVRsWDdsRnZXbWIyYWg3bmJlMWlzX1BUcEVVQWlhb2wyalRWZUljSVJmODFwdFM4OUg5aTRsLUZDakV2NVNrXzdvTXp2NWpvTWszbndTLUxZbTVoUi1xQ0swNnU1NUN3ZjFFaHYwUFJKYkVuX1JDa0E?oc=5",
+   "published": "2026-12-30T22:00:00+00:00",
+   "rubrique": "londres",
+   "score": 4,
+   "sent": false,
+   "source": "The Times",
+   "summary": "",
+   "tags": [],
+   "title": "The best art exhibitions to book for 2027"
   },
   "fcfe16e1e94e8ca2": {
    "first_seen": "2026-11-17T22:10:37.769936+00:00",
@@ -59339,7 +59834,7 @@
    "title": "Du musée d’Orsay aux Frac, pourquoi de plus en plus de musées prennent la route"
   }
  },
- "last_digest": "2026-12-23T18:00:01.697830+00:00",
+ "last_digest": "2026-12-30T23:01:03.880882+00:00",
  "oeuvres": [
   202357,
   69697,
@@ -59347,6 +59842,7 @@
   20684,
   16584,
   204686,
-  154022
+  154022,
+  16549
  ]
 }
